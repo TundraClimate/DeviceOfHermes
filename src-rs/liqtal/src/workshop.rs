@@ -142,6 +142,16 @@ impl Workshop {
         })
     }
 
+    pub fn origin_app_installs(&self) -> Option<PathBuf> {
+        let apps = self.runner.client.apps();
+
+        if !apps.is_app_installed(AppId(LOR_ID)) {
+            return None;
+        }
+
+        Some(PathBuf::from(apps.app_install_dir(AppId(LOR_ID))))
+    }
+
     pub fn create_item(&self) -> Result<u64> {
         let tr = &self.runner;
         let res = Arc::new(Mutex::new(Ok(0)));
