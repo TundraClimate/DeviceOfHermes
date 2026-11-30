@@ -4,3 +4,5 @@ version.workspace = true
 edition.workspace = true
 
 [dependencies]
+gag = "1.0.0"
+steamworks = "0.13.1"
