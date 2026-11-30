@@ -1,10 +1,10 @@
 use std::mem;
-use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
 
-use steamworks::{Client, SIResult, SteamError, UGC};
+use steamworks::{AppId, Client, FileType, SIResult, SteamError, UGC};
 
 use gag::Gag;
 
@@ -57,6 +57,8 @@ impl Hook {
     }
 }
 
+const LOR_ID: u32 = 1256670;
+
 pub struct TaskRunner {
     client: Client,
     ugc: UGC,
@@ -69,7 +71,7 @@ impl TaskRunner {
         {
             let _gag = OutputGag::new();
 
-            client = Client::init_app(1256670)?;
+            client = Client::init_app(LOR_ID)?;
         }
 
         Ok(Self {
@@ -111,3 +113,27 @@ pub enum SteamworksError {
 }
 
 pub type Result<T> = std::result::Result<T, SteamworksError>;
+
+pub fn create_item(tr: &TaskRunner) -> Result<u64> {
+    let res = Arc::new(Mutex::new(Ok(0)));
+
+    tr.run_task(|runner, hook| {
+        let gag = OutputGag::new();
+        let ugc = runner.ugc();
+        let res = res.clone();
+
+        ugc.create_item(AppId(LOR_ID), FileType::Community, move |cres| {
+            gag.unlock();
+
+            *res.lock().unwrap() = match cres {
+                Ok((_, agree)) if agree => Err(SteamworksError::NeedAgreement),
+                Ok((published_id, _)) => Ok(published_id.0),
+                Err(e) => Err(SteamworksError::Steam(e)),
+            };
+
+            hook.ping();
+        });
+    });
+
+    Arc::into_inner(res).unwrap().into_inner().unwrap()
+}
