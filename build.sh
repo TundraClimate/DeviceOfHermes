@@ -6,7 +6,7 @@ source "$PWD/.env"
 dotnet build -c Debug -nologo
 
 cargo build -r --target x86_64-pc-windows-gnu
-cargo build -r --target x86_64-unknown-linux-gnu
+RUSTFLAGS="-C link-arg=-Wl,-rpath,\$ORIGIN" cargo build -r --target x86_64-unknown-linux-gnu
 
 if [ ! -d "$PWD/workshop/Analyzer" ]; then
 	mkdir "$PWD/workshop/Analyzer/"
@@ -34,6 +34,10 @@ cp "$PWD/publish/Caduceus.dll" "$PWD/workshop/Analyzer/"
 
 mv "$PWD/target/x86_64-pc-windows-gnu/release/liqtal_ffi.dll" "$PWD/publish/liqtal_ffi.dll" 2>/dev/null
 cp "$PWD/publish/liqtal_ffi.dll" "$PWD/workshop/Assemblies/dependencies_native/"
+
+mv "$PWD/target/x86_64-pc-windows-gnu/release/upldr.exe" "$PWD/workshop/Executable/upldr.exe" 2>/dev/null
+
+mv "$PWD/target/x86_64-unknown-linux-gnu/release/upldr" "$PWD/workshop/Executable/upldr" 2>/dev/null
 
 rm "$PWD/publish/$ID.zip"
 

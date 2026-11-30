@@ -22,5 +22,6 @@ workshop/Assemblies/dependencies_native/liqtal_ffi.dll
 workshop/Assemblies/DeviceOfHermes.dll
 workshop/Assemblies/HermesAssemblies/LimbufOfHermes.dll
 workshop/Assemblies/HermesAssemblies/ScrapOfHermes.dll
+workshop/Executable/
 
 upload.sh
