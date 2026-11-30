@@ -4,19 +4,19 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
 
-use steamworks::{AppId, Client, FileType, SIResult, SteamError, UGC};
+use steamworks::{AppId, Client, FileType, SIResult, SteamError};
 
 use gag::Gag;
 
-pub static VERBOSE: AtomicBool = AtomicBool::new(false);
+static VERBOSE: AtomicBool = AtomicBool::new(false);
 
-pub struct OutputGag {
+struct OutputGag {
     _stdout: Option<Gag>,
     _stderr: Option<Gag>,
 }
 
 impl OutputGag {
-    pub fn new() -> Self {
+    fn new() -> Self {
         if VERBOSE.load(Ordering::SeqCst) {
             return Self {
                 _stdout: None,
@@ -31,7 +31,7 @@ impl OutputGag {
     }
 
     #[inline]
-    pub fn unlock(self) {
+    fn unlock(self) {
         mem::drop(self);
     }
 }
@@ -43,29 +43,28 @@ impl Default for OutputGag {
 }
 
 #[derive(Default)]
-pub struct Hook {
+struct Hook {
     b: AtomicBool,
 }
 
 impl Hook {
-    pub fn ping(&self) {
+    fn ping(&self) {
         self.b.store(true, Ordering::SeqCst);
     }
 
-    pub fn is_ping(&self) -> bool {
+    fn is_ping(&self) -> bool {
         self.b.load(Ordering::SeqCst)
     }
 }
 
 const LOR_ID: u32 = 1256670;
 
-pub struct TaskRunner {
+struct TaskRunner {
     client: Client,
-    ugc: UGC,
 }
 
 impl TaskRunner {
-    pub fn new() -> SIResult<Self> {
+    fn new() -> SIResult<Self> {
         let client;
 
         {
@@ -74,17 +73,10 @@ impl TaskRunner {
             client = Client::init_app(LOR_ID)?;
         }
 
-        Ok(Self {
-            ugc: client.ugc(),
-            client,
-        })
+        Ok(Self { client })
     }
 
-    pub fn ugc(&self) -> &UGC {
-        &self.ugc
-    }
-
-    pub fn run_task<F: FnOnce(&Self, Arc<Hook>)>(&self, task: F) {
+    fn run_task<F: FnOnce(&Self, Arc<Hook>)>(&self, task: F) {
         let hook = Arc::new(Hook::default());
 
         task(self, hook.clone());
@@ -105,6 +97,9 @@ const AGREEMENT_URL: &str = "https://steamcommunity.com/sharedfiles/workshoplega
 
 #[derive(thiserror::Error, Debug)]
 pub enum SteamworksError {
+    #[error("client not launched")]
+    NoClient,
+
     #[error("needs agreement; see {AGREEMENT_URL}")]
     NeedAgreement,
 
@@ -114,26 +109,39 @@ pub enum SteamworksError {
 
 pub type Result<T> = std::result::Result<T, SteamworksError>;
 
-pub fn create_item(tr: &TaskRunner) -> Result<u64> {
-    let res = Arc::new(Mutex::new(Ok(0)));
+pub struct Workshop {
+    runner: TaskRunner,
+}
 
-    tr.run_task(|runner, hook| {
-        let gag = OutputGag::new();
-        let ugc = runner.ugc();
-        let res = res.clone();
+impl Workshop {
+    pub fn new() -> Result<Self> {
+        Ok(Self {
+            runner: TaskRunner::new().map_err(|_| SteamworksError::NoClient)?,
+        })
+    }
 
-        ugc.create_item(AppId(LOR_ID), FileType::Community, move |cres| {
-            gag.unlock();
+    pub fn create_item(&self) -> Result<u64> {
+        let tr = &self.runner;
+        let res = Arc::new(Mutex::new(Ok(0)));
 
-            *res.lock().unwrap() = match cres {
-                Ok((_, agree)) if agree => Err(SteamworksError::NeedAgreement),
-                Ok((published_id, _)) => Ok(published_id.0),
-                Err(e) => Err(SteamworksError::Steam(e)),
-            };
+        tr.run_task(|runner, hook| {
+            let gag = OutputGag::new();
+            let ugc = runner.client.ugc();
+            let res = res.clone();
 
-            hook.ping();
+            ugc.create_item(AppId(LOR_ID), FileType::Community, move |cres| {
+                gag.unlock();
+
+                *res.lock().unwrap() = match cres {
+                    Ok((_, agree)) if agree => Err(SteamworksError::NeedAgreement),
+                    Ok((published_id, _)) => Ok(published_id.0),
+                    Err(e) => Err(SteamworksError::Steam(e)),
+                };
+
+                hook.ping();
+            });
         });
-    });
 
-    Arc::into_inner(res).unwrap().into_inner().unwrap()
+        Arc::into_inner(res).unwrap().into_inner().unwrap()
+    }
 }
