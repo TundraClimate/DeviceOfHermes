@@ -1,10 +1,16 @@
 use std::fmt::Debug;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
+use liqtal::vimli;
 use liqtal::workshop::{SteamworksError, Workshop};
+
+use inquire::InquireError;
 
 #[derive(thiserror::Error)]
 enum AppError {
+    #[error("input broken")]
+    InputBroken,
+
     #[error("{0}")]
     Steam(SteamworksError),
 }
@@ -25,6 +31,39 @@ fn main() -> Result<(), AppError> {
     run_app(workshop, mods_path)
 }
 
+const COMMANDS: [&str; 3] = ["quit", "update", "include"];
+
 fn run_app(workshop: Workshop, mods_path: PathBuf) -> Result<(), AppError> {
+    loop {
+        println!();
+        println!("commands: {}", COMMANDS.join(", "));
+
+        match inquire::prompt_text("Choose your command") {
+            Ok(text) if !command(&text, &workshop, &mods_path)? => continue,
+            Ok(_) => break,
+            Err(InquireError::OperationInterrupted) => continue,
+            Err(_) => return Err(AppError::InputBroken),
+        }
+    }
+
     Ok(())
+}
+
+fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, AppError> {
+    if input.is_empty() {
+        return Ok(false);
+    }
+
+    let Some(cmd) = vimli::auto_suggest(input, &COMMANDS) else {
+        println!("'{input}' is not command; try again.");
+
+        return Ok(false);
+    };
+
+    match cmd.as_str() {
+        "quit" => Ok(true),
+        "update" => todo!(),
+        "include" => todo!(),
+        _ => unimplemented!("command '{cmd}' is not implemented"),
+    }
 }
