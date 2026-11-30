@@ -5,7 +5,10 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
 
-use steamworks::{AppId, Client, FileType, PublishedFileId, SIResult, SteamError, UpdateHandle};
+use steamworks::{
+    AppId, Client, FileType, PublishedFileId, PublishedFileVisibility, SIResult, SteamError,
+    UpdateHandle,
+};
 
 use gag::Gag;
 
@@ -114,21 +117,25 @@ pub enum SteamworksError {
 pub type Result<T> = std::result::Result<T, SteamworksError>;
 
 pub struct ItemUpdateInfo {
-    language: String,
-    title: String,
-    description: String,
-    preview_path: PathBuf,
-    content_path: PathBuf,
-    tags: Vec<String>,
+    pub language: String,
+    pub title: String,
+    pub description: String,
+    pub preview_path: Option<PathBuf>,
+    pub content_path: PathBuf,
+    pub tags: Vec<String>,
 }
 
 impl ItemUpdateInfo {
-    fn apply(&self, handle: UpdateHandle) -> UpdateHandle {
+    fn apply(&self, mut handle: UpdateHandle) -> UpdateHandle {
+        if let Some(ref preview) = self.preview_path {
+            handle = handle.preview_path(preview);
+        }
+
         handle
+            .visibility(PublishedFileVisibility::Public)
             .language(&self.language)
             .title(&self.title)
             .description(&self.description.replace("\\n", "\n"))
-            .preview_path(&self.preview_path)
             .content_path(&self.content_path)
             .tags(self.tags.clone(), false)
     }

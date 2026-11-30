@@ -1,13 +1,27 @@
+use std::collections::HashMap;
+use std::ffi::OsString;
 use std::fmt::Debug;
+use std::fs;
 use std::path::{Path, PathBuf};
 
 use liqtal::vimli;
-use liqtal::workshop::{SteamworksError, Workshop};
+use liqtal::workshop::{ItemUpdateInfo, SteamworksError, Workshop};
 
-use inquire::InquireError;
+use inquire::{InquireError, Select};
+
+use serde::{Deserialize, Serialize};
 
 #[derive(thiserror::Error)]
 enum AppError {
+    #[error("localize not found")]
+    LocalizeNotFound,
+
+    #[error("invalid {CONFIG_FILE_NAME}")]
+    InvalidConfigFile,
+
+    #[error("invalid directory selected")]
+    InvalidDirectory,
+
     #[error("input broken")]
     InputBroken,
 
@@ -26,6 +40,7 @@ fn main() -> Result<(), AppError> {
     let mods_path = workshop
         .origin_app_installs()
         .map_err(AppError::Steam)?
+        .join("LibraryOfRuina_Data")
         .join("Mods");
 
     run_app(workshop, mods_path)
@@ -63,7 +78,7 @@ fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, A
     match cmd.as_str() {
         "help" => help(),
         "quit" => return Ok(true),
-        "update" => todo!(),
+        "update" => update(workshop, mods_path)?,
         "include" => todo!(),
         _ => unimplemented!("command '{cmd}' is not implemented"),
     }
@@ -78,4 +93,148 @@ fn help() {
     println!("- quit:    exit application");
     println!("- update:  update some mod with config file");
     println!("- include: create link to mods directory");
+}
+
+const CONFIG_FILE_NAME: &str = "upldr.toml";
+
+fn available_mods(mods_path: &Path) -> Vec<OsString> {
+    if !mods_path.exists() {
+        return vec![];
+    }
+
+    let Ok(dir) = mods_path.read_dir() else {
+        return vec![];
+    };
+
+    dir.flatten()
+        .filter(|p| {
+            p.path().read_dir().is_ok_and(|dir| {
+                dir.flatten()
+                    .any(|d| d.file_name().to_string_lossy() == CONFIG_FILE_NAME)
+            })
+        })
+        .map(|p| p.file_name())
+        .collect()
+}
+
+#[derive(Deserialize, Serialize, Default)]
+struct Config {
+    item_id: u64,
+    preview_path: Option<PathBuf>,
+    tags: Option<Vec<String>>,
+    lang: HashMap<String, Localize>,
+}
+
+#[derive(Deserialize, Serialize, Default)]
+struct Localize {
+    title: String,
+    description: String,
+}
+
+fn update(workshop: &Workshop, mods_path: &Path) -> Result<(), AppError> {
+    let list = available_mods(mods_path);
+
+    if list.is_empty() {
+        println!("Available Mod not found.");
+
+        println!();
+        println!("{CONFIG_FILE_NAME} sample here:");
+        println!("```");
+        println!("{}", include_str!("sample.toml"));
+        println!("```");
+
+        return Ok(());
+    }
+
+    let candidates = list
+        .iter()
+        .map(|n| n.to_string_lossy().to_string())
+        .collect();
+
+    let Ok(select) = Select::new("Select Mod to update", candidates).prompt() else {
+        println!("Update cancelled.");
+
+        return Ok(());
+    };
+
+    let pos = list
+        .iter()
+        .position(|c| c.to_string_lossy() == select)
+        .ok_or(AppError::InvalidDirectory)?;
+
+    let target = mods_path.join(&list[pos]);
+    let config_path = target.join(CONFIG_FILE_NAME);
+
+    let config_content =
+        fs::read_to_string(&config_path).map_err(|_| AppError::InvalidConfigFile)?;
+
+    let config = match toml::from_str::<Config>(&config_content) {
+        Ok(v) => v,
+        Err(e) => {
+            println!("{}: ", AppError::InvalidConfigFile);
+            println!("{}", e);
+
+            return Ok(());
+        }
+    };
+
+    update_impl(workshop, config, &target, &config_path)?;
+
+    Ok(())
+}
+
+fn update_impl(
+    workshop: &Workshop,
+    mut config: Config,
+    target: &Path,
+    overwrite: &Path,
+) -> Result<(), AppError> {
+    if config.lang.is_empty() {
+        return Err(AppError::LocalizeNotFound);
+    }
+
+    for (lang, localize) in &config.lang {
+        let preview_path = config.preview_path.clone().map(|path| {
+            if path.is_absolute() {
+                path
+            } else {
+                target.join(path)
+            }
+        });
+        let content_path = target.to_path_buf();
+        let tags = config.tags.clone().unwrap_or(vec![]);
+
+        let info = ItemUpdateInfo {
+            language: lang.clone(),
+            title: localize.title.clone(),
+            description: localize.description.clone(),
+            preview_path,
+            content_path,
+            tags,
+        };
+
+        let mut id = config.item_id;
+
+        println!();
+        println!("Start update item({})", lang);
+
+        if config.item_id == 0 {
+            id = workshop.create_item().map_err(AppError::Steam)?;
+        }
+
+        id = workshop.update_item(info, id).map_err(AppError::Steam)?;
+
+        config.item_id = id;
+
+        fs::write(
+            overwrite,
+            toml::to_string_pretty(&config).map_err(|_| AppError::InvalidConfigFile)?,
+        )
+        .map_err(|_| AppError::InvalidConfigFile)?;
+    }
+
+    println!();
+    println!("Successfully updated.");
+
+    Ok(())
 }

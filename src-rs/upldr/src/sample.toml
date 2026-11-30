@@ -1,0 +1,9 @@
+item_id = 0
+preview_path = "./thumbnail.png"
+tags = [
+    "Invitation",
+]
+
+[lang.japanese]
+title = "Example title"
+description = "Example description"
