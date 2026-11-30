@@ -6,6 +6,7 @@ source "$PWD/.env"
 dotnet build -c Debug -nologo
 
 cargo build -r --target x86_64-pc-windows-gnu
+cargo build -r --target x86_64-unknown-linux-gnu
 
 if [ ! -d "$PWD/workshop/Analyzer" ]; then
 	mkdir "$PWD/workshop/Analyzer/"
