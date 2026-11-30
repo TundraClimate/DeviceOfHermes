@@ -101,6 +101,9 @@ pub enum SteamworksError {
     #[error("client not launched")]
     NoClient,
 
+    #[error("target game not installed")]
+    NoGameDir,
+
     #[error("needs agreement; see {AGREEMENT_URL}")]
     NeedAgreement,
 
@@ -142,14 +145,14 @@ impl Workshop {
         })
     }
 
-    pub fn origin_app_installs(&self) -> Option<PathBuf> {
+    pub fn origin_app_installs(&self) -> Result<PathBuf> {
         let apps = self.runner.client.apps();
 
         if !apps.is_app_installed(AppId(LOR_ID)) {
-            return None;
+            return Err(SteamworksError::NoGameDir);
         }
 
-        Some(PathBuf::from(apps.app_install_dir(AppId(LOR_ID))))
+        Ok(PathBuf::from(apps.app_install_dir(AppId(LOR_ID))))
     }
 
     pub fn create_item(&self) -> Result<u64> {
