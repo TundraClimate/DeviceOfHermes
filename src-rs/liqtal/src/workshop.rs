@@ -4,7 +4,7 @@ use std::sync::{Arc, Mutex};
 use std::thread;
 use std::time::Duration;
 
-use steamworks::{AppId, Client, FileType, SIResult, SteamError};
+use steamworks::{AppId, Client, FileType, PublishedFileId, SIResult, SteamError, UpdateHandle};
 
 use gag::Gag;
 
@@ -109,6 +109,16 @@ pub enum SteamworksError {
 
 pub type Result<T> = std::result::Result<T, SteamworksError>;
 
+// TODO
+pub struct ItemUpdateInfo {}
+
+impl ItemUpdateInfo {
+    fn apply(&self, handle: UpdateHandle) -> UpdateHandle {
+        // TODO
+        handle
+    }
+}
+
 pub struct Workshop {
     runner: TaskRunner,
 }
@@ -133,6 +143,35 @@ impl Workshop {
                 gag.unlock();
 
                 *res.lock().unwrap() = match cres {
+                    Ok((_, agree)) if agree => Err(SteamworksError::NeedAgreement),
+                    Ok((published_id, _)) => Ok(published_id.0),
+                    Err(e) => Err(SteamworksError::Steam(e)),
+                };
+
+                hook.ping();
+            });
+        });
+
+        Arc::into_inner(res).unwrap().into_inner().unwrap()
+    }
+
+    pub fn update_item(&self, info: ItemUpdateInfo, id: u64) -> Result<u64> {
+        let tr = &self.runner;
+        let res = Arc::new(Mutex::new(Ok(0)));
+
+        tr.run_task(|runner, hook| {
+            let gag = OutputGag::new();
+            let ugc = runner.client.ugc();
+            let res = res.clone();
+
+            let handle = ugc.start_item_update(AppId(LOR_ID), PublishedFileId(id));
+
+            let handle = info.apply(handle);
+
+            handle.submit(None, move |ures| {
+                gag.unlock();
+
+                *res.lock().unwrap() = match ures {
                     Ok((_, agree)) if agree => Err(SteamworksError::NeedAgreement),
                     Ok((published_id, _)) => Ok(published_id.0),
                     Err(e) => Err(SteamworksError::Steam(e)),
