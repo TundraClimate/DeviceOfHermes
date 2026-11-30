@@ -4,7 +4,7 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::thread;
 use std::time::Duration;
 
-use steamworks::{Client, SIResult, UGC};
+use steamworks::{Client, SIResult, SteamError, UGC};
 
 use gag::Gag;
 
@@ -98,3 +98,16 @@ impl TaskRunner {
         }
     }
 }
+
+const AGREEMENT_URL: &str = "https://steamcommunity.com/sharedfiles/workshoplegalagreement";
+
+#[derive(thiserror::Error, Debug)]
+pub enum SteamworksError {
+    #[error("needs agreement; see {AGREEMENT_URL}")]
+    NeedAgreement,
+
+    #[error("steam error {0:?}")]
+    Steam(SteamError),
+}
+
+pub type Result<T> = std::result::Result<T, SteamworksError>;
