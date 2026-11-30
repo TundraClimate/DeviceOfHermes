@@ -31,7 +31,7 @@ fn main() -> Result<(), AppError> {
     run_app(workshop, mods_path)
 }
 
-const COMMANDS: [&str; 3] = ["quit", "update", "include"];
+const COMMANDS: [&str; 4] = ["help", "quit", "update", "include"];
 
 fn run_app(workshop: Workshop, mods_path: PathBuf) -> Result<(), AppError> {
     loop {
@@ -61,9 +61,21 @@ fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, A
     };
 
     match cmd.as_str() {
-        "quit" => Ok(true),
+        "help" => help(),
+        "quit" => return Ok(true),
         "update" => todo!(),
         "include" => todo!(),
         _ => unimplemented!("command '{cmd}' is not implemented"),
     }
+
+    Ok(false)
+}
+
+fn help() {
+    println!();
+    println!("command help:");
+    println!("- help:    prints command help");
+    println!("- quit:    exit application");
+    println!("- update:  update some mod with config file");
+    println!("- include: create link to mods directory");
 }
