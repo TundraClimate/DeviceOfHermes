@@ -4,3 +4,6 @@ version.workspace = true
 edition.workspace = true
 
 [dependencies]
+crossterm = "0.29.0"
+inquire = "0.9.5"
+liqtal = { path = "../liqtal" }
