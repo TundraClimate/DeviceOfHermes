@@ -1,4 +1,5 @@
 use std::mem;
+use std::path::PathBuf;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
 use std::thread;
@@ -109,13 +110,24 @@ pub enum SteamworksError {
 
 pub type Result<T> = std::result::Result<T, SteamworksError>;
 
-// TODO
-pub struct ItemUpdateInfo {}
+pub struct ItemUpdateInfo {
+    language: String,
+    title: String,
+    description: String,
+    preview_path: PathBuf,
+    content_path: PathBuf,
+    tags: Vec<String>,
+}
 
 impl ItemUpdateInfo {
     fn apply(&self, handle: UpdateHandle) -> UpdateHandle {
-        // TODO
         handle
+            .language(&self.language)
+            .title(&self.title)
+            .description(&self.description.replace("\\n", "\n"))
+            .preview_path(&self.preview_path)
+            .content_path(&self.content_path)
+            .tags(self.tags.clone(), false)
     }
 }
 
