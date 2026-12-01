@@ -53,6 +53,35 @@ DeviceOfHermesの一部機能はこのAnalyzerを前提としています。
   </ItemGroup>
 ```
 
+### upldr
+
+`Executable/upldr.exe`はMOD用アップローダです。  
+`LibraryOfRuina_Data/Mods`フォルダ内に存在する設定済みのMODを対象にします。
+
+初期設定:
+
+```
+> Choose your command s
+> Select Mod to setup {MOD名}
+...
+```
+
+アップロード:
+
+```
+> Choose your command u
+> Select Mod to update {MOD名}
+...
+```
+
+`Mods/`にフォルダを配置
+
+```
+> Choose your command i
+> Source full path input here {移動したいフォルダのフルパス}
+...
+```
+
 ## Contact
 
 管理者: つんどら
