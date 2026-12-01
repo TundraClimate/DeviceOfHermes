@@ -1,0 +1,11 @@
+item_id = 3689874580
+preview_path = "./thumbnail.png"
+
+[lang.japanese]
+title = "Device Of Hermes"
+description = """
+MOD作成における便利系ライブラリです。
+
+ドキュメント: https://tundraclimate.github.io/DeviceOfHermes/
+使用する際はDLLファイルを直接参照してください。
+"""
