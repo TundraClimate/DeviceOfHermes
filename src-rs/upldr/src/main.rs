@@ -1,3 +1,5 @@
+mod cli;
+
 use std::collections::HashMap;
 use std::ffi::OsString;
 use std::fmt::Debug;
@@ -11,6 +13,10 @@ use liqtal::workshop::{ItemUpdateInfo, SteamworksError, VERBOSE, Workshop};
 use inquire::{InquireError, Select, Text};
 
 use serde::{Deserialize, Serialize};
+
+use clap::Parser;
+
+use cli::Cli;
 
 #[derive(thiserror::Error)]
 enum AppError {
@@ -43,6 +49,12 @@ fn main() -> Result<(), AppError> {
         .map_err(AppError::Steam)?
         .join("LibraryOfRuina_Data")
         .join("Mods");
+
+    let cli = Cli::parse();
+
+    if cli.not_interactive() {
+        return cli.run_cli(workshop, mods_path);
+    }
 
     run_app(workshop, mods_path)
 }
