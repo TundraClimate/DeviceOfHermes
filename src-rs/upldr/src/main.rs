@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 use liqtal::vimli;
 use liqtal::workshop::{ItemUpdateInfo, SteamworksError, Workshop};
 
-use inquire::{InquireError, Select};
+use inquire::{InquireError, Select, Text};
 
 use serde::{Deserialize, Serialize};
 
@@ -47,7 +47,7 @@ fn main() -> Result<(), AppError> {
     run_app(workshop, mods_path)
 }
 
-const COMMANDS: [&str; 4] = ["help", "quit", "update", "include"];
+const COMMANDS: [&str; 6] = ["help", "quit", "update", "include", "setup", "verbose"];
 
 fn run_app(workshop: Workshop, mods_path: PathBuf) -> Result<(), AppError> {
     loop {
@@ -81,6 +81,8 @@ fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, A
         "quit" => return Ok(true),
         "update" => update(workshop, mods_path)?,
         "include" => include(mods_path)?,
+        "setup" => setup(mods_path)?,
+        "verbose" => todo!(),
         _ => unimplemented!("command '{cmd}' is not implemented"),
     }
 
@@ -94,6 +96,7 @@ fn help() {
     println!("- quit:    exit application");
     println!("- update:  update some mod with config file");
     println!("- include: create link to mods directory");
+    println!("- setup:   setup config file");
 }
 
 const CONFIG_FILE_NAME: &str = "upldr.toml";
@@ -288,6 +291,146 @@ fn include(mods_path: &Path) -> Result<(), AppError> {
     }
 
     println!("Successfully linked to Mods/{}", name.to_string_lossy());
+
+    Ok(())
+}
+
+fn setup_targets(mods_path: &Path) -> Vec<OsString> {
+    if !mods_path.exists() {
+        return vec![];
+    }
+
+    let Ok(dir) = mods_path.read_dir() else {
+        return vec![];
+    };
+
+    dir.flatten()
+        .filter(|p| {
+            p.path().read_dir().is_ok_and(|dir| {
+                dir.flatten()
+                    .all(|d| d.file_name().to_string_lossy() != CONFIG_FILE_NAME)
+            })
+        })
+        .map(|p| p.file_name())
+        .collect()
+}
+
+fn setup(mods_path: &Path) -> Result<(), AppError> {
+    let list = setup_targets(mods_path);
+
+    if list.is_empty() {
+        println!("All mod already initialized.");
+
+        return Ok(());
+    }
+
+    let candidates = list
+        .iter()
+        .map(|n| n.to_string_lossy().to_string())
+        .collect();
+
+    let Ok(select) = Select::new("Select Mod to setup", candidates).prompt() else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let pos = list
+        .iter()
+        .position(|c| c.to_string_lossy() == select)
+        .ok_or(AppError::InvalidDirectory)?;
+
+    let target = mods_path.join(&list[pos]);
+
+    setup_impl(&target)
+}
+
+fn setup_impl(target_dir: &Path) -> Result<(), AppError> {
+    let Ok(item_id) = Text::new("Default item id").with_default("0").prompt() else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let item_id = match item_id.trim() {
+        id if let Ok(id) = id.parse::<u64>() => id,
+        _ => {
+            println!(
+                "'{}' is higher then 64bit number either is not number.",
+                item_id
+            );
+
+            return Ok(());
+        }
+    };
+
+    let Ok(language) = Text::new("Default language")
+        .with_default("japanese")
+        .prompt()
+    else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let language = language.trim();
+
+    let Ok(title) = inquire::prompt_text("Title") else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let Ok(description) = inquire::prompt_text("Description") else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let lang = HashMap::from([(language.to_string(), Localize { title, description })]);
+
+    let Ok(preview_path) = Text::new("Relative preview path")
+        .with_default("None")
+        .prompt()
+    else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let preview_path = match preview_path.trim() {
+        "None" => None,
+        path => Some(PathBuf::from(path)),
+    };
+
+    println!("Multiple tags example: tag1,tag2,tag3");
+
+    let Ok(tags) = Text::new("Tags").with_default("Invitation").prompt() else {
+        println!("Setup cancelled.");
+
+        return Ok(());
+    };
+
+    let tags = Some(
+        tags.trim()
+            .split(",")
+            .map(|t| t.trim().to_string())
+            .collect::<Vec<_>>(),
+    );
+
+    let config = Config {
+        item_id,
+        preview_path,
+        tags,
+        lang,
+    };
+
+    let config_path = target_dir.join(CONFIG_FILE_NAME);
+
+    fs::write(&config_path, toml::to_string_pretty(&config).unwrap())
+        .map_err(|_| AppError::InvalidDirectory)?;
+
+    println!("Successfully config setup.");
 
     Ok(())
 }
