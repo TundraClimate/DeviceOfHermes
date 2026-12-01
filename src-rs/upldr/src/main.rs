@@ -55,7 +55,7 @@ fn run_app(workshop: Workshop, mods_path: PathBuf) -> Result<(), AppError> {
         println!("commands: {}", COMMANDS.join(", "));
 
         match inquire::prompt_text("Choose your command") {
-            Ok(text) if !command(&text, &workshop, &mods_path)? => continue,
+            Ok(text) if !command(text.trim(), &workshop, &mods_path)? => continue,
             Ok(_) => break,
             Err(InquireError::OperationInterrupted) => continue,
             Err(_) => return Err(AppError::InputBroken),
@@ -259,7 +259,7 @@ fn include(mods_path: &Path) -> Result<(), AppError> {
         return Ok(());
     };
 
-    let src = PathBuf::from(src);
+    let src = PathBuf::from(src.trim());
 
     if !src.exists() || !src.is_dir() {
         println!("Input path is not exists or not directory.");
