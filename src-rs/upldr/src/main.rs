@@ -6,7 +6,7 @@ use std::io;
 use std::path::{Path, PathBuf};
 
 use liqtal::vimli;
-use liqtal::workshop::{ItemUpdateInfo, SteamworksError, Workshop};
+use liqtal::workshop::{ItemUpdateInfo, SteamworksError, VERBOSE, Workshop};
 
 use inquire::{InquireError, Select, Text};
 
@@ -82,7 +82,7 @@ fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, A
         "update" => update(workshop, mods_path)?,
         "include" => include(mods_path)?,
         "setup" => setup(mods_path)?,
-        "verbose" => todo!(),
+        "verbose" => verbose(),
         _ => unimplemented!("command '{cmd}' is not implemented"),
     }
 
@@ -97,6 +97,7 @@ fn help() {
     println!("- update:  update some mod with config file");
     println!("- include: create link to mods directory");
     println!("- setup:   setup config file");
+    println!("- verbose: toggle verbose");
 }
 
 const CONFIG_FILE_NAME: &str = "upldr.toml";
@@ -433,4 +434,12 @@ fn setup_impl(target_dir: &Path) -> Result<(), AppError> {
     println!("Successfully config setup.");
 
     Ok(())
+}
+
+fn verbose() {
+    use std::sync::atomic::Ordering;
+
+    VERBOSE.fetch_not(Ordering::SeqCst);
+
+    println!("VERBOSE: {}", VERBOSE.load(Ordering::SeqCst));
 }

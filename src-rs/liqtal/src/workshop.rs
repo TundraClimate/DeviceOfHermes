@@ -12,7 +12,7 @@ use steamworks::{
 
 use gag::Gag;
 
-static VERBOSE: AtomicBool = AtomicBool::new(false);
+pub static VERBOSE: AtomicBool = AtomicBool::new(false);
 
 struct OutputGag {
     _stdout: Option<Gag>,
