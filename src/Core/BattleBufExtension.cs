@@ -231,12 +231,24 @@ public static class BattleBufExtension
         buf.GetBufIcon();
     }
 
+    /// <summary>Update card buf icon</summary>
+    public static void UpdateBufIcon(this BattleDiceCardBuf buf)
+    {
+        _cardIconInitRef(buf) = false;
+
+        buf.GetBufIcon();
+    }
+
     /// <summary>Update buf icon</summary>
     public static void UpdateBufIcons(this BattleUnitModel owner)
     {
         owner?.bufListDetail?.GetActivatedBufList()?
             .Concat(owner?.bufListDetail?.GetReadyBufList())?.FilterMap(buf => buf)
             .Foreach(buf => buf?.UpdateBufIcon());
+
+        owner?.allyCardDetail?.GetAllDeck()?.FlatMap(c => c.GetBufList())?.Foreach(b => b.UpdateBufIcon());
+
+        owner?.personalEgoDetail?.GetCardAll()?.FlatMap(c => c.GetBufList())?.Foreach(b => b.UpdateBufIcon());
     }
 
     /// <summary>Use charge stack</summary>
@@ -249,4 +261,7 @@ public static class BattleBufExtension
 
     private static AccessTools.FieldRef<BattleUnitBuf, bool> _iconInitRef
         = typeof(BattleUnitBuf).FieldRefAccess<bool>("_iconInit");
+
+    private static AccessTools.FieldRef<BattleDiceCardBuf, bool> _cardIconInitRef
+        = typeof(BattleDiceCardBuf).FieldRefAccess<bool>("_iconInit");
 }

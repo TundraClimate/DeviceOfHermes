@@ -7,7 +7,8 @@
 
 `BattleUnitBuf`の取得管理を拡充します。
 
-例:  
+例:
+
 ```cs
 var getBuf = owner.GetBuf<BattleUnitBuf_MyUnitBuf>();
 
@@ -40,6 +41,7 @@ owner.AddReadyBufStack<BattleUnitBuf_MyUnitBuf>(2, () => new BattleUnitBuf_MyUni
 owner.AddReadyBufStack<BattleUnitBuf_MyUnitBuf>(2);
 
 buf.UpdateBufIcon();
+cardBuf.UpdateBufIcon();
 owner.UpdateBufIcons();
 
 owner.UseCharge(5, false);
@@ -228,6 +230,14 @@ buf.UpdateBufIcon();
 表示されているバフアイコンを更新します。
 
 - `buf`: 対象の`BattleUnitBuf`です。
+
+### `UpdateBufIcon()`
+
+```cs
+cardBuf.UpdateBufIcon();
+```
+
+カードバフアイコンを更新します。
 
 ### `UpdateBufIcons()`
 

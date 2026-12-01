@@ -3039,6 +3039,12 @@ references:
   fullName.vb: DeviceOfHermes.BattleBufExtension.TryGetReadyBuf(Of T)(BattleUnitModel, T)
   nameWithType: BattleBufExtension.TryGetReadyBuf<T>(BattleUnitModel?, out T?)
   nameWithType.vb: BattleBufExtension.TryGetReadyBuf(Of T)(BattleUnitModel, T)
+- uid: DeviceOfHermes.BattleBufExtension.UpdateBufIcon(BattleDiceCardBuf)
+  name: UpdateBufIcon(BattleDiceCardBuf)
+  href: api/DeviceOfHermes.BattleBufExtension.html#DeviceOfHermes_BattleBufExtension_UpdateBufIcon_BattleDiceCardBuf_
+  commentId: M:DeviceOfHermes.BattleBufExtension.UpdateBufIcon(BattleDiceCardBuf)
+  fullName: DeviceOfHermes.BattleBufExtension.UpdateBufIcon(BattleDiceCardBuf)
+  nameWithType: BattleBufExtension.UpdateBufIcon(BattleDiceCardBuf)
 - uid: DeviceOfHermes.BattleBufExtension.UpdateBufIcon(BattleUnitBuf)
   name: UpdateBufIcon(BattleUnitBuf)
   href: api/DeviceOfHermes.BattleBufExtension.html#DeviceOfHermes_BattleBufExtension_UpdateBufIcon_BattleUnitBuf_
