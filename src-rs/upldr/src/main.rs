@@ -2,6 +2,7 @@ use std::collections::HashMap;
 use std::ffi::OsString;
 use std::fmt::Debug;
 use std::fs;
+use std::io;
 use std::path::{Path, PathBuf};
 
 use liqtal::vimli;
@@ -79,7 +80,7 @@ fn command(input: &str, workshop: &Workshop, mods_path: &Path) -> Result<bool, A
         "help" => help(),
         "quit" => return Ok(true),
         "update" => update(workshop, mods_path)?,
-        "include" => todo!(),
+        "include" => include(mods_path)?,
         _ => unimplemented!("command '{cmd}' is not implemented"),
     }
 
@@ -235,6 +236,58 @@ fn update_impl(
 
     println!();
     println!("Successfully updated.");
+
+    Ok(())
+}
+
+#[cfg(any(rust_analyzer, target_os = "windows"))]
+fn create_link(src: &Path, dst: &Path) -> io::Result<()> {
+    junction::create(src, dst)
+}
+
+#[cfg(target_os = "linux")]
+fn create_link(src: &Path, dst: &Path) -> io::Result<()> {
+    use std::os::unix::fs;
+
+    fs::symlink(src, dst)
+}
+
+fn include(mods_path: &Path) -> Result<(), AppError> {
+    let Ok(src) = inquire::prompt_text("Source full path input here") else {
+        println!("Include cancelled.");
+
+        return Ok(());
+    };
+
+    let src = PathBuf::from(src);
+
+    if !src.exists() || !src.is_dir() {
+        println!("Input path is not exists or not directory.");
+
+        return Ok(());
+    }
+
+    let Some(name) = src.file_name() else {
+        println!("Input path is have not name.");
+
+        return Ok(());
+    };
+
+    let dst = mods_path.join(name);
+
+    if dst.exists() {
+        println!("'{}' is already exists.", name.to_string_lossy());
+
+        return Ok(());
+    }
+
+    if let Err(e) = create_link(&src, &dst) {
+        println!("Include command failed: {e}");
+
+        return Ok(());
+    }
+
+    println!("Successfully linked to Mods/{}", name.to_string_lossy());
 
     Ok(())
 }
