@@ -131,6 +131,33 @@ public static class BattleCardExtension
         {
             playcard.ForeachQueue(match, dice => dice.AddAbility(new T()));
         }
+
+        /// <summary>Returns true if card has keyword</summary>
+        public bool HasKeyword(string keyword)
+        {
+            if (playcard.card?.XmlData is DiceCardXmlInfo xml)
+            {
+                if (xml.Keywords?.Contains(keyword) == true)
+                {
+                    return true;
+                }
+
+                if (BattleCardAbilityDescXmlList.Instance?.GetAbilityKeywords(xml)?.Contains(keyword) == true)
+                {
+                    return true;
+                }
+
+                foreach (var dice in xml.DiceBehaviourList)
+                {
+                    if (BattleCardAbilityDescXmlList.Instance?.GetAbilityKeywords_byScript(dice.Script)?.Contains(keyword) == true)
+                    {
+                        return true;
+                    }
+                }
+            }
+
+            return false;
+        }
     }
 
     extension(BattleDiceBehavior dice)

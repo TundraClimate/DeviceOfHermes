@@ -108,6 +108,9 @@ DiceStatBonus bonus = dice.GetStatBonus();
 // ページのIDを&quot;弾丸&quot;ページとして判定するように指定する
 card.EnableIsBulletId(true);
 id.EnableIsBulletId(true);
+
+// ページがキーワードを持っているか
+card.HasKeyword(&quot;Some_Keyword&quot;);
 </code></pre>
 <h2 id="specified-usage">Specified usage</h2>
 <h3 id="createplayingcarddicecardxmlinfo-battleunitmodel-int-int-listbattleunitmodel"><code>CreatePlayingCard(DiceCardXmlInfo, BattleUnitModel, int, int, List&lt;BattleUnitModel&gt;)</code></h3>
@@ -170,6 +173,13 @@ id.EnableIsBulletId(enable);
 <code>false</code>を入力した場合は代わりにしないように設定します。</p>
 <ul>
 <li><code>enable</code>: 対象を有効化するかどうかです。</li>
+</ul>
+<h3 id="haskeywordstring"><code>HasKeyword(string)</code></h3>
+<pre><code class="lang-cs">card.HasKeyword(keyword);
+</code></pre>
+<p><code>BattlePlayingCardDataInUnitModel</code>がなんらかのキーワードを持っているかどうかです。</p>
+<ul>
+<li><code>keyword</code>: 探すキーワードです。</li>
 </ul>
 
 </article>
