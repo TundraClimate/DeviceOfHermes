@@ -1,7 +1,8 @@
 #!/bin/bash
 
 cd $(dirname $0)
-source "$PWD/.env"
+
+ID="DeviceOfHermes"
 
 dotnet build -c Debug -nologo
 
