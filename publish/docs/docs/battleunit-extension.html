@@ -106,6 +106,9 @@ while (StageController.Instance.TryAddNewLibrarian(new LorId(43005)))
 
 // UIを更新
 BattleObjectManager.instance.InitUI();
+
+// PEを99枚獲得
+owner.GainEmotionCoin(EmotionCoinType.Positive, 99);
 </code></pre>
 <h2 id="specified-usage">Specified usage</h2>
 <h3 id="tryaddnewenemylorid-int-int"><code>TryAddNewEnemy(LorId, int, int)</code></h3>
@@ -127,6 +130,15 @@ BattleObjectManager.instance.InitUI();
 <li><code>id</code>: 配置するユニットのIDです。</li>
 <li><code>idx</code>: 省略可能。配置するindexです。</li>
 <li><code>height</code>: 省略可能。ユニットの垂直距離を変更します。</li>
+</ul>
+<h3 id="gainemotioncoinemotioncointype-int-rencounterevent"><code>GainEmotionCoin(EmotionCoinType, int, RencounterEvent)</code></h3>
+<pre><code class="lang-cs">owner.GainEmotionCoin(type, num, ev);
+</code></pre>
+<p>感情コインを獲得します。</p>
+<ul>
+<li><code>type</code>: 獲得するコインの種類です。</li>
+<li><code>num</code>: 獲得する枚数です。</li>
+<li><code>ev</code>: 獲得タイミングです。(デフォルト: ページ使用時)</li>
 </ul>
 
 </article>

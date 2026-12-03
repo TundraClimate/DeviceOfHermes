@@ -79,6 +79,32 @@ public static class BattleUnitExtension
             .Invoke(__instance, [__instance.CurrentFloor, unit, index]);
     }
 
+    extension(BattleUnitModel owner)
+    {
+        /// <summary>Gains emotion coin</summary>
+        public void GainEmotionCoin(EmotionCoinType type, int num, RencounterEvent ev = RencounterEvent.UseCard)
+        {
+            void Gain()
+            {
+                var real = owner.emotionDetail?.CreateEmotionCoin(type, num) ?? 0;
+
+                BattleManagerUI.Instance?.ui_battleEmotionCoinUI?.OnAcquireCoin(owner, type, real);
+            }
+
+            if (StageController.Instance.IsLogState())
+            {
+                owner.AddRencounterEvent(ev, () =>
+                {
+                    Gain();
+                });
+            }
+            else
+            {
+                Gain();
+            }
+        }
+    }
+
     static void AddUnitInfoUI()
     {
         var manager = BattleManagerUI.Instance.ui_unitListInfoSummary;
