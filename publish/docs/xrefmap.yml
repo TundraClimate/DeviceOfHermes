@@ -5429,6 +5429,60 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.IComposite.children
   nameWithType: IComposite.children
+- uid: DeviceOfHermes.Inventory
+  name: Inventory
+  href: api/DeviceOfHermes.Inventory.html
+  commentId: T:DeviceOfHermes.Inventory
+  fullName: DeviceOfHermes.Inventory
+  nameWithType: Inventory
+- uid: DeviceOfHermes.Inventory.AddBook(LorId,System.Int32,System.Int32)
+  name: AddBook(LorId, int, int)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddBook_LorId_System_Int32_System_Int32_
+  commentId: M:DeviceOfHermes.Inventory.AddBook(LorId,System.Int32,System.Int32)
+  name.vb: AddBook(LorId, Integer, Integer)
+  fullName: DeviceOfHermes.Inventory.AddBook(LorId, int, int)
+  fullName.vb: DeviceOfHermes.Inventory.AddBook(LorId, Integer, Integer)
+  nameWithType: Inventory.AddBook(LorId, int, int)
+  nameWithType.vb: Inventory.AddBook(LorId, Integer, Integer)
+- uid: DeviceOfHermes.Inventory.AddBook*
+  name: AddBook
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddBook_
+  commentId: Overload:DeviceOfHermes.Inventory.AddBook
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.AddBook
+  nameWithType: Inventory.AddBook
+- uid: DeviceOfHermes.Inventory.AddCard(LorId,System.Int32,System.Int32)
+  name: AddCard(LorId, int, int)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddCard_LorId_System_Int32_System_Int32_
+  commentId: M:DeviceOfHermes.Inventory.AddCard(LorId,System.Int32,System.Int32)
+  name.vb: AddCard(LorId, Integer, Integer)
+  fullName: DeviceOfHermes.Inventory.AddCard(LorId, int, int)
+  fullName.vb: DeviceOfHermes.Inventory.AddCard(LorId, Integer, Integer)
+  nameWithType: Inventory.AddCard(LorId, int, int)
+  nameWithType.vb: Inventory.AddCard(LorId, Integer, Integer)
+- uid: DeviceOfHermes.Inventory.AddCard*
+  name: AddCard
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddCard_
+  commentId: Overload:DeviceOfHermes.Inventory.AddCard
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.AddCard
+  nameWithType: Inventory.AddCard
+- uid: DeviceOfHermes.Inventory.AddDropBook(LorId,System.Int32,System.Int32)
+  name: AddDropBook(LorId, int, int)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddDropBook_LorId_System_Int32_System_Int32_
+  commentId: M:DeviceOfHermes.Inventory.AddDropBook(LorId,System.Int32,System.Int32)
+  name.vb: AddDropBook(LorId, Integer, Integer)
+  fullName: DeviceOfHermes.Inventory.AddDropBook(LorId, int, int)
+  fullName.vb: DeviceOfHermes.Inventory.AddDropBook(LorId, Integer, Integer)
+  nameWithType: Inventory.AddDropBook(LorId, int, int)
+  nameWithType.vb: Inventory.AddDropBook(LorId, Integer, Integer)
+- uid: DeviceOfHermes.Inventory.AddDropBook*
+  name: AddDropBook
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_AddDropBook_
+  commentId: Overload:DeviceOfHermes.Inventory.AddDropBook
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.AddDropBook
+  nameWithType: Inventory.AddDropBook
 - uid: DeviceOfHermes.KeywordBufAttribute
   name: KeywordBufAttribute
   href: api/DeviceOfHermes.KeywordBufAttribute.html

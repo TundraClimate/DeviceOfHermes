@@ -42,6 +42,8 @@
       href: deckequipui-monitor.md
     - name: HarmonyExtension
       href: harmony-extension.md
+    - name: Inventory
+      href: inventory.md
     - name: KeywordBufExtender
       href: keywordbuf-extender.md
     - name: PassiveResolver

@@ -1357,6 +1357,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.Inventory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.Inventory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.Inventory",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.Inventory.yml\" sourcestartlinenumber=\"1\">Utility class the inventory models</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.KeywordBufAttribute.yml",
       "output": {
         ".html": {
@@ -3956,6 +3970,16 @@
       "output": {
         ".html": {
           "relative_path": "docs/hermes-preloader.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/inventory.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/inventory.html"
         }
       },
       "version": ""
