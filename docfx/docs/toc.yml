@@ -38,6 +38,8 @@
       href: derive-template.md
     - name: DeckExtension
       href: deck-extension.md
+    - name: DeckEquipUIMonitor
+      href: deckequipui-monitor.md
     - name: HarmonyExtension
       href: harmony-extension.md
     - name: KeywordBufExtender

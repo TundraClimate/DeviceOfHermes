@@ -43,6 +43,7 @@ internal class HermesBootStrap : DiceCardAbilityBase
             BookTagUI.Init();
 
             CustomDialogueScript.Init();
+            DeckEquipUIMonitor.Init();
             EmotionAbilityFactory.Init();
             CompositePatch.Init();
             DynamicAbility.Init();
