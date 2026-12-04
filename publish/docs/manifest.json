@@ -1889,6 +1889,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.UI.CardRewardPopup.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.UI.CardRewardPopup.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.UI.CardRewardPopup",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.UI.CardRewardPopup.yml\" sourcestartlinenumber=\"1\">An ui the card reward alarm</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.UI.CommonCoroutine.yml",
       "output": {
         ".html": {
@@ -3770,6 +3784,16 @@
       "output": {
         ".html": {
           "relative_path": "docs/booktag.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/cardrewardpopup.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/cardrewardpopup.html"
         }
       },
       "version": ""

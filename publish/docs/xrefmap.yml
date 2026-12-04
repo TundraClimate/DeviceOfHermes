@@ -8426,6 +8426,28 @@ references:
   commentId: T:DeviceOfHermes.UI.BattleUIBehaviourExtension
   fullName: DeviceOfHermes.UI.BattleUIBehaviourExtension
   nameWithType: BattleUIBehaviourExtension
+- uid: DeviceOfHermes.UI.CardRewardPopup
+  name: CardRewardPopup
+  href: api/DeviceOfHermes.UI.CardRewardPopup.html
+  commentId: T:DeviceOfHermes.UI.CardRewardPopup
+  fullName: DeviceOfHermes.UI.CardRewardPopup
+  nameWithType: CardRewardPopup
+- uid: DeviceOfHermes.UI.CardRewardPopup.Open(System.String,System.Collections.Generic.List{System.ValueTuple{LorId,System.Int32}},UI.ConfirmRewardevent)
+  name: Open(string, List<(LorId id, int num)>, ConfirmRewardevent?)
+  href: api/DeviceOfHermes.UI.CardRewardPopup.html#DeviceOfHermes_UI_CardRewardPopup_Open_System_String_System_Collections_Generic_List_System_ValueTuple_LorId_System_Int32___UI_ConfirmRewardevent_
+  commentId: M:DeviceOfHermes.UI.CardRewardPopup.Open(System.String,System.Collections.Generic.List{System.ValueTuple{LorId,System.Int32}},UI.ConfirmRewardevent)
+  name.vb: Open(String, List(Of (id As LorId, num As Integer)), ConfirmRewardevent)
+  fullName: DeviceOfHermes.UI.CardRewardPopup.Open(string, System.Collections.Generic.List<(LorId id, int num)>, UI.ConfirmRewardevent?)
+  fullName.vb: DeviceOfHermes.UI.CardRewardPopup.Open(String, System.Collections.Generic.List(Of (id As LorId, num As Integer)), UI.ConfirmRewardevent)
+  nameWithType: CardRewardPopup.Open(string, List<(LorId id, int num)>, ConfirmRewardevent?)
+  nameWithType.vb: CardRewardPopup.Open(String, List(Of (id As LorId, num As Integer)), ConfirmRewardevent)
+- uid: DeviceOfHermes.UI.CardRewardPopup.Open*
+  name: Open
+  href: api/DeviceOfHermes.UI.CardRewardPopup.html#DeviceOfHermes_UI_CardRewardPopup_Open_
+  commentId: Overload:DeviceOfHermes.UI.CardRewardPopup.Open
+  isSpec: "True"
+  fullName: DeviceOfHermes.UI.CardRewardPopup.Open
+  nameWithType: CardRewardPopup.Open
 - uid: DeviceOfHermes.UI.CommonCoroutine
   name: CommonCoroutine
   href: api/DeviceOfHermes.UI.CommonCoroutine.html

@@ -132,6 +132,8 @@
       href: battle-floating-dicecardui.md
     - name: BattleFloatingDiceCardListUI
       href: battle-floating-dicecardlistui.md
+    - name: CardRewardPopup
+      href: cardrewardpopup.md
     - name: CustomLevelUpUI
       href: custom-levelupui.md
     - name: CommonLevelUpUI
