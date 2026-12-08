@@ -95,9 +95,12 @@
 <pre><code class="lang-cs">PassiveResolver.AddRestrict(PassiveResolver.LockAlways(new LorId(&quot;あなたのMODID&quot;, 1)));
 
 PassiveResolver.AddRestrict(PassiveResolver.Conflict(new LorId(250322), new LorId(250024)));
+
+PassiveResolver.AddRestrict(PassiveResolver.BookOnly(new LorId(&quot;あなたのMODID&quot;, 1), new LorId(250024)));
 </code></pre>
 <p><code>LockAlways</code>は指定したIDのパッシブを帰属不可にします。<br>
-<code>Conflict</code>は指定したID同士で重複できないようにします。</p>
+<code>Conflict</code>は指定したID同士で重複できないようにします。<br>
+<code>BookOnly</code>は指定したコアにのみ帰属できるようにします。</p>
 <h2 id="specified-usage">Specified usage</h2>
 <h3 id="addrestrictfunclistpassivexmlinfo-passivexmlinfo-bool"><code>AddRestrict(Func&lt;List&lt;PassiveXmlInfo&gt;, PassiveXmlInfo, bool&gt;)</code></h3>
 <pre><code class="lang-cs">PassiveResolver.AddRestrict(restrict);
@@ -105,6 +108,13 @@ PassiveResolver.AddRestrict(PassiveResolver.Conflict(new LorId(250322), new LorI
 <p>帰属制約を追加します。</p>
 <ul>
 <li><code>restrict(List&lt;PassiveXmlInfo&gt;, PassiveXmlInfo): bool</code>: 保有しているパッシブから制限を与えるか決める関数です。trueを返すと帰属を制限できます。</li>
+</ul>
+<h3 id="addrestrictfuncbookmodel-passivexmlinfo-bool"><code>AddRestrict(Func&lt;BookModel, PassiveXmlInfo, bool&gt;)</code></h3>
+<pre><code class="lang-cs">PassiveResolver.AddRestrict(restrict);
+</code></pre>
+<p>帰属制約を追加します。</p>
+<ul>
+<li><code>restrict(BookModel, PassiveXmlInfo): bool</code>: 保有しているパッシブから制限を与えるか決める関数です。trueを返すと帰属を制限できます。</li>
 </ul>
 <h3 id="lockalwayslorid"><code>LockAlways(LorId)</code></h3>
 <pre><code class="lang-cs">PassiveResolver.LockAlways(id);
@@ -135,6 +145,22 @@ PassiveResolver.AddRestrict(PassiveResolver.Conflict(new LorId(250322), new LorI
 <p>幾つかのIDのパッシブは重複できないという制約です。</p>
 <ul>
 <li><code>params cand</code>: 重複を制限するパッシブのIDです。</li>
+</ul>
+<h3 id="bookonlylorid-lorid"><code>BookOnly(LorId, LorId)</code></h3>
+<pre><code class="lang-cs">PassiveResolver.BookOnly(passive, book);
+</code></pre>
+<p>特定のコアページにのみ帰属できるように制限します。</p>
+<ul>
+<li><code>passive</code>: 対象のパッシブです。</li>
+<li><code>book</code>: 帰属できるようにするコアです。</li>
+</ul>
+<h3 id="bookexcludelorid-lorid"><code>BookExclude(LorId, LorId)</code></h3>
+<pre><code class="lang-cs">PassiveResolver.BookExclude(passive, book);
+</code></pre>
+<p>特定のコアページにのみ帰属出来ないように制限します。</p>
+<ul>
+<li><code>passive</code>: 対象のパッシブです。</li>
+<li><code>book</code>: 帰属出来ないようにするコアです。</li>
 </ul>
 
 </article>

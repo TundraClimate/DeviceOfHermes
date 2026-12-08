@@ -5724,6 +5724,15 @@ references:
   commentId: T:DeviceOfHermes.PassiveResolver
   fullName: DeviceOfHermes.PassiveResolver
   nameWithType: PassiveResolver
+- uid: DeviceOfHermes.PassiveResolver.AddRestrict(System.Func{BookModel,PassiveXmlInfo,System.Boolean})
+  name: AddRestrict(Func<BookModel, PassiveXmlInfo, bool>)
+  href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_AddRestrict_System_Func_BookModel_PassiveXmlInfo_System_Boolean__
+  commentId: M:DeviceOfHermes.PassiveResolver.AddRestrict(System.Func{BookModel,PassiveXmlInfo,System.Boolean})
+  name.vb: AddRestrict(Func(Of BookModel, PassiveXmlInfo, Boolean))
+  fullName: DeviceOfHermes.PassiveResolver.AddRestrict(System.Func<BookModel, PassiveXmlInfo, bool>)
+  fullName.vb: DeviceOfHermes.PassiveResolver.AddRestrict(System.Func(Of BookModel, PassiveXmlInfo, Boolean))
+  nameWithType: PassiveResolver.AddRestrict(Func<BookModel, PassiveXmlInfo, bool>)
+  nameWithType.vb: PassiveResolver.AddRestrict(Func(Of BookModel, PassiveXmlInfo, Boolean))
 - uid: DeviceOfHermes.PassiveResolver.AddRestrict(System.Func{System.Collections.Generic.List{PassiveXmlInfo},PassiveXmlInfo,System.Boolean})
   name: AddRestrict(Func<List<PassiveXmlInfo>, PassiveXmlInfo, bool>)
   href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_AddRestrict_System_Func_System_Collections_Generic_List_PassiveXmlInfo__PassiveXmlInfo_System_Boolean__
@@ -5740,6 +5749,32 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.PassiveResolver.AddRestrict
   nameWithType: PassiveResolver.AddRestrict
+- uid: DeviceOfHermes.PassiveResolver.BookExcludes(LorId,LorId)
+  name: BookExcludes(LorId, LorId)
+  href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_BookExcludes_LorId_LorId_
+  commentId: M:DeviceOfHermes.PassiveResolver.BookExcludes(LorId,LorId)
+  fullName: DeviceOfHermes.PassiveResolver.BookExcludes(LorId, LorId)
+  nameWithType: PassiveResolver.BookExcludes(LorId, LorId)
+- uid: DeviceOfHermes.PassiveResolver.BookExcludes*
+  name: BookExcludes
+  href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_BookExcludes_
+  commentId: Overload:DeviceOfHermes.PassiveResolver.BookExcludes
+  isSpec: "True"
+  fullName: DeviceOfHermes.PassiveResolver.BookExcludes
+  nameWithType: PassiveResolver.BookExcludes
+- uid: DeviceOfHermes.PassiveResolver.BookOnly(LorId,LorId)
+  name: BookOnly(LorId, LorId)
+  href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_BookOnly_LorId_LorId_
+  commentId: M:DeviceOfHermes.PassiveResolver.BookOnly(LorId,LorId)
+  fullName: DeviceOfHermes.PassiveResolver.BookOnly(LorId, LorId)
+  nameWithType: PassiveResolver.BookOnly(LorId, LorId)
+- uid: DeviceOfHermes.PassiveResolver.BookOnly*
+  name: BookOnly
+  href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_BookOnly_
+  commentId: Overload:DeviceOfHermes.PassiveResolver.BookOnly
+  isSpec: "True"
+  fullName: DeviceOfHermes.PassiveResolver.BookOnly
+  nameWithType: PassiveResolver.BookOnly
 - uid: DeviceOfHermes.PassiveResolver.Conflict(LorId[])
   name: Conflict(params LorId[])
   href: api/DeviceOfHermes.PassiveResolver.html#DeviceOfHermes_PassiveResolver_Conflict_LorId___

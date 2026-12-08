@@ -5,7 +5,7 @@ namespace DeviceOfHermes;
 /// <summary>Resolver the passive attribute succession</summary>
 /// <remarks>
 /// Restricts passive attribution with cond func.<br/>
-/// <see cref="AddRestrict"/> is restrict adds for Game in running.
+/// AddRestrict is restrict adds for Game in running.
 /// </remarks>
 /// <example><code>
 /// PassiveResolver.AddRestrict(PassiveResolver.LockAlways(new LorId(1)));
@@ -32,6 +32,12 @@ public static class PassiveResolver
     public static void AddRestrict(Func<List<PassiveXmlInfo>, PassiveXmlInfo, bool> restrict)
     {
         _restricts.Add(restrict);
+    }
+
+    /// <summary>Add restrict for book resolver</summary>
+    public static void AddRestrict(Func<BookModel, PassiveXmlInfo, bool> restrict)
+    {
+        _bookRestricts.Add(restrict);
     }
 
     /// <summary>A helper of lock always</summary>
@@ -66,7 +72,21 @@ public static class PassiveResolver
         return (passives, target) => excludeCand.Contains(target.id) && passives.Exists(p => p.id != target.id && excludeCand.Contains(p.id));
     }
 
+    /// <summary>A helper of book onlies</summary>
+    public static Func<BookModel, PassiveXmlInfo, bool> BookOnly(LorId passive, LorId book)
+    {
+        return (model, target) => target.id == passive && model.BookId != book;
+    }
+
+    /// <summary>A helper of book excludes</summary>
+    public static Func<BookModel, PassiveXmlInfo, bool> BookExcludes(LorId passive, LorId book)
+    {
+        return (model, target) => target.id == passive && model.BookId == book;
+    }
+
     private static List<Func<List<PassiveXmlInfo>, PassiveXmlInfo, bool>> _restricts = new();
+
+    private static List<Func<BookModel, PassiveXmlInfo, bool>> _bookRestricts = new();
 
     [HarmonyPatch(typeof(BookModel), "CanSuccessionPassive")]
     class PatchPassiveResolveState
@@ -84,6 +104,15 @@ public static class PassiveResolver
             foreach (var restrict in _restricts)
             {
                 if (restrict(originals, targetpassive.originpassive))
+                {
+                    haspassiveState = GivePassiveState.Lock;
+                    __result = false;
+                }
+            }
+
+            foreach (var bRestrict in _bookRestricts)
+            {
+                if (bRestrict(__instance, targetpassive.originpassive))
                 {
                     haspassiveState = GivePassiveState.Lock;
                     __result = false;
