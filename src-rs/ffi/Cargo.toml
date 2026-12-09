@@ -7,4 +7,4 @@ edition.workspace = true
 crate-type = ["cdylib"]
 
 [dependencies]
-# liqtal = { path = "../liqtal" }
+liqtal = { path = "../liqtal" }

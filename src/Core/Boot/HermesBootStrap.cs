@@ -19,6 +19,12 @@ internal class HermesBootStrap : DiceCardAbilityBase
         {
             Application.logMessageReceived += Hermes.CreateCleanLog("Output.hermes.log");
 
+            var runtimePath = Path.Combine(Path.GetDirectoryName(typeof(HermesBootStrap).GetAsmDirectory()), "Executable", "NetCoreRuntime.exe");
+
+            NetCore.FFI.Init(runtimePath);
+
+            NetCore.FFI.Ping();
+
             HermesConfigLoader.Load();
 
             NoPatchMethod.Init();

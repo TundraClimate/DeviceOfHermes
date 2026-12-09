@@ -11,6 +11,7 @@ docfx/_site
 libs
 
 publish/Caduceus.dll
+publish/NetCoreRuntime.exe
 publish/DeviceOfHermes.dll
 publish/LimbufOfHermes.dll
 publish/ScrapOfHermes.dll

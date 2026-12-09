@@ -1,5 +1,6 @@
 <Solution>
     <Project Path="src/ScrapOfHermes/ScrapOfHermes.csproj" />
+    <Project Path="src/NetCoreRuntime/NetCoreRuntime.csproj" />
     <Project Path="src/Caduceus/Caduceus.csproj" />
     <Project Path="src/Core/DeviceOfHermes.csproj" />
     <Project Path="src/LimbufOfHermes/LimbufOfHermes.csproj" />
