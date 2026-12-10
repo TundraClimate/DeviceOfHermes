@@ -92,7 +92,7 @@
 <h1 id="unbreakabledice">UnbreakableDice</h1>
 <p>特殊な攻撃ダイスです。<br>
 マッチ敗北時に保存され、敵のページ使用終了時に再使用します。<br>
-ただし、出目範囲が最低値に固定され、ページ効果が消滅します。<br>
+ただし、出目範囲が最低値に固定されます。
 また、再使用するページは再使用前のページの速度ダイスをターゲットしている他のページに自動でマッチします。</p>
 <p>例:</p>
 <pre><code class="lang-cs">class DiceCardAbility_Unbreakable : UnbreakableDice
@@ -101,6 +101,15 @@
 
     public override void OnUseBreaked(BattlePlayingCardDataInUnitModel card)
     {
+    }
+
+    public override void OnLoseParrying()
+    {
+        ApplyBrokenStatBonus(new()
+        {
+            // マッチ敗北時、威力が5増加
+            power = 5,
+        });
     }
 }
 </code></pre>
@@ -133,6 +142,13 @@
 <p>特定の<code>BattleDiceBehavior</code>が破壊済みの<code>UnbreakableDice</code>かどうかを返します。</p>
 <ul>
 <li><code>behavior</code>: 対象のダイスです。</li>
+</ul>
+<h3 id="applybrokenstatbonusdicestatbonus"><code>ApplyBrokenStatBonus(DiceStatBonus)</code></h3>
+<pre><code class="lang-cs">ApplyBrokenStatBonus(statBonus);
+</code></pre>
+<p>破壊されたダイスにボーナスを適用します。</p>
+<ul>
+<li><code>statBonus</code>: 加算するボーナスです。</li>
 </ul>
 
 </article>

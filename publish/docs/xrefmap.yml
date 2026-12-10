@@ -3642,6 +3642,19 @@ references:
   commentId: T:DeviceOfHermes.CustomDice.UnbreakableDice
   fullName: DeviceOfHermes.CustomDice.UnbreakableDice
   nameWithType: UnbreakableDice
+- uid: DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus(DiceStatBonus)
+  name: ApplyBrokenStatBonus(DiceStatBonus)
+  href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_ApplyBrokenStatBonus_DiceStatBonus_
+  commentId: M:DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus(DiceStatBonus)
+  fullName: DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus(DiceStatBonus)
+  nameWithType: UnbreakableDice.ApplyBrokenStatBonus(DiceStatBonus)
+- uid: DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus*
+  name: ApplyBrokenStatBonus
+  href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_ApplyBrokenStatBonus_
+  commentId: Overload:DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus
+  isSpec: "True"
+  fullName: DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus
+  nameWithType: UnbreakableDice.ApplyBrokenStatBonus
 - uid: DeviceOfHermes.CustomDice.UnbreakableDice.IsBreaked
   name: IsBreaked
   href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_IsBreaked

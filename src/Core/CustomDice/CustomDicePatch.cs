@@ -101,7 +101,6 @@ internal static class CustomDicePatch
                     .Also(it =>
                     {
                         it.cardBehaviorQueue = new();
-                        it.cardAbility = null;
                     });
 
                 while (queue.Count > 0)
@@ -124,11 +123,16 @@ internal static class CustomDicePatch
                         abi.behavior = newBeh;
                     }
 
-                    var stat = _diceStatBonus(beh);
+                    ref var newFStat = ref _firstStatBonusRef(newBeh);
 
-                    ref var newStat = ref _diceStatBonus(newBeh);
+                    newFStat = _firstStatBonusRef(beh);
 
-                    newStat = stat;
+                    var dice = beh.abilityList?.OfType<UnbreakableDice>()?.FirstOrDefault()?.statDice;
+
+                    if (dice is not null)
+                    {
+                        newFStat = dice.StatBonus.Copy();
+                    }
 
                     playcard.cardBehaviorQueue.Enqueue(newBeh);
                 }
@@ -137,8 +141,8 @@ internal static class CustomDicePatch
             }
         }
 
-        private static AccessTools.FieldRef<BattleDiceBehavior, DiceStatBonus> _diceStatBonus =
-            typeof(BattleDiceBehavior).FieldRefAccess<DiceStatBonus>("_statBonus");
+        static AccessTools.FieldRef<BattleDiceBehavior, DiceStatBonus> _firstStatBonusRef =
+            typeof(BattleDiceBehavior).FieldRefAccess<DiceStatBonus>("_firstStatBonus");
     }
 
     [HarmonyPatch(typeof(BattlePlayingCardDataInUnitModel), "OnLoseParrying")]

@@ -7,10 +7,11 @@
 
 特殊な攻撃ダイスです。  
 マッチ敗北時に保存され、敵のページ使用終了時に再使用します。  
-ただし、出目範囲が最低値に固定され、ページ効果が消滅します。  
+ただし、出目範囲が最低値に固定されます。
 また、再使用するページは再使用前のページの速度ダイスをターゲットしている他のページに自動でマッチします。
 
-例:  
+例:
+
 ```cs
 class DiceCardAbility_Unbreakable : UnbreakableDice
 {
@@ -18,6 +19,15 @@ class DiceCardAbility_Unbreakable : UnbreakableDice
 
     public override void OnUseBreaked(BattlePlayingCardDataInUnitModel card)
     {
+    }
+
+    public override void OnLoseParrying()
+    {
+        ApplyBrokenStatBonus(new()
+        {
+            // マッチ敗北時、威力が5増加
+            power = 5,
+        });
     }
 }
 ```
@@ -66,3 +76,13 @@ UnbreakableDice.IsBreakedDice(behavior);
 特定の`BattleDiceBehavior`が破壊済みの`UnbreakableDice`かどうかを返します。
 
 - `behavior`: 対象のダイスです。
+
+### `ApplyBrokenStatBonus(DiceStatBonus)`
+
+```cs
+ApplyBrokenStatBonus(statBonus);
+```
+
+破壊されたダイスにボーナスを適用します。
+
+- `statBonus`: 加算するボーナスです。

@@ -1,3 +1,4 @@
+using HarmonyLib;
 using LOR_DiceSystem;
 using UnityEngine;
 using DeviceOfHermes.AdvancedBase;
@@ -67,10 +68,28 @@ public class UnbreakableDice : AdvancedDiceBase
     {
     }
 
+    /// <summary>Applies stat bonus for broken dice</summary>
+    public void ApplyBrokenStatBonus(DiceStatBonus bonus)
+    {
+        if (statDice is null)
+        {
+            statDice = new();
+
+            statDice.ApplyDiceStatBonus(_firstStatBonusRef(behavior).Copy());
+        }
+
+        statDice.ApplyDiceStatBonus(bonus);
+    }
+
     /// <summary>A dice is breaked</summary>
     public bool IsBreaked => _isBreaked;
 
     internal bool _isBreaked = false;
 
+    internal BattleDiceBehavior? statDice;
+
     internal static Dictionary<BattleUnitModel, Queue<BattleDiceBehavior>> Stash { get; set; } = new();
+
+    static AccessTools.FieldRef<BattleDiceBehavior, DiceStatBonus> _firstStatBonusRef =
+        typeof(BattleDiceBehavior).FieldRefAccess<DiceStatBonus>("_firstStatBonus");
 }
