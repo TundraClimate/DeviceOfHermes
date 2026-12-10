@@ -11095,6 +11095,19 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalDamageAdder
   nameWithType: BattleUnitBuf_Limbuf_Poise.GetCriticalDamageAdder
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder(BattleDiceBehavior)
+  name: GetCriticalProbAdder(BattleDiceBehavior)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.html#LimbufOfHermes_BattleUnitBuf_Limbuf_Poise_GetCriticalProbAdder_BattleDiceBehavior_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder(BattleDiceBehavior)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder(BattleDiceBehavior)
+  nameWithType: BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder(BattleDiceBehavior)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder*
+  name: GetCriticalProbAdder
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.html#LimbufOfHermes_BattleUnitBuf_Limbuf_Poise_GetCriticalProbAdder_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder
+  nameWithType: BattleUnitBuf_Limbuf_Poise.GetCriticalProbAdder
 - uid: LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.OnActivate(System.Int32)
   name: OnActivate(int)
   href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_Poise.html#LimbufOfHermes_BattleUnitBuf_Limbuf_Poise_OnActivate_System_Int32_
@@ -13713,6 +13726,31 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.LimbufExtension.ApplyCritDamageRateAdder
   nameWithType: LimbufExtension.ApplyCritDamageRateAdder
+- uid: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior,System.Int32)
+  name: ApplyCritProbAdder(BattleDiceBehavior, int)
+  href: api/LimbufOfHermes.LimbufExtension.html#LimbufOfHermes_LimbufExtension_ApplyCritProbAdder_BattleDiceBehavior_System_Int32_
+  commentId: M:LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior,System.Int32)
+  name.vb: ApplyCritProbAdder(BattleDiceBehavior, Integer)
+  fullName: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior, int)
+  fullName.vb: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior, Integer)
+  nameWithType: LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior, int)
+  nameWithType.vb: LimbufExtension.ApplyCritProbAdder(BattleDiceBehavior, Integer)
+- uid: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel,System.Int32)
+  name: ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, int)
+  href: api/LimbufOfHermes.LimbufExtension.html#LimbufOfHermes_LimbufExtension_ApplyCritProbAdder_BattlePlayingCardDataInUnitModel_System_Int32_
+  commentId: M:LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel,System.Int32)
+  name.vb: ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, Integer)
+  fullName: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, int)
+  fullName.vb: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, Integer)
+  nameWithType: LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, int)
+  nameWithType.vb: LimbufExtension.ApplyCritProbAdder(BattlePlayingCardDataInUnitModel, Integer)
+- uid: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder*
+  name: ApplyCritProbAdder
+  href: api/LimbufOfHermes.LimbufExtension.html#LimbufOfHermes_LimbufExtension_ApplyCritProbAdder_
+  commentId: Overload:LimbufOfHermes.LimbufExtension.ApplyCritProbAdder
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimbufExtension.ApplyCritProbAdder
+  nameWithType: LimbufExtension.ApplyCritProbAdder
 - uid: LimbufOfHermes.LimbufExtension.ApplyTremorBreakRateAdder(BattleDiceBehavior,System.Int32)
   name: ApplyTremorBreakRateAdder(BattleDiceBehavior, int)
   href: api/LimbufOfHermes.LimbufExtension.html#LimbufOfHermes_LimbufExtension_ApplyTremorBreakRateAdder_BattleDiceBehavior_System_Int32_

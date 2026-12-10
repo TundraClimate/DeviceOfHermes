@@ -3,6 +3,21 @@ namespace LimbufOfHermes;
 /// <summary>An extension of LimbufOfHermes</summary>
 public static class LimbufExtension
 {
+    /// <summary>Applies crit prob adder</summary>
+    public static void ApplyCritProbAdder(this BattleDiceBehavior beh, int value)
+    {
+        beh.ApplyDiceStatBonus(new AdvancedDiceStatBonus { customFields = new() { ["loh_critProb"] = value } });
+    }
+
+    /// <summary>Applies crit prob adder</summary>
+    public static void ApplyCritProbAdder(this BattlePlayingCardDataInUnitModel card, int value)
+    {
+        foreach (var dice in card.cardBehaviorQueue)
+        {
+            dice.ApplyCritProbAdder(value);
+        }
+    }
+
     /// <summary>Applies crit damage adder</summary>
     public static void ApplyCritDamageAdder(this BattleDiceBehavior beh, double value)
     {

@@ -46,6 +46,14 @@ public class BattleUnitBuf_Limbuf_Poise : LimbufBase
         return owner.bufListDetail?.GetActivatedBuf(LimKeywordBuf.Poise) as BattleUnitBuf_Limbuf_Poise;
     }
 
+    /// <summary>Returns critical prob adder</summary>
+    public int GetCriticalProbAdder(BattleDiceBehavior beh)
+    {
+        var adder = beh.StatBonus is AdvancedDiceStatBonus adv ? adv.customFields.GetValueOrDefault("loh_critProb") : 0;
+
+        return adder;
+    }
+
     /// <summary>Impl BeforeRollDiceLast</summary>
     public override void BeforeRollDiceLast(BattleDiceBehavior behavior)
     {
@@ -58,7 +66,7 @@ public class BattleUnitBuf_Limbuf_Poise : LimbufBase
 
         isCrit.value = false;
 
-        var prob = this.stack * 5 / 100f;
+        var prob = ((this.stack * 5) + GetCriticalProbAdder(behavior)) / 100f;
 
         if (prob >= RandomUtil.valueForProb)
         {

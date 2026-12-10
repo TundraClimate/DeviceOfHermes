@@ -20,6 +20,9 @@ owner.currentDiceAction.ApplyCritDamageAdder(2.3);
 
 // クリティカル時、ダメージ量 +20%
 owner.currentDiceAction.ApplyCritDamageRateAdder(20);
+
+// クリティカル率 +20%
+owner.currentDiceAction.ApplyCritProbAdder(20);
 ```
 
 ## Events
