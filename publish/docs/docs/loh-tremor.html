@@ -106,6 +106,15 @@ target.bufListDetail.AddKeywordBufThisRoundByCard(LimKeywordBuf.TremorBurstByCar
 // 振動を5消耗
 target.bufListDetail.AddKeywordBufThisRoundByCard(LimKeywordBuf.ConsumeTremor, 5, owner);
 
+// 振動のインスタンスを取得
+var tremor = target.bufListDetail.GetActivatedBuf(LimKeywordBuf.Tremor) as BattleUnitBuf_Limbuf_Tremor;
+
+// 振動絡縺されているかどうか
+var isEntangled = tremor?.IsEntangled() == true;
+
+// 振動変換されているかどうか
+var isConversed = tremor?.GetConversionTremor()?.Count != 0;
+
 // 振動爆発による混乱ダメージ +50%
 owner.currentDiceAction.ApplyTremorBreakRateAdder(50);
 </code></pre>

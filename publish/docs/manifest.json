@@ -797,6 +797,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.DeconExtension.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.DeconExtension.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.DeconExtension",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.DeconExtension.yml\" sourcestartlinenumber=\"1\">A class of Deconstructions</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.Derive.Decrease1StackOnRoundEnd.yml",
       "output": {
         ".html": {
@@ -3229,6 +3243,48 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "LimbufOfHermes",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.Request.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.Request.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime.Request",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.Response.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.Response.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime.Response",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime",
       "Summary": null
     },
     {

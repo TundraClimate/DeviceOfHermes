@@ -3991,6 +3991,28 @@ references:
   commentId: T:DeviceOfHermes.DeckExtension
   fullName: DeviceOfHermes.DeckExtension
   nameWithType: DeckExtension
+- uid: DeviceOfHermes.DeconExtension
+  name: DeconExtension
+  href: api/DeviceOfHermes.DeconExtension.html
+  commentId: T:DeviceOfHermes.DeconExtension
+  fullName: DeviceOfHermes.DeconExtension
+  nameWithType: DeconExtension
+- uid: DeviceOfHermes.DeconExtension.Deconstruct(LorId,System.String@,System.Int32@)
+  name: Deconstruct(LorId, out string, out int)
+  href: api/DeviceOfHermes.DeconExtension.html#DeviceOfHermes_DeconExtension_Deconstruct_LorId_System_String__System_Int32__
+  commentId: M:DeviceOfHermes.DeconExtension.Deconstruct(LorId,System.String@,System.Int32@)
+  name.vb: Deconstruct(LorId, String, Integer)
+  fullName: DeviceOfHermes.DeconExtension.Deconstruct(LorId, out string, out int)
+  fullName.vb: DeviceOfHermes.DeconExtension.Deconstruct(LorId, String, Integer)
+  nameWithType: DeconExtension.Deconstruct(LorId, out string, out int)
+  nameWithType.vb: DeconExtension.Deconstruct(LorId, String, Integer)
+- uid: DeviceOfHermes.DeconExtension.Deconstruct*
+  name: Deconstruct
+  href: api/DeviceOfHermes.DeconExtension.html#DeviceOfHermes_DeconExtension_Deconstruct_
+  commentId: Overload:DeviceOfHermes.DeconExtension.Deconstruct
+  isSpec: "True"
+  fullName: DeviceOfHermes.DeconExtension.Deconstruct
+  nameWithType: DeconExtension.Deconstruct
 - uid: DeviceOfHermes.Derive
   name: DeviceOfHermes.Derive
   href: api/DeviceOfHermes.Derive.html
@@ -13934,6 +13956,105 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.StageBufListDetail.TryConsume
   nameWithType: StageBufListDetail.TryConsume
+- uid: NetCoreRuntime
+  name: NetCoreRuntime
+  href: api/NetCoreRuntime.html
+  commentId: N:NetCoreRuntime
+  fullName: NetCoreRuntime
+  nameWithType: NetCoreRuntime
+- uid: NetCoreRuntime.Request
+  name: Request
+  href: api/NetCoreRuntime.Request.html
+  commentId: T:NetCoreRuntime.Request
+  fullName: NetCoreRuntime.Request
+  nameWithType: Request
+- uid: NetCoreRuntime.Request.Parse(System.Byte[])
+  name: Parse(byte[])
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_Parse_System_Byte___
+  commentId: M:NetCoreRuntime.Request.Parse(System.Byte[])
+  name.vb: Parse(Byte())
+  fullName: NetCoreRuntime.Request.Parse(byte[])
+  fullName.vb: NetCoreRuntime.Request.Parse(Byte())
+  nameWithType: Request.Parse(byte[])
+  nameWithType.vb: Request.Parse(Byte())
+- uid: NetCoreRuntime.Request.Parse*
+  name: Parse
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_Parse_
+  commentId: Overload:NetCoreRuntime.Request.Parse
+  isSpec: "True"
+  fullName: NetCoreRuntime.Request.Parse
+  nameWithType: Request.Parse
+- uid: NetCoreRuntime.Request.RequestBody
+  name: RequestBody
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_RequestBody
+  commentId: P:NetCoreRuntime.Request.RequestBody
+  fullName: NetCoreRuntime.Request.RequestBody
+  nameWithType: Request.RequestBody
+- uid: NetCoreRuntime.Request.RequestBody*
+  name: RequestBody
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_RequestBody_
+  commentId: Overload:NetCoreRuntime.Request.RequestBody
+  isSpec: "True"
+  fullName: NetCoreRuntime.Request.RequestBody
+  nameWithType: Request.RequestBody
+- uid: NetCoreRuntime.Request.RequestType
+  name: RequestType
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_RequestType
+  commentId: P:NetCoreRuntime.Request.RequestType
+  fullName: NetCoreRuntime.Request.RequestType
+  nameWithType: Request.RequestType
+- uid: NetCoreRuntime.Request.RequestType*
+  name: RequestType
+  href: api/NetCoreRuntime.Request.html#NetCoreRuntime_Request_RequestType_
+  commentId: Overload:NetCoreRuntime.Request.RequestType
+  isSpec: "True"
+  fullName: NetCoreRuntime.Request.RequestType
+  nameWithType: Request.RequestType
+- uid: NetCoreRuntime.Response
+  name: Response
+  href: api/NetCoreRuntime.Response.html
+  commentId: T:NetCoreRuntime.Response
+  fullName: NetCoreRuntime.Response
+  nameWithType: Response
+- uid: NetCoreRuntime.Response.Body
+  name: Body
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_Body
+  commentId: P:NetCoreRuntime.Response.Body
+  fullName: NetCoreRuntime.Response.Body
+  nameWithType: Response.Body
+- uid: NetCoreRuntime.Response.Body*
+  name: Body
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_Body_
+  commentId: Overload:NetCoreRuntime.Response.Body
+  isSpec: "True"
+  fullName: NetCoreRuntime.Response.Body
+  nameWithType: Response.Body
+- uid: NetCoreRuntime.Response.Success
+  name: Success
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_Success
+  commentId: P:NetCoreRuntime.Response.Success
+  fullName: NetCoreRuntime.Response.Success
+  nameWithType: Response.Success
+- uid: NetCoreRuntime.Response.Success*
+  name: Success
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_Success_
+  commentId: Overload:NetCoreRuntime.Response.Success
+  isSpec: "True"
+  fullName: NetCoreRuntime.Response.Success
+  nameWithType: Response.Success
+- uid: NetCoreRuntime.Response.ToBytes(NetCoreRuntime.Response)
+  name: ToBytes(Response)
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_ToBytes_NetCoreRuntime_Response_
+  commentId: M:NetCoreRuntime.Response.ToBytes(NetCoreRuntime.Response)
+  fullName: NetCoreRuntime.Response.ToBytes(NetCoreRuntime.Response)
+  nameWithType: Response.ToBytes(Response)
+- uid: NetCoreRuntime.Response.ToBytes*
+  name: ToBytes
+  href: api/NetCoreRuntime.Response.html#NetCoreRuntime_Response_ToBytes_
+  commentId: Overload:NetCoreRuntime.Response.ToBytes
+  isSpec: "True"
+  fullName: NetCoreRuntime.Response.ToBytes
+  nameWithType: Response.ToBytes
 - uid: ScrapOfHermes
   name: ScrapOfHermes
   href: api/ScrapOfHermes.html

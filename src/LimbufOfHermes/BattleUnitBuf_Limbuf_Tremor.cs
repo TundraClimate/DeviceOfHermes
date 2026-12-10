@@ -62,7 +62,7 @@ public class BattleUnitBuf_Limbuf_Tremor : LimbufBase
     public List<BattleUnitBuf> GetConversionTremor()
     {
         return base._owner.bufListDetail.GetActivatedBufList()
-                .FindAll(buf => buf is BattleUnitBuf_Limbuf_Tremor && buf.GetType() != typeof(BattleUnitBuf_Limbuf_Tremor) && buf.GetType() != typeof(BattleUnitBuf_Limbuf_TremorSuperposition));
+                .FindAll(buf => buf is BattleUnitBuf_Limbuf_Tremor t && t.active && !buf.IsDestroyed() && buf.GetType() != typeof(BattleUnitBuf_Limbuf_Tremor) && buf.GetType() != typeof(BattleUnitBuf_Limbuf_TremorSuperposition));
     }
 
     /// <summary>Returns current tremor</summary>
