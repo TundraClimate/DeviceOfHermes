@@ -1,4 +1,5 @@
 mod cli;
+mod workshop;
 
 use std::collections::HashMap;
 use std::ffi::OsString;
@@ -8,7 +9,6 @@ use std::io;
 use std::path::{Path, PathBuf};
 
 use liqtal::vimli;
-use liqtal::workshop::{ItemUpdateInfo, SteamworksError, VERBOSE, Workshop};
 
 use inquire::{InquireError, Select, Text};
 
@@ -17,6 +17,7 @@ use serde::{Deserialize, Serialize};
 use clap::Parser;
 
 use cli::Cli;
+use workshop::{ItemUpdateInfo, SteamworksError, VERBOSE, Workshop};
 
 #[derive(thiserror::Error)]
 enum AppError {

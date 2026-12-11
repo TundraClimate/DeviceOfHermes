@@ -10,6 +10,8 @@ liqtal = { path = "../liqtal" }
 serde = { version = "1.0.229", features = ["derive"] }
 thiserror.workspace = true
 toml = "1.2.3"
+steamworks = "0.13.1"
+gag = "1.0.0"
 
 [target.'cfg(target_os = "windows")'.dependencies]
 junction = "2.1.0"
