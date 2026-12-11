@@ -189,6 +189,7 @@ public class AdvancedBehaviourAction : BehaviourActionBase
         {
             view?.unitBottomStatUI?.SetIdentityLightActive(true);
             view?.charAppearance?.ChangeLayer("UI_WORLD");
+            view?.charAppearance?.ChangeColor(Color.white, 1f);
             view?.unitBottomStatUI?.ChangeLayer("UI_WORLD", "UI_WORLD");
             view?.unitBottomStatUI?.ChangeChildCanvasOrder("Character", 0);
             view?.model?.OnLayerChanged("UI_WORLD");
@@ -199,6 +200,7 @@ public class AdvancedBehaviourAction : BehaviourActionBase
         {
             view?.unitBottomStatUI?.SetIdentityLightActive(false);
             view?.charAppearance?.ChangeLayer("Character");
+            view?.charAppearance?.ChangeColor(Color.grey, 1f);
             view?.unitBottomStatUI?.ChangeLayer("CharacterUI", "Character");
             view?.unitBottomStatUI?.ChangeChildCanvasOrder("CharacterUI", 0);
             view?.charAppearance?.ChangeMotion(ActionDetail.Default);
