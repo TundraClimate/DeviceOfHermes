@@ -69,6 +69,12 @@ public static class KeywordBufExtender
 
                 var key = $"TundraClimate_DeviceOfHermes_KeywordBufExtender_{prop.DeclaringType.Assembly.GetName().Name}_{prop.DeclaringType.Name}_{prop.Name}__{target.Name}";
 
+                key = key.Replace(",", "_");
+                key = key.Replace("\"", "_");
+                key = key.Replace("'", "_");
+                key = key.Replace("-", "_");
+                key = key.Replace(".", "_");
+
                 if (EnumExtender.TryGetValueOf(key, out KeywordBuf res)
                     || EnumExtender.TryFindUnnamedValue((KeywordBuf)94, null, false, out res)
                     && EnumExtender.TryAddName(key, res, false)
