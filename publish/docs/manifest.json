@@ -1511,6 +1511,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.Prob.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.Prob.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.Prob",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.Prob.yml\" sourcestartlinenumber=\"1\">Prob class</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.Remainder.yml",
       "output": {
         ".html": {
@@ -4400,6 +4414,16 @@
       "output": {
         ".html": {
           "relative_path": "docs/personal-levelupui.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/prob.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/prob.html"
         }
       },
       "version": ""

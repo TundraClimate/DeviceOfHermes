@@ -5871,6 +5871,41 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.PassiveResolver.LockIfExists
   nameWithType: PassiveResolver.LockIfExists
+- uid: DeviceOfHermes.Prob
+  name: Prob
+  href: api/DeviceOfHermes.Prob.html
+  commentId: T:DeviceOfHermes.Prob
+  fullName: DeviceOfHermes.Prob
+  nameWithType: Prob
+- uid: DeviceOfHermes.Prob.Either
+  name: Either
+  href: api/DeviceOfHermes.Prob.html#DeviceOfHermes_Prob_Either
+  commentId: P:DeviceOfHermes.Prob.Either
+  fullName: DeviceOfHermes.Prob.Either
+  nameWithType: Prob.Either
+- uid: DeviceOfHermes.Prob.Either*
+  name: Either
+  href: api/DeviceOfHermes.Prob.html#DeviceOfHermes_Prob_Either_
+  commentId: Overload:DeviceOfHermes.Prob.Either
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prob.Either
+  nameWithType: Prob.Either
+- uid: DeviceOfHermes.Prob.Success(System.Single)
+  name: Success(float)
+  href: api/DeviceOfHermes.Prob.html#DeviceOfHermes_Prob_Success_System_Single_
+  commentId: M:DeviceOfHermes.Prob.Success(System.Single)
+  name.vb: Success(Single)
+  fullName: DeviceOfHermes.Prob.Success(float)
+  fullName.vb: DeviceOfHermes.Prob.Success(Single)
+  nameWithType: Prob.Success(float)
+  nameWithType.vb: Prob.Success(Single)
+- uid: DeviceOfHermes.Prob.Success*
+  name: Success
+  href: api/DeviceOfHermes.Prob.html#DeviceOfHermes_Prob_Success_
+  commentId: Overload:DeviceOfHermes.Prob.Success
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prob.Success
+  nameWithType: Prob.Success
 - uid: DeviceOfHermes.Remainder
   name: Remainder
   href: api/DeviceOfHermes.Remainder.html

@@ -48,6 +48,8 @@
       href: keywordbuf-extender.md
     - name: PassiveResolver
       href: passive-resolver.md
+    - name: Prob
+      href: prob.md
     - name: Remainder
       href: remainder.md
     - name: RencounterEvent
