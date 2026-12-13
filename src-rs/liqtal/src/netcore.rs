@@ -75,12 +75,6 @@ fn start_errlog_thread(mut stderr: ChildStderr) {
     });
 }
 
-fn restart() -> io::Result<()> {
-    let path = PATH.get().unwrap();
-
-    open(path)
-}
-
 pub fn close() -> io::Result<()> {
     let mut server = server().lock().unwrap();
 
@@ -136,14 +130,6 @@ pub struct Response {
 fn request(request: Request) -> io::Result<Response> {
     let json = serde_json::to_string(&request).unwrap();
     let message = json.as_bytes();
-
-    {
-        let mut server = server().lock().unwrap();
-
-        if server.child.try_wait()?.is_some() {
-            restart()?;
-        }
-    }
 
     send(message)?;
 
