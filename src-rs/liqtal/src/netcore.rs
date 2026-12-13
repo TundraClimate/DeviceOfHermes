@@ -1,8 +1,9 @@
 use std::ffi::{CString, c_char};
 use std::io::{self, Read, Write};
 use std::path::{Path, PathBuf};
-use std::process::{Child, ChildStdin, ChildStdout, Command, Stdio};
+use std::process::{Child, ChildStderr, ChildStdin, ChildStdout, Command, Stdio};
 use std::sync::{Mutex, OnceLock};
+use std::thread;
 
 use serde::{Deserialize, Serialize};
 
@@ -38,7 +39,10 @@ pub fn open(exe: &Path) -> io::Result<()> {
     let mut child = Command::new(exe)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
         .spawn()?;
+
+    start_errlog_thread(child.stderr.take().unwrap());
 
     SERVER.get_or_init(|| {
         Mutex::new(Proc {
@@ -51,6 +55,24 @@ pub fn open(exe: &Path) -> io::Result<()> {
     PATH.get_or_init(|| exe.to_path_buf());
 
     Ok(())
+}
+
+fn start_errlog_thread(mut stderr: ChildStderr) {
+    thread::spawn(move || {
+        let mut buffer = [0u8; 4096];
+
+        loop {
+            match stderr.read(&mut buffer) {
+                Err(e) if e.kind() == io::ErrorKind::Interrupted => continue,
+                Ok(0) | Err(_) => break,
+                Ok(n) => {
+                    let out = String::from_utf8_lossy(&buffer[..n]);
+
+                    log(out);
+                }
+            }
+        }
+    });
 }
 
 fn restart() -> io::Result<()> {

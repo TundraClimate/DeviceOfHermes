@@ -31,6 +31,7 @@ internal class FFI
         var log = Encoding.UTF8.GetString(bytes);
 
         Hermes.Say(log);
+        Console.WriteLine($"[Dub] {log}");
     }
 
     static Log logger = OnLog;
