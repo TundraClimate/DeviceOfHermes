@@ -1,7 +1,7 @@
 use std::io::{self, Read, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Child, ChildStdin, ChildStdout, Command, Stdio};
-use std::sync::{LazyLock, OnceLock, RwLock};
+use std::sync::{Mutex, OnceLock};
 
 use serde::{Deserialize, Serialize};
 
@@ -15,19 +15,24 @@ struct Proc {
 
 static PATH: OnceLock<PathBuf> = OnceLock::new();
 
-static SERVER: LazyLock<RwLock<Option<Proc>>> = LazyLock::new(|| RwLock::new(None));
+static SERVER: OnceLock<Mutex<Proc>> = OnceLock::new();
+
+fn server() -> &'static Mutex<Proc> {
+    SERVER.get().unwrap()
+}
 
 pub fn open(exe: &Path) -> io::Result<()> {
-    let mut server = SERVER.write().unwrap();
     let mut child = Command::new(exe)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
         .spawn()?;
 
-    *server = Some(Proc {
-        stdin: child.stdin.take().unwrap(),
-        stdout: child.stdout.take().unwrap(),
-        child,
+    SERVER.get_or_init(|| {
+        Mutex::new(Proc {
+            stdin: child.stdin.take().unwrap(),
+            stdout: child.stdout.take().unwrap(),
+            child,
+        })
     });
 
     PATH.get_or_init(|| exe.to_path_buf());
@@ -42,44 +47,36 @@ fn restart() -> io::Result<()> {
 }
 
 pub fn close() -> io::Result<()> {
-    let mut server = SERVER.write().unwrap();
+    let mut server = server().lock().unwrap();
 
-    if let Some(ref mut server) = *server {
-        server.child.kill()?;
-    }
-
-    *server = None;
+    server.child.kill()?;
 
     Ok(())
 }
 
 fn send(data: &[u8]) -> io::Result<()> {
-    if let Some(ref mut server) = *SERVER.write().unwrap() {
-        let len = (data.len() as i32).to_le_bytes();
+    let mut server = server().lock().unwrap();
+    let len = (data.len() as i32).to_le_bytes();
 
-        server.stdin.write_all(&len)?;
-        server.stdin.write_all(data)?;
-        server.stdin.flush()?;
-    }
+    server.stdin.write_all(&len)?;
+    server.stdin.write_all(data)?;
+    server.stdin.flush()?;
 
     Ok(())
 }
 
 fn receive() -> io::Result<Vec<u8>> {
-    if let Some(ref mut server) = *SERVER.write().unwrap() {
-        let mut header = [0u8; 4];
+    let mut server = server().lock().unwrap();
+    let mut header = [0u8; 4];
 
-        server.stdout.read_exact(&mut header)?;
+    server.stdout.read_exact(&mut header)?;
 
-        let len = i32::from_le_bytes(header) as usize;
-        let mut data = vec![0u8; len];
+    let len = i32::from_le_bytes(header) as usize;
+    let mut data = vec![0u8; len];
 
-        server.stdout.read_exact(&mut data)?;
+    server.stdout.read_exact(&mut data)?;
 
-        return Ok(data);
-    }
-
-    Ok(vec![])
+    Ok(data)
 }
 
 #[derive(Deserialize, Serialize)]
@@ -105,34 +102,20 @@ fn request(request: Request) -> io::Result<Response> {
     let json = serde_json::to_string(&request).unwrap();
     let message = json.as_bytes();
 
-    let exec = {
-        let s = &mut *SERVER.write().unwrap();
+    {
+        let mut server = server().lock().unwrap();
 
-        match *s {
-            None => false,
-            Some(ref mut p) => {
-                if p.child.try_wait()?.is_some() {
-                    restart()?;
-                }
-
-                true
-            }
+        if server.child.try_wait()?.is_some() {
+            restart()?;
         }
-    };
-
-    if exec {
-        send(message)?;
-
-        let res = receive()?;
-        let res = serde_json::from_slice(&res).unwrap();
-
-        return Ok(res);
     }
 
-    Ok(Response {
-        success: -3,
-        body: String::new(),
-    })
+    send(message)?;
+
+    let res = receive()?;
+    let res = serde_json::from_slice(&res).unwrap();
+
+    Ok(res)
 }
 
 pub fn request_ping() -> io::Result<i32> {
