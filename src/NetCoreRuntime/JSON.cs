@@ -14,7 +14,7 @@ public class Request
 
     public string RequestType { get; set; } = "";
 
-    public byte[] RequestBody { get; set; } = [];
+    public string RequestBody { get; set; } = "";
 }
 
 public class Response
@@ -26,5 +26,5 @@ public class Response
 
     public int Success { get; set; }
 
-    public byte[] Body { get; set; } = [];
+    public string Body { get; set; } = "";
 }

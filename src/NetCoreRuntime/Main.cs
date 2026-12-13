@@ -15,9 +15,9 @@ static class NetCoreRuntime
 
             byte[] outdata = req!.RequestType switch
             {
-                "Ping" => Response.ToBytes(new Response { Success = 0, Body = [] }),
+                "Ping" => Response.ToBytes(new Response { Success = 0, Body = "Pong" }),
 
-                _ => Response.ToBytes(new Response { Success = -3, Body = [] }),
+                _ => Response.ToBytes(new Response { Success = -3, Body = "" }),
             };
 
             await FlushData(stdout, outdata);

@@ -6,8 +6,6 @@ use std::sync::{Mutex, OnceLock};
 
 use serde::{Deserialize, Serialize};
 
-use base64::{Engine, engine::general_purpose::STANDARD};
-
 pub type Debug = extern "C" fn(*const c_char);
 
 pub static LOGGER: Mutex<Option<Debug>> = Mutex::new(None);
@@ -136,7 +134,7 @@ fn request(request: Request) -> io::Result<Response> {
 pub fn request_ping() -> io::Result<i32> {
     request(Request {
         request_type: RequestType::Ping,
-        request_body: STANDARD.encode(b""),
+        request_body: "".to_string(),
     })
     .map(|r| r.success)
 }
