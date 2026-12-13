@@ -21,6 +21,8 @@ internal class HermesBootStrap : DiceCardAbilityBase
 
             var runtimePath = Path.Combine(Path.GetDirectoryName(typeof(HermesBootStrap).GetAsmDirectory()), "Executable", "NetCoreRuntime.exe");
 
+            NetCore.FFI.InitLogger();
+
             NetCore.FFI.Init(runtimePath);
 
             NetCore.FFI.Ping();

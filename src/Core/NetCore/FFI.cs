@@ -9,6 +9,37 @@ internal class FFI
 {
     const string Dll = "dependencies_native/liqtal_ffi.dll";
 
+    [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
+    delegate void Log(IntPtr log);
+
+    [DllImport(Dll, CallingConvention = CallingConvention.Cdecl)]
+    static extern void SetLogger(Log logger);
+
+    static void OnLog(IntPtr ptr)
+    {
+        var length = 0;
+
+        while (Marshal.ReadByte(ptr, length) != 0)
+        {
+            length++;
+        }
+
+        var bytes = new byte[length];
+
+        Marshal.Copy(ptr, bytes, 0, length);
+
+        var log = Encoding.UTF8.GetString(bytes);
+
+        Hermes.Say(log);
+    }
+
+    static Log logger = OnLog;
+
+    public static void InitLogger()
+    {
+        SetLogger(logger);
+    }
+
     [DllImport(Dll, CallingConvention = CallingConvention.Cdecl)]
     static extern int Init(byte[] path, UIntPtr pathLen);
 

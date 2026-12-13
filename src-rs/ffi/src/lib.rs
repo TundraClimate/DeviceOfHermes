@@ -1,10 +1,15 @@
 #![allow(clippy::missing_safety_doc)]
 
-use liqtal::netcore;
+use liqtal::netcore::{self, Debug, LOGGER};
 
 use std::panic;
 use std::path::Path;
 use std::slice;
+
+#[unsafe(no_mangle)]
+pub unsafe extern "C" fn SetLogger(logger: Option<Debug>) {
+    *LOGGER.lock().unwrap() = logger;
+}
 
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn Init(path: *const u8, path_len: usize) -> i32 {

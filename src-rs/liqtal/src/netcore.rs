@@ -1,3 +1,4 @@
+use std::ffi::{CString, c_char};
 use std::io::{self, Read, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Child, ChildStdin, ChildStdout, Command, Stdio};
@@ -6,6 +7,20 @@ use std::sync::{Mutex, OnceLock};
 use serde::{Deserialize, Serialize};
 
 use base64::{Engine, engine::general_purpose::STANDARD};
+
+pub type Debug = extern "C" fn(*const c_char);
+
+pub static LOGGER: Mutex<Option<Debug>> = Mutex::new(None);
+
+pub fn log(log: impl AsRef<str>) {
+    let log = log.as_ref();
+
+    if let Some(ref mut logger) = *LOGGER.lock().unwrap() {
+        let log = CString::new(log).unwrap();
+
+        logger(log.as_ptr());
+    }
+}
 
 struct Proc {
     child: Child,
