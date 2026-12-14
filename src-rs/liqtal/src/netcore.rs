@@ -9,6 +9,8 @@ use serde::{Deserialize, Serialize};
 
 pub type Debug = extern "C" fn(*const c_char);
 
+pub type Base64Encoded = String;
+
 pub static LOGGER: Mutex<Option<Debug>> = Mutex::new(None);
 
 pub fn log(log: impl AsRef<str>) {
@@ -111,6 +113,7 @@ fn receive() -> io::Result<Vec<u8>> {
 #[derive(Deserialize, Serialize)]
 pub enum RequestType {
     Ping,
+    Compile,
 }
 
 #[derive(Deserialize, Serialize)]
@@ -146,4 +149,54 @@ pub fn request_ping() -> io::Result<i32> {
     })
     .inspect(|r| log(&r.body))
     .map(|r| r.success)
+}
+
+#[derive(Deserialize, Serialize)]
+#[serde(rename_all = "PascalCase")]
+pub struct CompileRequest {
+    sources: Vec<String>,
+    references: Vec<PathBuf>,
+}
+
+#[derive(Deserialize, Serialize)]
+#[serde(rename_all = "PascalCase")]
+pub struct CompileResponse {
+    success: bool,
+    assembly: Base64Encoded,
+    diagnostics: Vec<String>,
+}
+
+impl CompileResponse {
+    pub fn unpack(self) -> Result<Base64Encoded, Vec<String>> {
+        if self.success {
+            Ok(self.assembly)
+        } else {
+            Err(self.diagnostics)
+        }
+    }
+}
+
+pub fn request_compile(
+    sources: &[impl AsRef<str>],
+    references: &[PathBuf],
+) -> io::Result<CompileResponse> {
+    let sources = sources.iter().map(|s| s.as_ref().to_string()).collect();
+    let references = references.to_vec();
+
+    let req = CompileRequest {
+        sources,
+        references,
+    };
+
+    let request_body = serde_json::to_string(&req).unwrap();
+
+    let req = Request {
+        request_type: RequestType::Compile,
+        request_body,
+    };
+
+    let res = request(req)?;
+    let res = serde_json::from_str::<CompileResponse>(&res.body).unwrap();
+
+    Ok(res)
 }

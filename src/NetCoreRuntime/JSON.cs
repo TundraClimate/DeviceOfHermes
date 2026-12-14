@@ -28,3 +28,29 @@ public class Response
 
     public string Body { get; set; } = "";
 }
+
+public class CompileRequest
+{
+    public static CompileRequest Parse(string text)
+    {
+        return JsonSerializer.Deserialize<CompileRequest>(text)!;
+    }
+
+    public string[] Sources { get; set; } = [];
+
+    public string[] References { get; set; } = [];
+}
+
+public class CompileResponse
+{
+    public static string ToString(CompileResponse self)
+    {
+        return JsonSerializer.Serialize(self);
+    }
+
+    public bool Success { get; set; }
+
+    public byte[] Assembly { get; set; } = [];
+
+    public string[] Diagnostics { get; set; } = [];
+}

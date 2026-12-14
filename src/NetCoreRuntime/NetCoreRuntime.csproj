@@ -17,8 +17,7 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp"
-                      Version="5.9.0"
-                      PrivateAssets="all" />
+                      Version="5.9.0" />
   </ItemGroup>
 
 </Project>

@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
 using UnityEngine;
@@ -95,6 +96,126 @@ internal class FFI
         else
         {
             Hermes.Say($"NetCore Ping: failed");
+        }
+    }
+
+    [DllImport(Dll, CallingConvention = CallingConvention.Cdecl)]
+    static extern void FreeStr(IntPtr ptr);
+
+    [DllImport(Dll, CallingConvention = CallingConvention.Cdecl)]
+    static extern void FreeStrs(IntPtr ptr, int count);
+
+    [DllImport(Dll, CallingConvention = CallingConvention.Cdecl)]
+    static extern int CompileRequest(
+        IntPtr sources,
+        int sourcesCount,
+        IntPtr references,
+        int referencesCount,
+        out IntPtr assembly,
+        out IntPtr diagnostics,
+        out int diagnosticsCount
+    );
+
+    static IntPtr[] Alloc(string[] data)
+    {
+        var ptrs = new IntPtr[data.Length];
+
+        for (var i = 0; data.Length > i; i++)
+        {
+            var bytes = Encoding.UTF8.GetBytes(data[i] + "\0");
+            var allocated = Marshal.AllocHGlobal(bytes.Length);
+
+            ptrs[i] = allocated;
+
+            Marshal.Copy(bytes, 0, allocated, bytes.Length);
+        }
+
+        return ptrs;
+    }
+
+    static void Free(IntPtr[] allocated)
+    {
+        foreach (var ptr in allocated)
+        {
+            if (ptr != IntPtr.Zero)
+            {
+                Marshal.FreeHGlobal(ptr);
+            }
+        }
+    }
+
+    static string[] CurReferences => AppDomain.CurrentDomain.GetAssemblies()
+        .Filter(asm => !asm.IsDynamic)
+        .Map(asm => asm.Location)
+        .Filter(loc => !string.IsNullOrEmpty(loc))
+        .ToArray();
+
+    public static Assembly? Compile(string[] sources, out string[] diagnostics)
+    {
+        if (sources.Length == 0)
+        {
+            sources = [""];
+        }
+
+        IntPtr[] sPtrs = [];
+        IntPtr[] rPtrs = [];
+
+        diagnostics = [];
+
+        try
+        {
+            sPtrs = Alloc(sources);
+            rPtrs = Alloc(CurReferences);
+
+            var sgHdl = GCHandle.Alloc(sPtrs, GCHandleType.Pinned);
+            var rgHdl = GCHandle.Alloc(rPtrs, GCHandleType.Pinned);
+
+            var assembly = IntPtr.Zero;
+            var diags = IntPtr.Zero;
+            var diagsCount = 0;
+
+            try
+            {
+                var res = CompileRequest(sgHdl.AddrOfPinnedObject(), sPtrs.Length, rgHdl.AddrOfPinnedObject(), rPtrs.Length, out assembly, out diags, out diagsCount);
+
+                if (res == 0)
+                {
+                    var asm = Marshal.PtrToStringUTF8(assembly);
+                    var assemblyBytes = Convert.FromBase64String(asm);
+
+                    return Assembly.Load(assemblyBytes);
+                }
+
+                var resDiags = new string[diagsCount];
+
+                for (var i = 0; diagsCount > i; i++)
+                {
+                    var item = Marshal.ReadIntPtr(diags, i * IntPtr.Size);
+
+                    resDiags[i] = Marshal.PtrToStringUTF8(item);
+                }
+
+                diagnostics = resDiags;
+
+                return null;
+            }
+            finally
+            {
+                sgHdl.Free();
+                rgHdl.Free();
+
+                FreeStr(assembly);
+
+                if (diagsCount > 0)
+                {
+                    FreeStrs(diags, diagsCount);
+                }
+            }
+        }
+        finally
+        {
+            Free(sPtrs);
+            Free(rPtrs);
         }
     }
 }

@@ -16,6 +16,7 @@ static class NetCoreRuntime
             byte[] outdata = req!.RequestType switch
             {
                 "Ping" => Response.ToBytes(new Response { Success = 0, Body = "Pong" }),
+                "Compile" => Response.ToBytes(new Response { Success = 0, Body = CompileResponse.ToString(Compiler.Compile(CompileRequest.Parse(req.RequestBody))) }),
 
                 _ => Response.ToBytes(new Response { Success = -3, Body = "" }),
             };
