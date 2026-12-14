@@ -144,5 +144,6 @@ pub fn request_ping() -> io::Result<i32> {
         request_type: RequestType::Ping,
         request_body: "".to_string(),
     })
+    .inspect(|r| log(&r.body))
     .map(|r| r.success)
 }
