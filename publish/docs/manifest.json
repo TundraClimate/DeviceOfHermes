@@ -3261,6 +3261,48 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.CompileRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.CompileRequest.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime.CompileRequest",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.CompileResponse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.CompileResponse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime.CompileResponse",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/NetCoreRuntime.Compiler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetCoreRuntime.Compiler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetCoreRuntime.Compiler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/NetCoreRuntime.Request.yml",
       "output": {
         ".html": {

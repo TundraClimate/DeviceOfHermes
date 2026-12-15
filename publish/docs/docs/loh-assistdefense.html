@@ -105,6 +105,27 @@ owner.bufListDetail.AddKeywordBufThisRoundByCard(LimKeywordBuf.AssistDefense, 1)
 // ページが援護防御ページかどうか
 card.IsAssistDefenseCard();
 </code></pre>
+<p>カスタム援護防御を作成することも可能です。</p>
+<pre><code class="lang-cs">// カスタム援護防御本体
+class BattleUnitBuf_CustomAssistDefense : BattleUnitBuf_Limbuf_AssistDefense
+{
+    // keywordIdの変更
+    protected override string keywordId =&gt; &quot;MyCustomAssistDefense&quot;;
+
+    // Noneか固有のものにしないと既存の援護防御に吸収される
+    public override KeywordBuf bufType =&gt; KeywordBuf.None;
+
+    // --- 他固有効果
+}
+
+// バフを付与
+owner.bufListDetail.AddBuf(new BattleUnitBuf_CustomAssistDefense());
+</code></pre>
+<p><code>BattleUnitBuf_Limbuf_AssistDefenseCard</code>は先頭にあるものを参照して援護防御を行います。<br>
+以下のように追加することで更新を行うことが出来ます。</p>
+<pre><code class="lang-cs">owner.bufListDetail.GetActivatedBufList().Insert(0, new BattleUnitBuf_Limbuf_AssistDefenseCard(id));
+</code></pre>
+<p>追加したバフを除去することで元の援護防御ページに戻すことも可能です。</p>
 <h2 id="events">Events</h2>
 <h3 id="ilimbufonassistdefenseonassistdefensebattleunitmodel-victim"><code>ILimbuf.OnAssistDefense.OnAssistDefense(BattleUnitModel victim)</code></h3>
 <p>援護防御を発動させたときに実行されます。</p>
