@@ -75,21 +75,21 @@
 220010 = ["Group"]
 
 # Zwei association#1
-221001 = ["Fixer", "2Assoc"]
-121001 = ["Fixer", "2Assoc"]
-121002 = ["Fixer", "2Assoc"]
-121003 = ["Fixer", "2Assoc"]
-121004 = ["Fixer", "2Assoc"]
+221001 = ["Fixer", "2Assoc", "South"]
+121001 = ["Fixer", "2Assoc", "South"]
+121002 = ["Fixer", "2Assoc", "South"]
+121003 = ["Fixer", "2Assoc", "South"]
+121004 = ["Fixer", "2Assoc", "South"]
 
 # Zwei association#2
-120002 = ["Fixer", "2Assoc"]
-220002 = ["Fixer", "2Assoc"]
+120002 = ["Fixer", "2Assoc", "South"]
+220002 = ["Fixer", "2Assoc", "South"]
 
 # Zewi association#3
-120004 = ["Fixer", "2Assoc"]
-220004 = ["Fixer", "2Assoc"]
-120003 = ["Fixer", "2Assoc"]
-220003 = ["Fixer", "2Assoc"]
+120004 = ["Fixer", "2Assoc", "South"]
+220004 = ["Fixer", "2Assoc", "South"]
+120003 = ["Fixer", "2Assoc", "South"]
+220003 = ["Fixer", "2Assoc", "South"]
 
 # Molar office#1
 120006 = ["Fixer"]
@@ -167,14 +167,14 @@
 240017 = ["Group"]
 
 # Shi association#1
-141001 = ["Fixer", "4Assoc"]
-241001 = ["Fixer", "4Assoc"]
-140001 = ["Fixer", "4Assoc"]
-240001 = ["Fixer", "4Assoc"]
-140002 = ["Fixer", "4Assoc"]
-240002 = ["Fixer", "4Assoc"]
-140003 = ["Fixer", "4Assoc"]
-240003 = ["Fixer", "4Assoc"]
+141001 = ["Fixer", "4Assoc", "South"]
+241001 = ["Fixer", "4Assoc", "South"]
+140001 = ["Fixer", "4Assoc", "South"]
+240001 = ["Fixer", "4Assoc", "South"]
+140002 = ["Fixer", "4Assoc", "South"]
+240002 = ["Fixer", "4Assoc", "South"]
+140003 = ["Fixer", "4Assoc", "South"]
+240003 = ["Fixer", "4Assoc", "South"]
 
 # Circus#1
 140008 = ["Group"]
@@ -233,16 +233,16 @@
 150013 = ["Fixer", "Color"]
 
 # Liu2#1
-150001 = ["Fixer", "6Assoc"]
-250001 = ["Fixer", "6Assoc"]
+150001 = ["Fixer", "6Assoc", "South"]
+250001 = ["Fixer", "6Assoc", "South"]
 
 # Liu2#2
-150002 = ["Fixer", "6Assoc"]
-250002 = ["Fixer", "6Assoc"]
-150003 = ["Fixer", "6Assoc"]
-250003 = ["Fixer", "6Assoc"]
-150004 = ["Fixer", "6Assoc"]
-250004 = ["Fixer", "6Assoc"]
+150002 = ["Fixer", "6Assoc", "South"]
+250002 = ["Fixer", "6Assoc", "South"]
+150003 = ["Fixer", "6Assoc", "South"]
+250003 = ["Fixer", "6Assoc", "South"]
+150004 = ["Fixer", "6Assoc", "South"]
+250004 = ["Fixer", "6Assoc", "South"]
 
 # Cane office#1
 150010 = ["Fixer"]
@@ -266,12 +266,12 @@
 150022 = ["Fixer", "Color"]
 
 # Liu1#1
-150019 = ["Fixer", "6Assoc"]
-250019 = ["Fixer", "6Assoc"]
-150020 = ["Fixer", "6Assoc"]
-150021 = ["Fixer", "6Assoc"]
-150018 = ["Fixer", "6Assoc"]
-250018 = ["Fixer", "6Assoc"]
+150019 = ["Fixer", "6Assoc", "South"]
+250019 = ["Fixer", "6Assoc", "South"]
+150020 = ["Fixer", "6Assoc", "South"]
+150021 = ["Fixer", "6Assoc", "South"]
+150018 = ["Fixer", "6Assoc", "South"]
+250018 = ["Fixer", "6Assoc", "South"]
 
 # RCorp#1
 150026 = ["RCorp"]
@@ -300,11 +300,11 @@
 250035 = ["Fixer", "Color"]
 
 # Xiao#1
-150036 = ["Fixer", "6Assoc"]
-250036 = ["Fixer", "6Assoc"]
-150038 = ["Fixer", "6Assoc"]
-150037 = ["Fixer", "6Assoc"]
-250037 = ["Fixer", "6Assoc"]
+150036 = ["Fixer", "6Assoc", "South"]
+250036 = ["Fixer", "6Assoc", "South"]
+150038 = ["Fixer", "6Assoc", "South"]
+150037 = ["Fixer", "6Assoc", "South"]
+250037 = ["Fixer", "6Assoc", "South"]
 
 # RCorpReturns#1
 150030 = ["RCorp"]
@@ -316,17 +316,17 @@
 150031 = ["RCorp"]
 
 # Hana#1
-160001 = ["Fixer", "1Assoc"]
-160101 = ["Fixer", "1Assoc"]
-260001 = ["Fixer", "1Assoc"]
-160002 = ["Fixer", "1Assoc"]
-260002 = ["Fixer", "1Assoc"]
-160003 = ["Fixer", "1Assoc"]
-260003 = ["Fixer", "1Assoc"]
+160001 = ["Fixer", "1Assoc", "South"]
+160101 = ["Fixer", "1Assoc", "South"]
+260001 = ["Fixer", "1Assoc", "South"]
+160002 = ["Fixer", "1Assoc", "South"]
+260002 = ["Fixer", "1Assoc", "South"]
+160003 = ["Fixer", "1Assoc", "South"]
+260003 = ["Fixer", "1Assoc", "South"]
 
 # Hana#2
-160004 = ["Fixer", "1Assoc"]
-260004 = ["Fixer", "1Assoc"]
+160004 = ["Fixer", "1Assoc", "South"]
+260004 = ["Fixer", "1Assoc", "South"]
 
 # Band#1
 1301011 = ["Group"]
@@ -436,10 +436,10 @@
 234001 = ["Fixer"]
 
 # Seven
-143002 = ["Fixer", "7Assoc"]
-243002 = ["Fixer", "7Assoc"]
-143001 = ["Fixer", "7Assoc"]
-243001 = ["Fixer", "7Assoc"]
+143002 = ["Fixer", "7Assoc", "South"]
+243002 = ["Fixer", "7Assoc", "South"]
+143001 = ["Fixer", "7Assoc", "South"]
+243001 = ["Fixer", "7Assoc", "South"]
 
 # Geomgye
 143003 = ["Group", "Geomgye"]
@@ -458,8 +458,8 @@
 252002 = ["Group"]
 
 # Udjat
-153001 = ["Fixer", "Group"]
-253001 = ["Fixer", "Group"]
+153001 = ["Fixer", "Group", "Udjat"]
+253001 = ["Fixer", "Group", "Udjat"]
 
 # Mirae
 154001 = ["Group"]

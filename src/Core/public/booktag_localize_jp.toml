@@ -38,6 +38,8 @@
 "Geomgye" = "剣契"
 "Kurokumo" = "黒雲会"
 
+"Udjat" = "ウアジェト"
+
 "Fixer" = "フィクサー"
 
 "Color" = "特色"
@@ -61,3 +63,8 @@
 "Head" = "頭"
 "Eye" = "目"
 "Claw" = "足爪"
+
+"North" = "北部"
+"East" = "東部"
+"West" = "西部"
+"South" = "南部"
