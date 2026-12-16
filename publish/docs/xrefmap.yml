@@ -2785,6 +2785,43 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedTakeDamage.StyledDamage
   nameWithType: AdvancedTakeDamage.StyledDamage
+- uid: DeviceOfHermes.AutoImplicitAttribute
+  name: AutoImplicitAttribute
+  href: api/DeviceOfHermes.AutoImplicitAttribute.html
+  commentId: T:DeviceOfHermes.AutoImplicitAttribute
+  fullName: DeviceOfHermes.AutoImplicitAttribute
+  nameWithType: AutoImplicitAttribute
+- uid: DeviceOfHermes.AutoImplicitAttribute.#ctor(System.String,System.Type[])
+  name: AutoImplicitAttribute(string, params Type[])
+  href: api/DeviceOfHermes.AutoImplicitAttribute.html#DeviceOfHermes_AutoImplicitAttribute__ctor_System_String_System_Type___
+  commentId: M:DeviceOfHermes.AutoImplicitAttribute.#ctor(System.String,System.Type[])
+  name.vb: New(String, ParamArray Type())
+  fullName: DeviceOfHermes.AutoImplicitAttribute.AutoImplicitAttribute(string, params System.Type[])
+  fullName.vb: DeviceOfHermes.AutoImplicitAttribute.New(String, ParamArray System.Type())
+  nameWithType: AutoImplicitAttribute.AutoImplicitAttribute(string, params Type[])
+  nameWithType.vb: AutoImplicitAttribute.New(String, ParamArray Type())
+- uid: DeviceOfHermes.AutoImplicitAttribute.#ctor*
+  name: AutoImplicitAttribute
+  href: api/DeviceOfHermes.AutoImplicitAttribute.html#DeviceOfHermes_AutoImplicitAttribute__ctor_
+  commentId: Overload:DeviceOfHermes.AutoImplicitAttribute.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: DeviceOfHermes.AutoImplicitAttribute.AutoImplicitAttribute
+  fullName.vb: DeviceOfHermes.AutoImplicitAttribute.New
+  nameWithType: AutoImplicitAttribute.AutoImplicitAttribute
+  nameWithType.vb: AutoImplicitAttribute.New
+- uid: DeviceOfHermes.AutoImplicitAttribute.body
+  name: body
+  href: api/DeviceOfHermes.AutoImplicitAttribute.html#DeviceOfHermes_AutoImplicitAttribute_body
+  commentId: F:DeviceOfHermes.AutoImplicitAttribute.body
+  fullName: DeviceOfHermes.AutoImplicitAttribute.body
+  nameWithType: AutoImplicitAttribute.body
+- uid: DeviceOfHermes.AutoImplicitAttribute.targets
+  name: targets
+  href: api/DeviceOfHermes.AutoImplicitAttribute.html#DeviceOfHermes_AutoImplicitAttribute_targets
+  commentId: F:DeviceOfHermes.AutoImplicitAttribute.targets
+  fullName: DeviceOfHermes.AutoImplicitAttribute.targets
+  nameWithType: AutoImplicitAttribute.targets
 - uid: DeviceOfHermes.AutoMapSetter
   name: AutoMapSetter
   href: api/DeviceOfHermes.AutoMapSetter.html
@@ -5871,6 +5908,60 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.PassiveResolver.LockIfExists
   nameWithType: PassiveResolver.LockIfExists
+- uid: DeviceOfHermes.Prelude
+  name: Prelude
+  href: api/DeviceOfHermes.Prelude.html
+  commentId: T:DeviceOfHermes.Prelude
+  fullName: DeviceOfHermes.Prelude
+  nameWithType: Prelude
+- uid: DeviceOfHermes.Prelude.Log(System.Object)
+  name: Log(object)
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_Log_System_Object_
+  commentId: M:DeviceOfHermes.Prelude.Log(System.Object)
+  name.vb: Log(Object)
+  fullName: DeviceOfHermes.Prelude.Log(object)
+  fullName.vb: DeviceOfHermes.Prelude.Log(Object)
+  nameWithType: Prelude.Log(object)
+  nameWithType.vb: Prelude.Log(Object)
+- uid: DeviceOfHermes.Prelude.Log*
+  name: Log
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_Log_
+  commentId: Overload:DeviceOfHermes.Prelude.Log
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prelude.Log
+  nameWithType: Prelude.Log
+- uid: DeviceOfHermes.Prelude.LogErr(System.Object)
+  name: LogErr(object)
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_LogErr_System_Object_
+  commentId: M:DeviceOfHermes.Prelude.LogErr(System.Object)
+  name.vb: LogErr(Object)
+  fullName: DeviceOfHermes.Prelude.LogErr(object)
+  fullName.vb: DeviceOfHermes.Prelude.LogErr(Object)
+  nameWithType: Prelude.LogErr(object)
+  nameWithType.vb: Prelude.LogErr(Object)
+- uid: DeviceOfHermes.Prelude.LogErr*
+  name: LogErr
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_LogErr_
+  commentId: Overload:DeviceOfHermes.Prelude.LogErr
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prelude.LogErr
+  nameWithType: Prelude.LogErr
+- uid: DeviceOfHermes.Prelude.LogWarn(System.Object)
+  name: LogWarn(object)
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_LogWarn_System_Object_
+  commentId: M:DeviceOfHermes.Prelude.LogWarn(System.Object)
+  name.vb: LogWarn(Object)
+  fullName: DeviceOfHermes.Prelude.LogWarn(object)
+  fullName.vb: DeviceOfHermes.Prelude.LogWarn(Object)
+  nameWithType: Prelude.LogWarn(object)
+  nameWithType.vb: Prelude.LogWarn(Object)
+- uid: DeviceOfHermes.Prelude.LogWarn*
+  name: LogWarn
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_LogWarn_
+  commentId: Overload:DeviceOfHermes.Prelude.LogWarn
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prelude.LogWarn
+  nameWithType: Prelude.LogWarn
 - uid: DeviceOfHermes.Prob
   name: Prob
   href: api/DeviceOfHermes.Prob.html

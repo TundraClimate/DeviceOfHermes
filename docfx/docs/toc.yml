@@ -2,6 +2,8 @@
   href: table-of-content.md
 - name: DeviceOfHermes
   items:
+    - name: Prelude
+      href: prelude.md
     - name: AdditionalOnlyCard
       href: additional-onlycard.md
     - name: AdvancedAreaEffect

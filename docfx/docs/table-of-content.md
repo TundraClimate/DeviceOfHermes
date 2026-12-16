@@ -2,6 +2,9 @@
 
 ## `using DeviceOfHermes;`
 
+DeviceOfHermesの組み込みメソッドを取り込むなら...  
+[Prelude](prelude.md)
+
 専用ページを新たに追加したいなら...  
 [AdditionalOnlyCard](additional-onlycard.md)
 
