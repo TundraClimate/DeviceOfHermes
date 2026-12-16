@@ -8,7 +8,7 @@ internal static class DiagnosticExt
     {
         public static DiagnosticDescriptor Debug => new("CDC0000", "Debug title", "Debug: {0}", "Debug category", DiagnosticSeverity.Info, true);
 
-        public static DiagnosticDescriptor MustBePartial => new("CDC0001", "Class must be declured partial", "A class '{0}' must be declured partial", USAGE, DiagnosticSeverity.Error, true);
+        public static DiagnosticDescriptor MustBePartial => new("CDC0001", "Class must be declared partial", "A class '{0}' must be declared partial", USAGE, DiagnosticSeverity.Error, true);
 
         public static DiagnosticDescriptor MustSpecifyTemplate => new("CDC0002", "Derive arguments must be specified Template type", "A class specified '{0}' is not Template type", USAGE, DiagnosticSeverity.Error, true);
 

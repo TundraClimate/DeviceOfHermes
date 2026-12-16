@@ -114,16 +114,13 @@ internal static class Derive
         var ns = SyntaxFactory.NamespaceDeclaration(SyntaxFactory.ParseName(info.Applies.ContainingNamespace.ToDisplayString()))
             .AddMembers(cls);
 
-        var fileName = $"CADUCEUS_{info.Applies.ToDisplayString()}.g.cs";
+        var fileName = $"CADUCEUS_Derive_{info.Applies.ToDisplayString()}.g.cs";
         var compilation = SyntaxFactory.CompilationUnit().AddMembers(ns)
             .NormalizeWhitespace().ToFullString();
 
         ctx.AddSource(fileName, compilation);
     }
 }
-
-
-record struct Result<T>(T Value, ImmutableArray<Diagnostic> Diagnostics);
 
 record struct ImplementInfo(INamedTypeSymbol Applies, ImmutableArray<INamedTypeSymbol> Templates);
 
