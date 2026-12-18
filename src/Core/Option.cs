@@ -4,14 +4,9 @@ using System.Diagnostics.CodeAnalysis;
 namespace DeviceOfHermes;
 
 /// <summary>Rust like option type</summary>
-public readonly struct Option<T> : IEnumerable<T>
+public readonly struct Option<T>(T? value) : IEnumerable<T>
 {
-    internal Option(T? value)
-    {
-        _value = value;
-    }
-
-    readonly T? _value;
+    readonly T? _value = value;
 
     /// <summary>Returns true if value is not null</summary>
     public bool IsSome() => _value is not null;
