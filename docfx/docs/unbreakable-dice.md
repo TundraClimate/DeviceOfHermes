@@ -86,3 +86,13 @@ ApplyBrokenStatBonus(statBonus);
 破壊されたダイスにボーナスを適用します。
 
 - `statBonus`: 加算するボーナスです。
+
+### `ChainBreak(IEnumerable<BattleDiceBehavior>)`
+
+```cs
+UnbreakableDice.ChainBreak(dice);
+```
+
+引数として与えた`UnbreakableDice`を全て起動して保存します。
+
+- `dice`: 対象のダイスです。

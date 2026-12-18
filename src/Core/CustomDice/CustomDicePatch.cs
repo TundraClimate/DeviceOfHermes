@@ -162,21 +162,7 @@ internal static class CustomDicePatch
                         UnbreakableDice.Stash.Add(owner, new());
                     }
 
-                    foreach (var abi in beh.abilityList)
-                    {
-                        if (abi is UnbreakableDice unb)
-                        {
-                            unb._isBreaked = true;
-                        }
-                    }
-
-                    if (beh.TargetDice?.card.speedDiceResultValue is int targetNum)
-                    {
-                        if (targetNum >= beh.card.speedDiceResultValue)
-                        {
-                            beh.card.speedDiceResultValue = targetNum + 1;
-                        }
-                    }
+                    UnbreakableDice.ConvertToBrokenDice(beh);
 
                     UnbreakableDice.Stash[owner].Enqueue(beh);
                 }

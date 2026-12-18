@@ -3692,6 +3692,22 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.CustomDice.UnbreakableDice.ApplyBrokenStatBonus
   nameWithType: UnbreakableDice.ApplyBrokenStatBonus
+- uid: DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak(System.Collections.Generic.IEnumerable{BattleDiceBehavior})
+  name: ChainBreak(IEnumerable<BattleDiceBehavior>)
+  href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_ChainBreak_System_Collections_Generic_IEnumerable_BattleDiceBehavior__
+  commentId: M:DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak(System.Collections.Generic.IEnumerable{BattleDiceBehavior})
+  name.vb: ChainBreak(IEnumerable(Of BattleDiceBehavior))
+  fullName: DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak(System.Collections.Generic.IEnumerable<BattleDiceBehavior>)
+  fullName.vb: DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak(System.Collections.Generic.IEnumerable(Of BattleDiceBehavior))
+  nameWithType: UnbreakableDice.ChainBreak(IEnumerable<BattleDiceBehavior>)
+  nameWithType.vb: UnbreakableDice.ChainBreak(IEnumerable(Of BattleDiceBehavior))
+- uid: DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak*
+  name: ChainBreak
+  href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_ChainBreak_
+  commentId: Overload:DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak
+  isSpec: "True"
+  fullName: DeviceOfHermes.CustomDice.UnbreakableDice.ChainBreak
+  nameWithType: UnbreakableDice.ChainBreak
 - uid: DeviceOfHermes.CustomDice.UnbreakableDice.IsBreaked
   name: IsBreaked
   href: api/DeviceOfHermes.CustomDice.UnbreakableDice.html#DeviceOfHermes_CustomDice_UnbreakableDice_IsBreaked

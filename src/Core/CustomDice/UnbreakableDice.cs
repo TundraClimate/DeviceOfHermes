@@ -81,6 +81,47 @@ public class UnbreakableDice : AdvancedDiceBase
         statDice.ApplyDiceStatBonus(bonus);
     }
 
+    /// <summary>Break unbreakable dice chain</summary>
+    public static void ChainBreak(IEnumerable<BattleDiceBehavior> behs)
+    {
+        foreach (var beh in behs)
+        {
+            ConvertToBrokenDice(beh);
+        }
+
+        foreach (var beh in behs.Filter(b => UnbreakableDice.IsUnbreakableDice(b) && !UnbreakableDice.IsBreakedDice(b)))
+        {
+            if (beh.card?.owner is BattleUnitModel owner)
+            {
+                if (!Stash.ContainsKey(owner))
+                {
+                    Stash[owner] = [];
+                }
+
+                Stash[owner].Enqueue(beh);
+            }
+        }
+    }
+
+    internal static void ConvertToBrokenDice(BattleDiceBehavior beh)
+    {
+        foreach (var abi in beh.abilityList)
+        {
+            if (abi is UnbreakableDice unb)
+            {
+                unb._isBreaked = true;
+            }
+        }
+
+        if (beh.TargetDice?.card.speedDiceResultValue is int targetNum)
+        {
+            if (targetNum >= beh.card.speedDiceResultValue)
+            {
+                beh.card.speedDiceResultValue = targetNum + 1;
+            }
+        }
+    }
+
     /// <summary>A dice is breaked</summary>
     public bool IsBreaked => _isBreaked;
 
