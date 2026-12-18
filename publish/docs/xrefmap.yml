@@ -5763,6 +5763,408 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.NoPatchMethod.StartParryingNoPatch
   nameWithType: NoPatchMethod.StartParryingNoPatch
+- uid: DeviceOfHermes.NoneValue
+  name: NoneValue
+  href: api/DeviceOfHermes.NoneValue.html
+  commentId: T:DeviceOfHermes.NoneValue
+  fullName: DeviceOfHermes.NoneValue
+  nameWithType: NoneValue
+- uid: DeviceOfHermes.OptEnumerator`1
+  name: OptEnumerator<T>
+  href: api/DeviceOfHermes.OptEnumerator-1.html
+  commentId: T:DeviceOfHermes.OptEnumerator`1
+  name.vb: OptEnumerator(Of T)
+  fullName: DeviceOfHermes.OptEnumerator<T>
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T)
+  nameWithType: OptEnumerator<T>
+  nameWithType.vb: OptEnumerator(Of T)
+- uid: DeviceOfHermes.OptEnumerator`1.#ctor(`0)
+  name: OptEnumerator(T?)
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1__ctor__0_
+  commentId: M:DeviceOfHermes.OptEnumerator`1.#ctor(`0)
+  name.vb: New(T)
+  fullName: DeviceOfHermes.OptEnumerator<T>.OptEnumerator(T?)
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).New(T)
+  nameWithType: OptEnumerator<T>.OptEnumerator(T?)
+  nameWithType.vb: OptEnumerator(Of T).New(T)
+- uid: DeviceOfHermes.OptEnumerator`1.#ctor*
+  name: OptEnumerator
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1__ctor_
+  commentId: Overload:DeviceOfHermes.OptEnumerator`1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: DeviceOfHermes.OptEnumerator<T>.OptEnumerator
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).New
+  nameWithType: OptEnumerator<T>.OptEnumerator
+  nameWithType.vb: OptEnumerator(Of T).New
+- uid: DeviceOfHermes.OptEnumerator`1.Current
+  name: Current
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Current
+  commentId: P:DeviceOfHermes.OptEnumerator`1.Current
+  fullName: DeviceOfHermes.OptEnumerator<T>.Current
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Current
+  nameWithType: OptEnumerator<T>.Current
+  nameWithType.vb: OptEnumerator(Of T).Current
+- uid: DeviceOfHermes.OptEnumerator`1.Current*
+  name: Current
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Current_
+  commentId: Overload:DeviceOfHermes.OptEnumerator`1.Current
+  isSpec: "True"
+  fullName: DeviceOfHermes.OptEnumerator<T>.Current
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Current
+  nameWithType: OptEnumerator<T>.Current
+  nameWithType.vb: OptEnumerator(Of T).Current
+- uid: DeviceOfHermes.OptEnumerator`1.Dispose
+  name: Dispose()
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Dispose
+  commentId: M:DeviceOfHermes.OptEnumerator`1.Dispose
+  fullName: DeviceOfHermes.OptEnumerator<T>.Dispose()
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Dispose()
+  nameWithType: OptEnumerator<T>.Dispose()
+  nameWithType.vb: OptEnumerator(Of T).Dispose()
+- uid: DeviceOfHermes.OptEnumerator`1.Dispose*
+  name: Dispose
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Dispose_
+  commentId: Overload:DeviceOfHermes.OptEnumerator`1.Dispose
+  isSpec: "True"
+  fullName: DeviceOfHermes.OptEnumerator<T>.Dispose
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Dispose
+  nameWithType: OptEnumerator<T>.Dispose
+  nameWithType.vb: OptEnumerator(Of T).Dispose
+- uid: DeviceOfHermes.OptEnumerator`1.MoveNext
+  name: MoveNext()
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_MoveNext
+  commentId: M:DeviceOfHermes.OptEnumerator`1.MoveNext
+  fullName: DeviceOfHermes.OptEnumerator<T>.MoveNext()
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).MoveNext()
+  nameWithType: OptEnumerator<T>.MoveNext()
+  nameWithType.vb: OptEnumerator(Of T).MoveNext()
+- uid: DeviceOfHermes.OptEnumerator`1.MoveNext*
+  name: MoveNext
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_MoveNext_
+  commentId: Overload:DeviceOfHermes.OptEnumerator`1.MoveNext
+  isSpec: "True"
+  fullName: DeviceOfHermes.OptEnumerator<T>.MoveNext
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).MoveNext
+  nameWithType: OptEnumerator<T>.MoveNext
+  nameWithType.vb: OptEnumerator(Of T).MoveNext
+- uid: DeviceOfHermes.OptEnumerator`1.Reset
+  name: Reset()
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Reset
+  commentId: M:DeviceOfHermes.OptEnumerator`1.Reset
+  fullName: DeviceOfHermes.OptEnumerator<T>.Reset()
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Reset()
+  nameWithType: OptEnumerator<T>.Reset()
+  nameWithType.vb: OptEnumerator(Of T).Reset()
+- uid: DeviceOfHermes.OptEnumerator`1.Reset*
+  name: Reset
+  href: api/DeviceOfHermes.OptEnumerator-1.html#DeviceOfHermes_OptEnumerator_1_Reset_
+  commentId: Overload:DeviceOfHermes.OptEnumerator`1.Reset
+  isSpec: "True"
+  fullName: DeviceOfHermes.OptEnumerator<T>.Reset
+  fullName.vb: DeviceOfHermes.OptEnumerator(Of T).Reset
+  nameWithType: OptEnumerator<T>.Reset
+  nameWithType.vb: OptEnumerator(Of T).Reset
+- uid: DeviceOfHermes.OptionExt
+  name: OptionExt
+  href: api/DeviceOfHermes.OptionExt.html
+  commentId: T:DeviceOfHermes.OptionExt
+  fullName: DeviceOfHermes.OptionExt
+  nameWithType: OptionExt
+- uid: DeviceOfHermes.Option`1
+  name: Option<T>
+  href: api/DeviceOfHermes.Option-1.html
+  commentId: T:DeviceOfHermes.Option`1
+  name.vb: Option(Of T)
+  fullName: DeviceOfHermes.Option<T>
+  fullName.vb: DeviceOfHermes.Option(Of T)
+  nameWithType: Option<T>
+  nameWithType.vb: Option(Of T)
+- uid: DeviceOfHermes.Option`1.Equals(DeviceOfHermes.Option{`0})
+  name: Equals(Option<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Equals_DeviceOfHermes_Option__0__
+  commentId: M:DeviceOfHermes.Option`1.Equals(DeviceOfHermes.Option{`0})
+  name.vb: Equals(Option(Of T))
+  fullName: DeviceOfHermes.Option<T>.Equals(DeviceOfHermes.Option<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).Equals(DeviceOfHermes.Option(Of T))
+  nameWithType: Option<T>.Equals(Option<T>)
+  nameWithType.vb: Option(Of T).Equals(Option(Of T))
+- uid: DeviceOfHermes.Option`1.Equals(System.Object)
+  name: Equals(object)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Equals_System_Object_
+  commentId: M:DeviceOfHermes.Option`1.Equals(System.Object)
+  name.vb: Equals(Object)
+  fullName: DeviceOfHermes.Option<T>.Equals(object)
+  fullName.vb: DeviceOfHermes.Option(Of T).Equals(Object)
+  nameWithType: Option<T>.Equals(object)
+  nameWithType.vb: Option(Of T).Equals(Object)
+- uid: DeviceOfHermes.Option`1.Equals*
+  name: Equals
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Equals_
+  commentId: Overload:DeviceOfHermes.Option`1.Equals
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.Equals
+  fullName.vb: DeviceOfHermes.Option(Of T).Equals
+  nameWithType: Option<T>.Equals
+  nameWithType.vb: Option(Of T).Equals
+- uid: DeviceOfHermes.Option`1.Expect(System.String)
+  name: Expect(string)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Expect_System_String_
+  commentId: M:DeviceOfHermes.Option`1.Expect(System.String)
+  name.vb: Expect(String)
+  fullName: DeviceOfHermes.Option<T>.Expect(string)
+  fullName.vb: DeviceOfHermes.Option(Of T).Expect(String)
+  nameWithType: Option<T>.Expect(string)
+  nameWithType.vb: Option(Of T).Expect(String)
+- uid: DeviceOfHermes.Option`1.Expect*
+  name: Expect
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Expect_
+  commentId: Overload:DeviceOfHermes.Option`1.Expect
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.Expect
+  fullName.vb: DeviceOfHermes.Option(Of T).Expect
+  nameWithType: Option<T>.Expect
+  nameWithType.vb: Option(Of T).Expect
+- uid: DeviceOfHermes.Option`1.GetEnumerator
+  name: GetEnumerator()
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_GetEnumerator
+  commentId: M:DeviceOfHermes.Option`1.GetEnumerator
+  fullName: DeviceOfHermes.Option<T>.GetEnumerator()
+  fullName.vb: DeviceOfHermes.Option(Of T).GetEnumerator()
+  nameWithType: Option<T>.GetEnumerator()
+  nameWithType.vb: Option(Of T).GetEnumerator()
+- uid: DeviceOfHermes.Option`1.GetEnumerator*
+  name: GetEnumerator
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_GetEnumerator_
+  commentId: Overload:DeviceOfHermes.Option`1.GetEnumerator
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.GetEnumerator
+  fullName.vb: DeviceOfHermes.Option(Of T).GetEnumerator
+  nameWithType: Option<T>.GetEnumerator
+  nameWithType.vb: Option(Of T).GetEnumerator
+- uid: DeviceOfHermes.Option`1.GetHashCode
+  name: GetHashCode()
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_GetHashCode
+  commentId: M:DeviceOfHermes.Option`1.GetHashCode
+  fullName: DeviceOfHermes.Option<T>.GetHashCode()
+  fullName.vb: DeviceOfHermes.Option(Of T).GetHashCode()
+  nameWithType: Option<T>.GetHashCode()
+  nameWithType.vb: Option(Of T).GetHashCode()
+- uid: DeviceOfHermes.Option`1.GetHashCode*
+  name: GetHashCode
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_GetHashCode_
+  commentId: Overload:DeviceOfHermes.Option`1.GetHashCode
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.GetHashCode
+  fullName.vb: DeviceOfHermes.Option(Of T).GetHashCode
+  nameWithType: Option<T>.GetHashCode
+  nameWithType.vb: Option(Of T).GetHashCode
+- uid: DeviceOfHermes.Option`1.IsNone
+  name: IsNone()
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsNone
+  commentId: M:DeviceOfHermes.Option`1.IsNone
+  fullName: DeviceOfHermes.Option<T>.IsNone()
+  fullName.vb: DeviceOfHermes.Option(Of T).IsNone()
+  nameWithType: Option<T>.IsNone()
+  nameWithType.vb: Option(Of T).IsNone()
+- uid: DeviceOfHermes.Option`1.IsNone*
+  name: IsNone
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsNone_
+  commentId: Overload:DeviceOfHermes.Option`1.IsNone
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.IsNone
+  fullName.vb: DeviceOfHermes.Option(Of T).IsNone
+  nameWithType: Option<T>.IsNone
+  nameWithType.vb: Option(Of T).IsNone
+- uid: DeviceOfHermes.Option`1.IsNoneOr(System.Predicate{`0})
+  name: IsNoneOr(Predicate<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsNoneOr_System_Predicate__0__
+  commentId: M:DeviceOfHermes.Option`1.IsNoneOr(System.Predicate{`0})
+  name.vb: IsNoneOr(Predicate(Of T))
+  fullName: DeviceOfHermes.Option<T>.IsNoneOr(System.Predicate<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).IsNoneOr(System.Predicate(Of T))
+  nameWithType: Option<T>.IsNoneOr(Predicate<T>)
+  nameWithType.vb: Option(Of T).IsNoneOr(Predicate(Of T))
+- uid: DeviceOfHermes.Option`1.IsNoneOr*
+  name: IsNoneOr
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsNoneOr_
+  commentId: Overload:DeviceOfHermes.Option`1.IsNoneOr
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.IsNoneOr
+  fullName.vb: DeviceOfHermes.Option(Of T).IsNoneOr
+  nameWithType: Option<T>.IsNoneOr
+  nameWithType.vb: Option(Of T).IsNoneOr
+- uid: DeviceOfHermes.Option`1.IsSome
+  name: IsSome()
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsSome
+  commentId: M:DeviceOfHermes.Option`1.IsSome
+  fullName: DeviceOfHermes.Option<T>.IsSome()
+  fullName.vb: DeviceOfHermes.Option(Of T).IsSome()
+  nameWithType: Option<T>.IsSome()
+  nameWithType.vb: Option(Of T).IsSome()
+- uid: DeviceOfHermes.Option`1.IsSome*
+  name: IsSome
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsSome_
+  commentId: Overload:DeviceOfHermes.Option`1.IsSome
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.IsSome
+  fullName.vb: DeviceOfHermes.Option(Of T).IsSome
+  nameWithType: Option<T>.IsSome
+  nameWithType.vb: Option(Of T).IsSome
+- uid: DeviceOfHermes.Option`1.IsSomeAnd(System.Predicate{`0})
+  name: IsSomeAnd(Predicate<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsSomeAnd_System_Predicate__0__
+  commentId: M:DeviceOfHermes.Option`1.IsSomeAnd(System.Predicate{`0})
+  name.vb: IsSomeAnd(Predicate(Of T))
+  fullName: DeviceOfHermes.Option<T>.IsSomeAnd(System.Predicate<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).IsSomeAnd(System.Predicate(Of T))
+  nameWithType: Option<T>.IsSomeAnd(Predicate<T>)
+  nameWithType.vb: Option(Of T).IsSomeAnd(Predicate(Of T))
+- uid: DeviceOfHermes.Option`1.IsSomeAnd*
+  name: IsSomeAnd
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_IsSomeAnd_
+  commentId: Overload:DeviceOfHermes.Option`1.IsSomeAnd
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.IsSomeAnd
+  fullName.vb: DeviceOfHermes.Option(Of T).IsSomeAnd
+  nameWithType: Option<T>.IsSomeAnd
+  nameWithType.vb: Option(Of T).IsSomeAnd
+- uid: DeviceOfHermes.Option`1.Let(`0@)
+  name: Let(out T?)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Let__0__
+  commentId: M:DeviceOfHermes.Option`1.Let(`0@)
+  name.vb: Let(T)
+  fullName: DeviceOfHermes.Option<T>.Let(out T?)
+  fullName.vb: DeviceOfHermes.Option(Of T).Let(T)
+  nameWithType: Option<T>.Let(out T?)
+  nameWithType.vb: Option(Of T).Let(T)
+- uid: DeviceOfHermes.Option`1.Let*
+  name: Let
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Let_
+  commentId: Overload:DeviceOfHermes.Option`1.Let
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.Let
+  fullName.vb: DeviceOfHermes.Option(Of T).Let
+  nameWithType: Option<T>.Let
+  nameWithType.vb: Option(Of T).Let
+- uid: DeviceOfHermes.Option`1.Unwrap
+  name: Unwrap()
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Unwrap
+  commentId: M:DeviceOfHermes.Option`1.Unwrap
+  fullName: DeviceOfHermes.Option<T>.Unwrap()
+  fullName.vb: DeviceOfHermes.Option(Of T).Unwrap()
+  nameWithType: Option<T>.Unwrap()
+  nameWithType.vb: Option(Of T).Unwrap()
+- uid: DeviceOfHermes.Option`1.Unwrap*
+  name: Unwrap
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Unwrap_
+  commentId: Overload:DeviceOfHermes.Option`1.Unwrap
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.Unwrap
+  fullName.vb: DeviceOfHermes.Option(Of T).Unwrap
+  nameWithType: Option<T>.Unwrap
+  nameWithType.vb: Option(Of T).Unwrap
+- uid: DeviceOfHermes.Option`1.UnwrapOr(`0)
+  name: UnwrapOr(T)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_UnwrapOr__0_
+  commentId: M:DeviceOfHermes.Option`1.UnwrapOr(`0)
+  fullName: DeviceOfHermes.Option<T>.UnwrapOr(T)
+  fullName.vb: DeviceOfHermes.Option(Of T).UnwrapOr(T)
+  nameWithType: Option<T>.UnwrapOr(T)
+  nameWithType.vb: Option(Of T).UnwrapOr(T)
+- uid: DeviceOfHermes.Option`1.UnwrapOr*
+  name: UnwrapOr
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_UnwrapOr_
+  commentId: Overload:DeviceOfHermes.Option`1.UnwrapOr
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.UnwrapOr
+  fullName.vb: DeviceOfHermes.Option(Of T).UnwrapOr
+  nameWithType: Option<T>.UnwrapOr
+  nameWithType.vb: Option(Of T).UnwrapOr
+- uid: DeviceOfHermes.Option`1.UnwrapOrElse(System.Func{`0})
+  name: UnwrapOrElse(Func<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_UnwrapOrElse_System_Func__0__
+  commentId: M:DeviceOfHermes.Option`1.UnwrapOrElse(System.Func{`0})
+  name.vb: UnwrapOrElse(Func(Of T))
+  fullName: DeviceOfHermes.Option<T>.UnwrapOrElse(System.Func<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).UnwrapOrElse(System.Func(Of T))
+  nameWithType: Option<T>.UnwrapOrElse(Func<T>)
+  nameWithType.vb: Option(Of T).UnwrapOrElse(Func(Of T))
+- uid: DeviceOfHermes.Option`1.UnwrapOrElse*
+  name: UnwrapOrElse
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_UnwrapOrElse_
+  commentId: Overload:DeviceOfHermes.Option`1.UnwrapOrElse
+  isSpec: "True"
+  fullName: DeviceOfHermes.Option<T>.UnwrapOrElse
+  fullName.vb: DeviceOfHermes.Option(Of T).UnwrapOrElse
+  nameWithType: Option<T>.UnwrapOrElse
+  nameWithType.vb: Option(Of T).UnwrapOrElse
+- uid: DeviceOfHermes.Option`1.op_Equality(DeviceOfHermes.Option{`0},DeviceOfHermes.Option{`0})
+  name: operator ==(Option<T>, Option<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Equality_DeviceOfHermes_Option__0__DeviceOfHermes_Option__0__
+  commentId: M:DeviceOfHermes.Option`1.op_Equality(DeviceOfHermes.Option{`0},DeviceOfHermes.Option{`0})
+  name.vb: =(Option(Of T), Option(Of T))
+  fullName: DeviceOfHermes.Option<T>.operator ==(DeviceOfHermes.Option<T>, DeviceOfHermes.Option<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).=(DeviceOfHermes.Option(Of T), DeviceOfHermes.Option(Of T))
+  nameWithType: Option<T>.operator ==(Option<T>, Option<T>)
+  nameWithType.vb: Option(Of T).=(Option(Of T), Option(Of T))
+- uid: DeviceOfHermes.Option`1.op_Equality*
+  name: operator ==
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Equality_
+  commentId: Overload:DeviceOfHermes.Option`1.op_Equality
+  isSpec: "True"
+  name.vb: =
+  fullName: DeviceOfHermes.Option<T>.operator ==
+  fullName.vb: DeviceOfHermes.Option(Of T).=
+  nameWithType: Option<T>.operator ==
+  nameWithType.vb: Option(Of T).=
+- uid: DeviceOfHermes.Option`1.op_Implicit(DeviceOfHermes.NoneValue)~DeviceOfHermes.Option{`0}
+  name: implicit operator Option<T>(NoneValue)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Implicit_DeviceOfHermes_NoneValue__DeviceOfHermes_Option__0_
+  commentId: M:DeviceOfHermes.Option`1.op_Implicit(DeviceOfHermes.NoneValue)~DeviceOfHermes.Option{`0}
+  name.vb: CType(NoneValue)
+  fullName: DeviceOfHermes.Option<T>.implicit operator DeviceOfHermes.Option<T>(DeviceOfHermes.NoneValue)
+  fullName.vb: DeviceOfHermes.Option(Of T).CType(DeviceOfHermes.NoneValue)
+  nameWithType: Option<T>.implicit operator Option<T>(NoneValue)
+  nameWithType.vb: Option(Of T).CType(NoneValue)
+- uid: DeviceOfHermes.Option`1.op_Implicit(DeviceOfHermes.SomeValue{`0})~DeviceOfHermes.Option{`0}
+  name: implicit operator Option<T>(SomeValue<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Implicit_DeviceOfHermes_SomeValue__0___DeviceOfHermes_Option__0_
+  commentId: M:DeviceOfHermes.Option`1.op_Implicit(DeviceOfHermes.SomeValue{`0})~DeviceOfHermes.Option{`0}
+  name.vb: CType(SomeValue(Of T))
+  fullName: DeviceOfHermes.Option<T>.implicit operator DeviceOfHermes.Option<T>(DeviceOfHermes.SomeValue<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).CType(DeviceOfHermes.SomeValue(Of T))
+  nameWithType: Option<T>.implicit operator Option<T>(SomeValue<T>)
+  nameWithType.vb: Option(Of T).CType(SomeValue(Of T))
+- uid: DeviceOfHermes.Option`1.op_Implicit*
+  name: implicit operator
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Implicit_
+  commentId: Overload:DeviceOfHermes.Option`1.op_Implicit
+  isSpec: "True"
+  name.vb: CType
+  fullName: DeviceOfHermes.Option<T>.implicit operator
+  fullName.vb: DeviceOfHermes.Option(Of T).CType
+  nameWithType: Option<T>.implicit operator
+  nameWithType.vb: Option(Of T).CType
+- uid: DeviceOfHermes.Option`1.op_Inequality(DeviceOfHermes.Option{`0},DeviceOfHermes.Option{`0})
+  name: operator !=(Option<T>, Option<T>)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Inequality_DeviceOfHermes_Option__0__DeviceOfHermes_Option__0__
+  commentId: M:DeviceOfHermes.Option`1.op_Inequality(DeviceOfHermes.Option{`0},DeviceOfHermes.Option{`0})
+  name.vb: <>(Option(Of T), Option(Of T))
+  fullName: DeviceOfHermes.Option<T>.operator !=(DeviceOfHermes.Option<T>, DeviceOfHermes.Option<T>)
+  fullName.vb: DeviceOfHermes.Option(Of T).<>(DeviceOfHermes.Option(Of T), DeviceOfHermes.Option(Of T))
+  nameWithType: Option<T>.operator !=(Option<T>, Option<T>)
+  nameWithType.vb: Option(Of T).<>(Option(Of T), Option(Of T))
+- uid: DeviceOfHermes.Option`1.op_Inequality*
+  name: operator !=
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_op_Inequality_
+  commentId: Overload:DeviceOfHermes.Option`1.op_Inequality
+  isSpec: "True"
+  name.vb: <>
+  fullName: DeviceOfHermes.Option<T>.operator !=
+  fullName.vb: DeviceOfHermes.Option(Of T).<>
+  nameWithType: Option<T>.operator !=
+  nameWithType.vb: Option(Of T).<>
 - uid: DeviceOfHermes.PackageInfo`1
   name: PackageInfo<T>
   href: api/DeviceOfHermes.PackageInfo-1.html
@@ -5978,6 +6380,35 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.Prelude.LogWarn
   nameWithType: Prelude.LogWarn
+- uid: DeviceOfHermes.Prelude.None
+  name: None
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_None
+  commentId: P:DeviceOfHermes.Prelude.None
+  fullName: DeviceOfHermes.Prelude.None
+  nameWithType: Prelude.None
+- uid: DeviceOfHermes.Prelude.None*
+  name: None
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_None_
+  commentId: Overload:DeviceOfHermes.Prelude.None
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prelude.None
+  nameWithType: Prelude.None
+- uid: DeviceOfHermes.Prelude.Some*
+  name: Some
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_Some_
+  commentId: Overload:DeviceOfHermes.Prelude.Some
+  isSpec: "True"
+  fullName: DeviceOfHermes.Prelude.Some
+  nameWithType: Prelude.Some
+- uid: DeviceOfHermes.Prelude.Some``1(``0)
+  name: Some<T>(T)
+  href: api/DeviceOfHermes.Prelude.html#DeviceOfHermes_Prelude_Some__1___0_
+  commentId: M:DeviceOfHermes.Prelude.Some``1(``0)
+  name.vb: Some(Of T)(T)
+  fullName: DeviceOfHermes.Prelude.Some<T>(T)
+  fullName.vb: DeviceOfHermes.Prelude.Some(Of T)(T)
+  nameWithType: Prelude.Some<T>(T)
+  nameWithType.vb: Prelude.Some(Of T)(T)
 - uid: DeviceOfHermes.Prob
   name: Prob
   href: api/DeviceOfHermes.Prob.html
@@ -7299,6 +7730,52 @@ references:
   commentId: F:DeviceOfHermes.ScheduleTiming.UseCard
   fullName: DeviceOfHermes.ScheduleTiming.UseCard
   nameWithType: ScheduleTiming.UseCard
+- uid: DeviceOfHermes.SomeValue`1
+  name: SomeValue<V>
+  href: api/DeviceOfHermes.SomeValue-1.html
+  commentId: T:DeviceOfHermes.SomeValue`1
+  name.vb: SomeValue(Of V)
+  fullName: DeviceOfHermes.SomeValue<V>
+  fullName.vb: DeviceOfHermes.SomeValue(Of V)
+  nameWithType: SomeValue<V>
+  nameWithType.vb: SomeValue(Of V)
+- uid: DeviceOfHermes.SomeValue`1.#ctor(`0)
+  name: SomeValue(V)
+  href: api/DeviceOfHermes.SomeValue-1.html#DeviceOfHermes_SomeValue_1__ctor__0_
+  commentId: M:DeviceOfHermes.SomeValue`1.#ctor(`0)
+  name.vb: New(V)
+  fullName: DeviceOfHermes.SomeValue<V>.SomeValue(V)
+  fullName.vb: DeviceOfHermes.SomeValue(Of V).New(V)
+  nameWithType: SomeValue<V>.SomeValue(V)
+  nameWithType.vb: SomeValue(Of V).New(V)
+- uid: DeviceOfHermes.SomeValue`1.#ctor*
+  name: SomeValue
+  href: api/DeviceOfHermes.SomeValue-1.html#DeviceOfHermes_SomeValue_1__ctor_
+  commentId: Overload:DeviceOfHermes.SomeValue`1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: DeviceOfHermes.SomeValue<V>.SomeValue
+  fullName.vb: DeviceOfHermes.SomeValue(Of V).New
+  nameWithType: SomeValue<V>.SomeValue
+  nameWithType.vb: SomeValue(Of V).New
+- uid: DeviceOfHermes.SomeValue`1.Deconstruct(`0@)
+  name: Deconstruct(out V)
+  href: api/DeviceOfHermes.SomeValue-1.html#DeviceOfHermes_SomeValue_1_Deconstruct__0__
+  commentId: M:DeviceOfHermes.SomeValue`1.Deconstruct(`0@)
+  name.vb: Deconstruct(V)
+  fullName: DeviceOfHermes.SomeValue<V>.Deconstruct(out V)
+  fullName.vb: DeviceOfHermes.SomeValue(Of V).Deconstruct(V)
+  nameWithType: SomeValue<V>.Deconstruct(out V)
+  nameWithType.vb: SomeValue(Of V).Deconstruct(V)
+- uid: DeviceOfHermes.SomeValue`1.Deconstruct*
+  name: Deconstruct
+  href: api/DeviceOfHermes.SomeValue-1.html#DeviceOfHermes_SomeValue_1_Deconstruct_
+  commentId: Overload:DeviceOfHermes.SomeValue`1.Deconstruct
+  isSpec: "True"
+  fullName: DeviceOfHermes.SomeValue<V>.Deconstruct
+  fullName.vb: DeviceOfHermes.SomeValue(Of V).Deconstruct
+  nameWithType: SomeValue<V>.Deconstruct
+  nameWithType.vb: SomeValue(Of V).Deconstruct
 - uid: DeviceOfHermes.SpeedDiceBuf
   name: SpeedDiceBuf
   href: api/DeviceOfHermes.SpeedDiceBuf.html

@@ -1497,6 +1497,62 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.NoneValue.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.NoneValue.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.NoneValue",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.NoneValue.yml\" sourcestartlinenumber=\"1\">None value wrapper</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.OptEnumerator-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.OptEnumerator-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.OptEnumerator<T>",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.OptEnumerator-1.yml\" sourcestartlinenumber=\"1\">Option enumerator</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.Option-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.Option-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.Option<T>",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.Option-1.yml\" sourcestartlinenumber=\"1\">Rust like option type</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.OptionExt.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.OptionExt.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.OptionExt",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.OptionExt.yml\" sourcestartlinenumber=\"1\">Rust like option type ext</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.PackageInfo-1.yml",
       "output": {
         ".html": {
@@ -1788,6 +1844,20 @@
       "IsMRef": true,
       "Title": "DeviceOfHermes.ScheduleTiming",
       "Summary": "<p sourcefile=\"api/DeviceOfHermes.ScheduleTiming.yml\" sourcestartlinenumber=\"1\">A timing of scheduled</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.SomeValue-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.SomeValue-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.SomeValue<V>",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.SomeValue-1.yml\" sourcestartlinenumber=\"1\">Some value wrapper</p>\n"
     },
     {
       "type": "ManagedReference",

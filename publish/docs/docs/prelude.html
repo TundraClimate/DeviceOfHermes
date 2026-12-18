@@ -102,6 +102,27 @@ LogWarn(&quot;Warn message&quot;);
 // UnityEngine.Debug.LogErrorに対応
 LogErr(&quot;Err message&quot;);
 </code></pre>
+<h1 id="optiont"><code>Option&lt;T&gt;</code></h1>
+<p>Rustの<code>Option</code>型を一部再現したものです。<br>
+<a href="https://doc.rust-lang.org/std/option/enum.Option.html">Rustのドキュメント</a>を参照してください。</p>
+<pre><code class="lang-cs">Option&lt;int&gt; num = Some(1);
+
+Option&lt;string&gt; maybe = None;
+
+if (num.Let(out int n))
+{
+    // num: 1
+    Log($&quot;num: {n}&quot;);
+}
+
+Option&lt;int&gt; v = num.Map(n =&gt; n + 100);
+
+// Noneの場合はぬるり
+int val = v.Unwrap();
+
+// val: 101
+Log($&quot;val: {val}&quot;)
+</code></pre>
 
 </article>
 
