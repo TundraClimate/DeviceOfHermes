@@ -378,6 +378,9 @@ internal static class ChainBattle
             });
 
             Manager?.OnArrived(unit);
+
+            unit.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitArrived>().Foreach(buf => buf.OnArrived());
+            unit.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitArrived>().Foreach(buf => buf.OnArrived());
         }
 
         static void RetreatUnit(Faction faction, List<BattleUnitModel> units)
@@ -390,6 +393,10 @@ internal static class ChainBattle
             foreach (var unit in units)
             {
                 Manager?.OnRetreat(unit);
+
+                unit.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitRetreat>().Foreach(buf => buf.OnRetreat());
+                unit.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitRetreat>().Foreach(buf => buf.OnRetreat());
+
                 unit.bufListDetail.GetActivatedBufList().OfType<ChainBattleRetreatBuf>().Foreach(buf => buf.OnRetreat());
                 unit.bufListDetail.GetActivatedBufList().RemoveAll(buf => buf is ChainBattleRetreatBuf);
 

@@ -3384,6 +3384,44 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.ChainBattleStageManager.OnRetreat
   nameWithType: ChainBattleStageManager.OnRetreat
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived
+  name: ChainBattleStageManager.OnUnitArrived
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.html
+  commentId: T:DeviceOfHermes.ChainBattleStageManager.OnUnitArrived
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived
+  nameWithType: ChainBattleStageManager.OnUnitArrived
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived
+  name: OnArrived()
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.html#DeviceOfHermes_ChainBattleStageManager_OnUnitArrived_OnArrived
+  commentId: M:DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived()
+  nameWithType: ChainBattleStageManager.OnUnitArrived.OnArrived()
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived*
+  name: OnArrived
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.html#DeviceOfHermes_ChainBattleStageManager_OnUnitArrived_OnArrived_
+  commentId: Overload:DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived
+  isSpec: "True"
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived
+  nameWithType: ChainBattleStageManager.OnUnitArrived.OnArrived
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat
+  name: ChainBattleStageManager.OnUnitRetreat
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.html
+  commentId: T:DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat
+  nameWithType: ChainBattleStageManager.OnUnitRetreat
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat
+  name: OnRetreat()
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRetreat_OnRetreat
+  commentId: M:DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat()
+  nameWithType: ChainBattleStageManager.OnUnitRetreat.OnRetreat()
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat*
+  name: OnRetreat
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRetreat_OnRetreat_
+  commentId: Overload:DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat
+  isSpec: "True"
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat
+  nameWithType: ChainBattleStageManager.OnUnitRetreat.OnRetreat
 - uid: DeviceOfHermes.CommonCoroutine
   name: CommonCoroutine
   href: api/DeviceOfHermes.CommonCoroutine.html
@@ -5880,6 +5918,25 @@ references:
   fullName.vb: DeviceOfHermes.Option(Of T)
   nameWithType: Option<T>
   nameWithType.vb: Option(Of T)
+- uid: DeviceOfHermes.Option`1.#ctor(`0)
+  name: Option(T?)
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1__ctor__0_
+  commentId: M:DeviceOfHermes.Option`1.#ctor(`0)
+  name.vb: New(T)
+  fullName: DeviceOfHermes.Option<T>.Option(T?)
+  fullName.vb: DeviceOfHermes.Option(Of T).New(T)
+  nameWithType: Option<T>.Option(T?)
+  nameWithType.vb: Option(Of T).New(T)
+- uid: DeviceOfHermes.Option`1.#ctor*
+  name: Option
+  href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1__ctor_
+  commentId: Overload:DeviceOfHermes.Option`1.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: DeviceOfHermes.Option<T>.Option
+  fullName.vb: DeviceOfHermes.Option(Of T).New
+  nameWithType: Option<T>.Option
+  nameWithType.vb: Option(Of T).New
 - uid: DeviceOfHermes.Option`1.Equals(DeviceOfHermes.Option{`0})
   name: Equals(Option<T>)
   href: api/DeviceOfHermes.Option-1.html#DeviceOfHermes_Option_1_Equals_DeviceOfHermes_Option__0__

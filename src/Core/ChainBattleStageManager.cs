@@ -37,4 +37,18 @@ public class ChainBattleStageManager : EnemyTeamStageManager
     }
 
     internal static List<SephirahType> TmpSelectedFloors = new();
+
+    /// <summary>Event handler the on unit arrived in chain battle</summary>
+    public interface OnUnitArrived
+    {
+        /// <summary>On unit arrived</summary>
+        public void OnArrived();
+    }
+
+    /// <summary>Event handler the on unit retreated in chain battle</summary>
+    public interface OnUnitRetreat
+    {
+        /// <summary>On unit retreated</summary>
+        public void OnRetreat();
+    }
 }

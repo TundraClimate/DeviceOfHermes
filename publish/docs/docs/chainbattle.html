@@ -130,6 +130,20 @@
 <p>※ 退却</p>
 <p><code>ChainBattleRetreatBuf</code>をbufListDetailにAddBufすると幕の終了時に退却します。<br>
 連続戦闘が有効でない場合も退却しますが、その場合帰ってきません。</p>
+<h2 id="events">Events</h2>
+<p>これらを<code>PassiveAbility</code>及び<code>BattleUnitBuf</code>に対して実装することで、イベントハンドラとして扱うことが出来ます。</p>
+<h3 id="chainbattlestagemanageronunitarrived"><code>ChainBattleStageManager.OnUnitArrived</code></h3>
+<pre><code class="lang-cs">public void OnArrived()
+{
+}
+</code></pre>
+<p>ユニットが退却解除されたときに実行されます。</p>
+<h3 id="chainbattlestagemanageronunitretreat"><code>ChainBattleStageManager.OnUnitRetreat</code></h3>
+<pre><code class="lang-cs">public void OnRetreat()
+{
+}
+</code></pre>
+<p>ユニットが退却したときに実行されます。</p>
 <h2 id="specified-usage">Specified usage</h2>
 <h3 id="chainbattlestagemanagerischainbattle"><code>ChainBattleStageManager.IsChainBattle</code></h3>
 <p>trueを返す場合、連続戦闘が有効化されます。</p>

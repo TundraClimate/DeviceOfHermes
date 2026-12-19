@@ -9,14 +9,15 @@
 
 連続戦闘システムは**接待単位で有効化**されます。  
 連続戦闘システムでは他の階層の司書を待機させて接待に挑むことが可能です。  
-指定司書を含むかどうかは接待によって設定できますが、デフォルトでは**含めない**設定になっています。  
+指定司書を含むかどうかは接待によって設定できますが、デフォルトでは**含めない**設定になっています。
 
 待機司書は戦闘中の司書が死亡・退却したときに戦闘に参加します。  
 幻想体ページは戦闘中の階のページが引き続き使用されます。
 
-連続戦闘システムは、`ChainBattleStageManager`を実装した`EnemyTeamStageManager`を作成・適用することで有効化されます。  
+連続戦闘システムは、`ChainBattleStageManager`を実装した`EnemyTeamStageManager`を作成・適用することで有効化されます。
 
-実装例:  
+実装例:
+
 ```cs
 public class EnemyTeamStageManager_TestStage : ChainBattleStageManager
 {
@@ -56,6 +57,30 @@ public class EnemyTeamStageManager_TestStage : ChainBattleStageManager
 
 `ChainBattleRetreatBuf`をbufListDetailにAddBufすると幕の終了時に退却します。  
 連続戦闘が有効でない場合も退却しますが、その場合帰ってきません。
+
+## Events
+
+これらを`PassiveAbility`及び`BattleUnitBuf`に対して実装することで、イベントハンドラとして扱うことが出来ます。
+
+### `ChainBattleStageManager.OnUnitArrived`
+
+```cs
+public void OnArrived()
+{
+}
+```
+
+ユニットが退却解除されたときに実行されます。
+
+### `ChainBattleStageManager.OnUnitRetreat`
+
+```cs
+public void OnRetreat()
+{
+}
+```
+
+ユニットが退却したときに実行されます。
 
 ## Specified usage
 
