@@ -3403,6 +3403,25 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitArrived.OnArrived
   nameWithType: ChainBattleStageManager.OnUnitArrived.OnArrived
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitInit
+  name: ChainBattleStageManager.OnUnitInit
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.html
+  commentId: T:DeviceOfHermes.ChainBattleStageManager.OnUnitInit
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitInit
+  nameWithType: ChainBattleStageManager.OnUnitInit
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear
+  name: OnInitRear()
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.html#DeviceOfHermes_ChainBattleStageManager_OnUnitInit_OnInitRear
+  commentId: M:DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear()
+  nameWithType: ChainBattleStageManager.OnUnitInit.OnInitRear()
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear*
+  name: OnInitRear
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.html#DeviceOfHermes_ChainBattleStageManager_OnUnitInit_OnInitRear_
+  commentId: Overload:DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear
+  isSpec: "True"
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitInit.OnInitRear
+  nameWithType: ChainBattleStageManager.OnUnitInit.OnInitRear
 - uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat
   name: ChainBattleStageManager.OnUnitRetreat
   href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.html
@@ -3422,6 +3441,44 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.OnRetreat
   nameWithType: ChainBattleStageManager.OnUnitRetreat.OnRetreat
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd
+  name: ChainBattleStageManager.OnUnitRoundEnd
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.html
+  commentId: T:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd
+  nameWithType: ChainBattleStageManager.OnUnitRoundEnd
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear
+  name: OnRoundEndRear()
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRoundEnd_OnRoundEndRear
+  commentId: M:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear()
+  nameWithType: ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear()
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear*
+  name: OnRoundEndRear
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRoundEnd_OnRoundEndRear_
+  commentId: Overload:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear
+  isSpec: "True"
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear
+  nameWithType: ChainBattleStageManager.OnUnitRoundEnd.OnRoundEndRear
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart
+  name: ChainBattleStageManager.OnUnitRoundStart
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.html
+  commentId: T:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart
+  nameWithType: ChainBattleStageManager.OnUnitRoundStart
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear
+  name: OnRoundStartRear()
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRoundStart_OnRoundStartRear
+  commentId: M:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear()
+  nameWithType: ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear()
+- uid: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear*
+  name: OnRoundStartRear
+  href: api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.html#DeviceOfHermes_ChainBattleStageManager_OnUnitRoundStart_OnRoundStartRear_
+  commentId: Overload:DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear
+  isSpec: "True"
+  fullName: DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear
+  nameWithType: ChainBattleStageManager.OnUnitRoundStart.OnRoundStartRear
 - uid: DeviceOfHermes.CommonCoroutine
   name: CommonCoroutine
   href: api/DeviceOfHermes.CommonCoroutine.html

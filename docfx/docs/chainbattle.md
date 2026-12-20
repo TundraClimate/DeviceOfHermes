@@ -82,6 +82,36 @@ public void OnRetreat()
 
 ユニットが退却したときに実行されます。
 
+### `ChainBattleStageManager.OnUnitInit`
+
+```cs
+public void OnInitRear()
+{
+}
+```
+
+待機中ユニットの初期化時です。
+
+### `ChainBattleStageManager.OnUnitRoundStart`
+
+```cs
+public void OnRoundStartRear()
+{
+}
+```
+
+待機中ユニットの幕開始時です。
+
+### `ChainBattleStageManager.OnUnitRoundEnd`
+
+```cs
+public void OnRoundEndRear()
+{
+}
+```
+
+待機中ユニットの幕終了時です。
+
 ## Specified usage
 
 ### `ChainBattleStageManager.IsChainBattle`

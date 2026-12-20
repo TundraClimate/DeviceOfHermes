@@ -51,4 +51,25 @@ public class ChainBattleStageManager : EnemyTeamStageManager
         /// <summary>On unit retreated</summary>
         public void OnRetreat();
     }
+
+    /// <summary>Event handler the on rear init in chain battle</summary>
+    public interface OnUnitInit
+    {
+        /// <summary>On unit init rear</summary>
+        public void OnInitRear();
+    }
+
+    /// <summary>Event handler the on round start in chain battle</summary>
+    public interface OnUnitRoundStart
+    {
+        /// <summary>On round start</summary>
+        public void OnRoundStartRear();
+    }
+
+    /// <summary>Event handler the on round end in chain battle</summary>
+    public interface OnUnitRoundEnd
+    {
+        /// <summary>On round end</summary>
+        public void OnRoundEndRear();
+    }
 }

@@ -17,6 +17,22 @@ internal static class ChainBattle
         harmony.CreateClassProcessor(typeof(PatchOnBattleStart)).Patch();
         harmony.CreateClassProcessor(typeof(PatchOnStartBattle)).Patch();
         harmony.CreateClassProcessor(typeof(PatchOnRoundEndLast)).Patch();
+
+        StageEvents.OnRoundStart += () =>
+        {
+            PlayerRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitRoundStart>().Foreach(i => i.OnRoundStartRear()));
+            PlayerRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitRoundStart>().Foreach(i => i.OnRoundStartRear()));
+            EnemyRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitRoundStart>().Foreach(i => i.OnRoundStartRear()));
+            EnemyRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitRoundStart>().Foreach(i => i.OnRoundStartRear()));
+        };
+
+        StageEvents.OnRoundEnd += () =>
+        {
+            PlayerRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitRoundEnd>().Foreach(i => i.OnRoundEndRear()));
+            PlayerRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitRoundEnd>().Foreach(i => i.OnRoundEndRear()));
+            EnemyRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitRoundEnd>().Foreach(i => i.OnRoundEndRear()));
+            EnemyRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitRoundEnd>().Foreach(i => i.OnRoundEndRear()));
+        };
     }
 
     static void InitManager()
@@ -263,6 +279,11 @@ internal static class ChainBattle
             {
                 AddEnemySupplies(stage);
             }
+
+            PlayerRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitInit>().Foreach(i => i.OnInitRear()));
+            PlayerRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitInit>().Foreach(i => i.OnInitRear()));
+            EnemyRearguard.ForEach(u => u.passiveDetail.PassiveList.OfType<ChainBattleStageManager.OnUnitInit>().Foreach(i => i.OnInitRear()));
+            EnemyRearguard.ForEach(u => u.bufListDetail.GetActivatedBufList().OfType<ChainBattleStageManager.OnUnitInit>().Foreach(i => i.OnInitRear()));
 
             return __exception;
         }

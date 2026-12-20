@@ -517,6 +517,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.ChainBattleStageManager.OnUnitInit",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.ChainBattleStageManager.OnUnitInit.yml\" sourcestartlinenumber=\"1\">Event handler the on rear init in chain battle</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.yml",
       "output": {
         ".html": {
@@ -528,6 +542,34 @@
       "IsMRef": true,
       "Title": "DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat",
       "Summary": "<p sourcefile=\"api/DeviceOfHermes.ChainBattleStageManager.OnUnitRetreat.yml\" sourcestartlinenumber=\"1\">Event handler the on unit retreated in chain battle</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundEnd.yml\" sourcestartlinenumber=\"1\">Event handler the on round end in chain battle</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.ChainBattleStageManager.OnUnitRoundStart.yml\" sourcestartlinenumber=\"1\">Event handler the on round start in chain battle</p>\n"
     },
     {
       "type": "ManagedReference",
