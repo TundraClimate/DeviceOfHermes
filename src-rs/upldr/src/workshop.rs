@@ -6,11 +6,13 @@ use std::thread;
 use std::time::Duration;
 
 use steamworks::{
-    AppId, Client, FileType, PublishedFileId, PublishedFileVisibility, SIResult, SteamError,
-    UpdateHandle,
+    AppId, Client, FileType, PublishedFileId, PublishedFileVisibility, SteamAPIInitError,
+    SteamError, UpdateHandle,
 };
 
 use gag::Gag;
+
+type SIResult<T> = std::result::Result<T, SteamAPIInitError>;
 
 pub static VERBOSE: AtomicBool = AtomicBool::new(false);
 
