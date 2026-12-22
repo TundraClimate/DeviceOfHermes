@@ -33,8 +33,6 @@ public class BattleUnitBuf_Limbuf_PrescriptTarget : LimbufBase
                     em.isDestroySelf = () => this.IsDestroyed() || this.Hide || !this.Owner.bufListDetail.GetActivatedBufList().Contains(this);
                 }));
         }
-
-        BattleObjectManager.instance.GetAliveList_random(Faction.Enemy, 1)[0].bufListDetail.AddKeywordBufThisRoundByEtc(LimKeywordBuf.PrescriptTarget, 1);
     }
 
     /// <summary>Impl OnAddBuf</summary>
