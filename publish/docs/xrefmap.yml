@@ -2604,6 +2604,12 @@ references:
   fullName.vb: DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.New
   nameWithType: AdvancedBehaviourAction.ParallelAction.ParallelAction
   nameWithType.vb: AdvancedBehaviourAction.ParallelAction.New
+- uid: DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.lazyDrop
+  name: lazyDrop
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.html#DeviceOfHermes_AdvancedBehaviourAction_ParallelAction_lazyDrop
+  commentId: F:DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.lazyDrop
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.lazyDrop
+  nameWithType: AdvancedBehaviourAction.ParallelAction.lazyDrop
 - uid: DeviceOfHermes.AdvancedBehaviourAction.PrintDamage
   name: PrintDamage()
   href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_PrintDamage

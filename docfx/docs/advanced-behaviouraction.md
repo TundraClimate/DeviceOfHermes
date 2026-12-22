@@ -52,7 +52,8 @@ public class BehaviourAction_Test : AdvancedBehaviourAction
 protected override void Init(List<ParallelAction> parallels, RencounterManager.ActionAfterBehaviour self, RencounterManager.ActionAfterBehaviour opponent)
 {
     // parallelsに追加することで動かすユニットとすることが出来る
-    parallels.Add(new(/* 対象のBattleUnitViewインスタンス */, GetFamilyMoving(family.view, opponent.view)));
+    // lazyDrop = trueとするとページ使用完了までユニットのレイヤーが維持される
+    parallels.Add(new(/* 対象のBattleUnitViewインスタンス */, GetFamilyMoving(family.view, opponent.view)) { lazyDrop = true });
 }
 
 // キャラクター制御に使用するIEnumerator

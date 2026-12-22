@@ -2,12 +2,20 @@ using System.Collections;
 using Battle.DiceAttackEffect;
 using UnityEngine;
 using HarmonyLib;
+using System.Reflection;
 
 namespace DeviceOfHermes;
 
 /// <summary>An advanced behaviour action</summary>
 public class AdvancedBehaviourAction : BehaviourActionBase
 {
+    static AdvancedBehaviourAction()
+    {
+        var harmony = new Harmony("DeviceOfHermes.AdvancedBehaviourAction");
+
+        harmony.CreateClassProcessor(typeof(PatchOnEndRencounter)).Patch();
+    }
+
     /// <summary>Impl GetMovingAction</summary>
     public sealed override List<RencounterManager.MovingAction> GetMovingAction(ref RencounterManager.ActionAfterBehaviour self, ref RencounterManager.ActionAfterBehaviour opponent)
     {
@@ -137,6 +145,9 @@ public class AdvancedBehaviourAction : BehaviourActionBase
     {
         BattleUnitView view = view;
 
+        /// <summary>Disable to lazy if true</summary>
+        public bool lazyDrop;
+
         internal void Init()
         {
             SetParallel(view);
@@ -144,7 +155,14 @@ public class AdvancedBehaviourAction : BehaviourActionBase
 
         internal void Clean()
         {
-            ResetParallel(view);
+            if (lazyDrop)
+            {
+                lazyDrops.Add(this);
+            }
+            else
+            {
+                ResetParallel(view);
+            }
         }
 
         internal bool Step(float deltaTime)
@@ -220,9 +238,35 @@ public class AdvancedBehaviourAction : BehaviourActionBase
 
     bool _damaged;
 
+    static List<ParallelAction> lazyDrops = new();
+
     static AccessTools.FieldRef<CharacterSound, BattleEffectSound> _soundPrefabRef = typeof(CharacterSound).FieldRefAccess<BattleEffectSound>("_soundPrefab");
 
     static Action<RencounterManager> PrintRecoveryImpl { get; } = (Action<RencounterManager>)typeof(RencounterManager).Method("PrintRecovery").CreateDelegate(typeof(Action<RencounterManager>));
 
     static Action<RencounterManager> PrintDamageImpl { get; } = (Action<RencounterManager>)typeof(RencounterManager).Method("PrintDamage").CreateDelegate(typeof(Action<RencounterManager>));
+
+    [HarmonyPatch]
+    class PatchOnEndRencounter
+    {
+        static IEnumerable<MethodInfo> TargetMethods()
+        {
+            yield return typeof(RencounterManager).Method("EndRencounter");
+            yield return typeof(RencounterManager).Method("EndRencounterForcely");
+        }
+
+        static Exception Finalizer(Exception __exception)
+        {
+            foreach (var parallel in lazyDrops)
+            {
+                parallel.lazyDrop = false;
+
+                parallel.Clean();
+            }
+
+            lazyDrops.Clear();
+
+            return __exception;
+        }
+    }
 }
