@@ -77,6 +77,7 @@ internal static class AdvancedPatch
         Patch(typeof(PatchOnLoseParrying));
         Patch(typeof(PatchOnDrawParrying));
         Patch(typeof(PatchGetClickableState));
+        Patch(typeof(PatchOnAddCardToHand));
     }
 
     private static void Patch(Type type)
@@ -2218,6 +2219,41 @@ internal static class AdvancedPatch
             }
 
             return __exception;
+        }
+    }
+
+    [HarmonyPatch(typeof(BattleAllyCardDetail), "AddCardToHand")]
+    class PatchOnAddCardToHand
+    {
+        static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+        {
+            yield return CodeInstruction.Instance;
+            yield return CodeInstruction.Ldfld(typeof(BattleAllyCardDetail).Field("_self"));
+            yield return CodeInstruction.Ldarg(1);
+            yield return CodeInstruction.Ldarga(1);
+            yield return CodeInstruction.Call(typeof(PatchOnAddCardToHand).Method("InjectMethod"));
+
+            foreach (var i in instructions)
+            {
+                yield return i;
+            }
+        }
+
+        static void InjectMethod(BattleUnitModel owner, BattleDiceCardModel origin, ref BattleDiceCardModel oRef)
+        {
+            var useCard = origin;
+
+            foreach (var i in owner.passiveDetail?.PassiveList?.OfType<AdvancedPassiveBase>() ?? [])
+            {
+                i.OnAddCardToHand(origin, ref useCard);
+            }
+
+            foreach (var i in owner.bufListDetail?.GetActivatedBufList()?.OfType<AdvancedUnitBuf>() ?? [])
+            {
+                i.OnAddCardToHand(origin, ref useCard);
+            }
+
+            oRef = useCard;
         }
     }
 

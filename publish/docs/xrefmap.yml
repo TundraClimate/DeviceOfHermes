@@ -1180,6 +1180,22 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddBuf
   nameWithType: AdvancedPassiveBase.OnAddBuf
+- uid: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel,BattleDiceCardModel@)
+  name: OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  href: api/DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.html#DeviceOfHermes_AdvancedBase_AdvancedPassiveBase_OnAddCardToHand_BattleDiceCardModel_BattleDiceCardModel__
+  commentId: M:DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel,BattleDiceCardModel@)
+  name.vb: OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+  fullName: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  fullName.vb: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+  nameWithType: AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  nameWithType.vb: AdvancedPassiveBase.OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+- uid: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand*
+  name: OnAddCardToHand
+  href: api/DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.html#DeviceOfHermes_AdvancedBase_AdvancedPassiveBase_OnAddCardToHand_
+  commentId: Overload:DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddCardToHand
+  nameWithType: AdvancedPassiveBase.OnAddCardToHand
 - uid: DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.OnAddKeepDice(BattleDiceBehavior)
   name: OnAddKeepDice(BattleDiceBehavior)
   href: api/DeviceOfHermes.AdvancedBase.AdvancedPassiveBase.html#DeviceOfHermes_AdvancedBase_AdvancedPassiveBase_OnAddKeepDice_BattleDiceBehavior_
@@ -1706,6 +1722,22 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddBufAll
   nameWithType: AdvancedUnitBuf.OnAddBufAll
+- uid: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel,BattleDiceCardModel@)
+  name: OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  href: api/DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.html#DeviceOfHermes_AdvancedBase_AdvancedUnitBuf_OnAddCardToHand_BattleDiceCardModel_BattleDiceCardModel__
+  commentId: M:DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel,BattleDiceCardModel@)
+  name.vb: OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+  fullName: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  fullName.vb: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+  nameWithType: AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)
+  nameWithType.vb: AdvancedUnitBuf.OnAddCardToHand(BattleDiceCardModel, BattleDiceCardModel)
+- uid: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand*
+  name: OnAddCardToHand
+  href: api/DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.html#DeviceOfHermes_AdvancedBase_AdvancedUnitBuf_OnAddCardToHand_
+  commentId: Overload:DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddCardToHand
+  nameWithType: AdvancedUnitBuf.OnAddCardToHand
 - uid: DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.OnAddKeepDice(BattleDiceBehavior)
   name: OnAddKeepDice(BattleDiceBehavior)
   href: api/DeviceOfHermes.AdvancedBase.AdvancedUnitBuf.html#DeviceOfHermes_AdvancedBase_AdvancedUnitBuf_OnAddKeepDice_BattleDiceBehavior_

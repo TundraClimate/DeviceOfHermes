@@ -256,6 +256,10 @@
     {
         return 0;
     }
+
+    public override void OnAddCardToHand(BattleDiceCardModel origin, ref BattleDiceCardModel card)
+    {
+    }
 }
 </code></pre>
 <p>このクラスは<code>PassiveAbilityBase</code>を継承しています。<br>
@@ -625,6 +629,17 @@ currentDiceActionはnullです。</p>
 <li><code>dmgType</code>: ダメージの種類です。</li>
 <li><code>attacker</code>: 攻撃元のユニットです。</li>
 <li><code>buf</code>: キーワードバフ由来のダメージであればそのキーワードです。</li>
+</ul>
+<h3 id="onaddcardtohandbattledicecardmodel-ref-battledicecardmodel"><code>OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)</code></h3>
+<pre><code class="lang-cs">public override void OnAddCardToHand(BattleDiceCardModel origin, ref BattleDiceCardModel card)
+{
+}
+</code></pre>
+<p>ドロー・手札追加などの手段で手札にページを追加した際に実行されます。<br>
+<code>card</code>に再代入するとそのページに置き換えます。</p>
+<ul>
+<li><code>origin</code>: 元のページです。</li>
+<li><code>card</code>: 置き換えられている可能性のあるページです。</li>
 </ul>
 
 </article>

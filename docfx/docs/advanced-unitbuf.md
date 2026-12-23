@@ -151,6 +151,10 @@ class BattleUnitBuf_AdvBuf : AdvancedUnitBuf
         return 0;
     }
 
+    public override void OnAddCardToHand(BattleDiceCardModel origin, ref BattleDiceCardModel card)
+    {
+    }
+
     public BattleUnitModel LastInflictBy;
 }
 ```
@@ -589,3 +593,17 @@ public override int GetDamageReductionAll(int dmg, DamageType dmgType, BattleUni
 - `dmgType`: ダメージの種類です。
 - `attacker`: 攻撃元のユニットです。
 - `buf`: キーワードバフ由来のダメージであればそのキーワードです。
+
+### `OnAddCardToHand(BattleDiceCardModel, ref BattleDiceCardModel)`
+
+```cs
+public override void OnAddCardToHand(BattleDiceCardModel origin, ref BattleDiceCardModel card)
+{
+}
+```
+
+ドロー・手札追加などの手段で手札にページを追加した際に実行されます。  
+`card`に再代入するとそのページに置き換えます。
+
+- `origin`: 元のページです。
+- `card`: 置き換えられている可能性のあるページです。

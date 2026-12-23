@@ -234,6 +234,11 @@ public class AdvancedPassiveBase : PassiveAbilityBase
         return 0;
     }
 
+    /// <summary>On card added to hand</summary>
+    public virtual void OnAddCardToHand(BattleDiceCardModel origin, ref BattleDiceCardModel card)
+    {
+    }
+
     /// <summary>The type of OnClick</summary>
     public enum ClickType
     {
