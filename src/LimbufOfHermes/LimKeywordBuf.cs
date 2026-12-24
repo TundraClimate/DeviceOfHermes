@@ -150,4 +150,36 @@ public class LimKeywordBuf
     /// <summary>HPHealingDown KeywordBuf</summary>
     [KeywordBuf(typeof(BattleUnitBuf_Limbuf_HPHealingDown))]
     public static KeywordBuf HPHealingDown { get; private set; }
+
+    /// <summary>BurnProtection KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_BurnProtection))]
+    public static KeywordBuf BurnProtection { get; private set; }
+
+    /// <summary>BleedProtection KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_BleedProtection))]
+    public static KeywordBuf BleedProtection { get; private set; }
+
+    /// <summary>RuptureProtection KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_RuptureProtection))]
+    public static KeywordBuf RuptureProtection { get; private set; }
+
+    /// <summary>SinkingProtection KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_SinkingProtection))]
+    public static KeywordBuf SinkingProtection { get; private set; }
+
+    /// <summary>BurnVulnerable KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_BurnVulnerable))]
+    public static KeywordBuf BurnVulnerable { get; private set; }
+
+    /// <summary>BleedVulnerable KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_BleedVulnerable))]
+    public static KeywordBuf BleedVulnerable { get; private set; }
+
+    /// <summary>RuptureVulnerable KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_RuptureVulnerable))]
+    public static KeywordBuf RuptureVulnerable { get; private set; }
+
+    /// <summary>SinkingVulnerable KeywordBuf</summary>
+    [KeywordBuf(typeof(BattleUnitBuf_Limbuf_SinkingVulnerable))]
+    public static KeywordBuf SinkingVulnerable { get; private set; }
 }

@@ -10598,6 +10598,154 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_Barrier.positiveType
   nameWithType: BattleUnitBuf_Limbuf_Barrier.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection
+  name: BattleUnitBuf_Limbuf_BleedProtection
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedProtection_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BleedProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable
+  name: BattleUnitBuf_Limbuf_BleedVulnerable
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BleedVulnerable_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BleedVulnerable.positiveType
 - uid: LimbufOfHermes.BattleUnitBuf_Limbuf_Bloodfeast
   name: BattleUnitBuf_Limbuf_Bloodfeast
   href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_Bloodfeast.html
@@ -10700,6 +10848,154 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BloodfeastConsumedAll.keywordId
   nameWithType: BattleUnitBuf_Limbuf_BloodfeastConsumedAll.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection
+  name: BattleUnitBuf_Limbuf_BurnProtection
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnProtection_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BurnProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable
+  name: BattleUnitBuf_Limbuf_BurnVulnerable
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_BurnVulnerable_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_BurnVulnerable.positiveType
 - uid: LimbufOfHermes.BattleUnitBuf_Limbuf_ClashPowerDown
   name: BattleUnitBuf_Limbuf_ClashPowerDown
   href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_ClashPowerDown.html
@@ -12270,6 +12566,154 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_Rupture.positiveType
   nameWithType: BattleUnitBuf_Limbuf_Rupture.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection
+  name: BattleUnitBuf_Limbuf_RuptureProtection
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureProtection_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable
+  name: BattleUnitBuf_Limbuf_RuptureVulnerable
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name: GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_GetDamageReductionAll_System_Int32_DamageType_BattleUnitModel_KeywordBuf_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(System.Int32,DamageType,BattleUnitModel,KeywordBuf)
+  name.vb: GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  fullName.vb: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(int, DamageType, BattleUnitModel, KeywordBuf)
+  nameWithType.vb: BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll(Integer, DamageType, BattleUnitModel, KeywordBuf)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll*
+  name: GetDamageReductionAll
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_GetDamageReductionAll_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.GetDamageReductionAll
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_RuptureVulnerable_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_RuptureVulnerable.positiveType
 - uid: LimbufOfHermes.BattleUnitBuf_Limbuf_Scorchfield
   name: BattleUnitBuf_Limbuf_Scorchfield
   href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_Scorchfield.html
@@ -12550,6 +12994,174 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingDeluge.positiveType
   nameWithType: BattleUnitBuf_Limbuf_SinkingDeluge.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection
+  name: BattleUnitBuf_Limbuf_SinkingProtection
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice(BattleDiceBehavior)
+  name: BeforeRollDice(BattleDiceBehavior)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_BeforeRollDice_BattleDiceBehavior_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice(BattleDiceBehavior)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice(BattleDiceBehavior)
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice(BattleDiceBehavior)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice*
+  name: BeforeRollDice
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_BeforeRollDice_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.BeforeRollDice
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.bufType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+  name: paramInBufDesc
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_paramInBufDesc
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc*
+  name: paramInBufDesc
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_paramInBufDesc_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.paramInBufDesc
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingProtection_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingProtection.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable
+  name: BattleUnitBuf_Limbuf_SinkingVulnerable
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html
+  commentId: T:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice(BattleDiceBehavior)
+  name: BeforeRollDice(BattleDiceBehavior)
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_BeforeRollDice_BattleDiceBehavior_
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice(BattleDiceBehavior)
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice(BattleDiceBehavior)
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice(BattleDiceBehavior)
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice*
+  name: BeforeRollDice
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_BeforeRollDice_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.BeforeRollDice
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd
+  name: OnRoundEnd()
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_OnRoundEnd
+  commentId: M:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd()
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd()
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd*
+  name: OnRoundEnd
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_OnRoundEnd_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.OnRoundEnd
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_bufType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType*
+  name: bufType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_bufType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.bufType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_keywordId
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId*
+  name: keywordId
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_keywordId_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.keywordId
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+  name: paramInBufDesc
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_paramInBufDesc
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc*
+  name: paramInBufDesc
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_paramInBufDesc_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.paramInBufDesc
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_positiveType
+  commentId: P:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+- uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType*
+  name: positiveType
+  href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html#LimbufOfHermes_BattleUnitBuf_Limbuf_SinkingVulnerable_positiveType_
+  commentId: Overload:LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+  isSpec: "True"
+  fullName: LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
+  nameWithType: BattleUnitBuf_Limbuf_SinkingVulnerable.positiveType
 - uid: LimbufOfHermes.BattleUnitBuf_Limbuf_SlashVulnerable
   name: BattleUnitBuf_Limbuf_SlashVulnerable
   href: api/LimbufOfHermes.BattleUnitBuf_Limbuf_SlashVulnerable.html
@@ -13994,6 +14606,32 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.LimKeywordBuf.Barrier
   nameWithType: LimKeywordBuf.Barrier
+- uid: LimbufOfHermes.LimKeywordBuf.BleedProtection
+  name: BleedProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BleedProtection
+  commentId: P:LimbufOfHermes.LimKeywordBuf.BleedProtection
+  fullName: LimbufOfHermes.LimKeywordBuf.BleedProtection
+  nameWithType: LimKeywordBuf.BleedProtection
+- uid: LimbufOfHermes.LimKeywordBuf.BleedProtection*
+  name: BleedProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BleedProtection_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.BleedProtection
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.BleedProtection
+  nameWithType: LimKeywordBuf.BleedProtection
+- uid: LimbufOfHermes.LimKeywordBuf.BleedVulnerable
+  name: BleedVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BleedVulnerable
+  commentId: P:LimbufOfHermes.LimKeywordBuf.BleedVulnerable
+  fullName: LimbufOfHermes.LimKeywordBuf.BleedVulnerable
+  nameWithType: LimKeywordBuf.BleedVulnerable
+- uid: LimbufOfHermes.LimKeywordBuf.BleedVulnerable*
+  name: BleedVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BleedVulnerable_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.BleedVulnerable
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.BleedVulnerable
+  nameWithType: LimKeywordBuf.BleedVulnerable
 - uid: LimbufOfHermes.LimKeywordBuf.BloodfeastConsumed
   name: BloodfeastConsumed
   href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BloodfeastConsumed
@@ -14007,6 +14645,32 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.LimKeywordBuf.BloodfeastConsumed
   nameWithType: LimKeywordBuf.BloodfeastConsumed
+- uid: LimbufOfHermes.LimKeywordBuf.BurnProtection
+  name: BurnProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BurnProtection
+  commentId: P:LimbufOfHermes.LimKeywordBuf.BurnProtection
+  fullName: LimbufOfHermes.LimKeywordBuf.BurnProtection
+  nameWithType: LimKeywordBuf.BurnProtection
+- uid: LimbufOfHermes.LimKeywordBuf.BurnProtection*
+  name: BurnProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BurnProtection_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.BurnProtection
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.BurnProtection
+  nameWithType: LimKeywordBuf.BurnProtection
+- uid: LimbufOfHermes.LimKeywordBuf.BurnVulnerable
+  name: BurnVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BurnVulnerable
+  commentId: P:LimbufOfHermes.LimKeywordBuf.BurnVulnerable
+  fullName: LimbufOfHermes.LimKeywordBuf.BurnVulnerable
+  nameWithType: LimKeywordBuf.BurnVulnerable
+- uid: LimbufOfHermes.LimKeywordBuf.BurnVulnerable*
+  name: BurnVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_BurnVulnerable_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.BurnVulnerable
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.BurnVulnerable
+  nameWithType: LimKeywordBuf.BurnVulnerable
 - uid: LimbufOfHermes.LimKeywordBuf.ClashPowerDown
   name: ClashPowerDown
   href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_ClashPowerDown
@@ -14241,6 +14905,32 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.LimKeywordBuf.Rupture
   nameWithType: LimKeywordBuf.Rupture
+- uid: LimbufOfHermes.LimKeywordBuf.RuptureProtection
+  name: RuptureProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_RuptureProtection
+  commentId: P:LimbufOfHermes.LimKeywordBuf.RuptureProtection
+  fullName: LimbufOfHermes.LimKeywordBuf.RuptureProtection
+  nameWithType: LimKeywordBuf.RuptureProtection
+- uid: LimbufOfHermes.LimKeywordBuf.RuptureProtection*
+  name: RuptureProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_RuptureProtection_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.RuptureProtection
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.RuptureProtection
+  nameWithType: LimKeywordBuf.RuptureProtection
+- uid: LimbufOfHermes.LimKeywordBuf.RuptureVulnerable
+  name: RuptureVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_RuptureVulnerable
+  commentId: P:LimbufOfHermes.LimKeywordBuf.RuptureVulnerable
+  fullName: LimbufOfHermes.LimKeywordBuf.RuptureVulnerable
+  nameWithType: LimKeywordBuf.RuptureVulnerable
+- uid: LimbufOfHermes.LimKeywordBuf.RuptureVulnerable*
+  name: RuptureVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_RuptureVulnerable_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.RuptureVulnerable
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.RuptureVulnerable
+  nameWithType: LimKeywordBuf.RuptureVulnerable
 - uid: LimbufOfHermes.LimKeywordBuf.Sinking
   name: Sinking
   href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_Sinking
@@ -14267,6 +14957,32 @@ references:
   isSpec: "True"
   fullName: LimbufOfHermes.LimKeywordBuf.SinkingDeluge
   nameWithType: LimKeywordBuf.SinkingDeluge
+- uid: LimbufOfHermes.LimKeywordBuf.SinkingProtection
+  name: SinkingProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_SinkingProtection
+  commentId: P:LimbufOfHermes.LimKeywordBuf.SinkingProtection
+  fullName: LimbufOfHermes.LimKeywordBuf.SinkingProtection
+  nameWithType: LimKeywordBuf.SinkingProtection
+- uid: LimbufOfHermes.LimKeywordBuf.SinkingProtection*
+  name: SinkingProtection
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_SinkingProtection_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.SinkingProtection
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.SinkingProtection
+  nameWithType: LimKeywordBuf.SinkingProtection
+- uid: LimbufOfHermes.LimKeywordBuf.SinkingVulnerable
+  name: SinkingVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_SinkingVulnerable
+  commentId: P:LimbufOfHermes.LimKeywordBuf.SinkingVulnerable
+  fullName: LimbufOfHermes.LimKeywordBuf.SinkingVulnerable
+  nameWithType: LimKeywordBuf.SinkingVulnerable
+- uid: LimbufOfHermes.LimKeywordBuf.SinkingVulnerable*
+  name: SinkingVulnerable
+  href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_SinkingVulnerable_
+  commentId: Overload:LimbufOfHermes.LimKeywordBuf.SinkingVulnerable
+  isSpec: "True"
+  fullName: LimbufOfHermes.LimKeywordBuf.SinkingVulnerable
+  nameWithType: LimKeywordBuf.SinkingVulnerable
 - uid: LimbufOfHermes.LimKeywordBuf.SlashVulnerable
   name: SlashVulnerable
   href: api/LimbufOfHermes.LimKeywordBuf.html#LimbufOfHermes_LimKeywordBuf_SlashVulnerable

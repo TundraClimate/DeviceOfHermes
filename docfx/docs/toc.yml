@@ -214,3 +214,19 @@
       href: loh-hphealingup.md
     - name: HPHealingDown
       href: loh-hphealingdown.md
+    - name: BurnProtection
+      href: loh-burnprotection.md
+    - name: BleedProtection
+      href: loh-bleedprotection.md
+    - name: RuptureProtection
+      href: loh-ruptureprotection.md
+    - name: SinkingProtection
+      href: loh-sinkingprotection.md
+    - name: BurnVulnerable
+      href: loh-burnvulnerable.md
+    - name: BleedVulnerable
+      href: loh-bleedvulnerable.md
+    - name: RuptureVulnerable
+      href: loh-rupturevulnerable.md
+    - name: SinkingVulnerable
+      href: loh-sinkingvulnerable.md

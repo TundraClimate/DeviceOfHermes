@@ -2379,6 +2379,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedProtection.yml\" sourcestartlinenumber=\"1\">A unit buf the BleedProtection</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_BleedVulnerable.yml\" sourcestartlinenumber=\"1\">A unit buf the BleedVulnerable</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_Bloodfeast.yml",
       "output": {
         ".html": {
@@ -2418,6 +2446,34 @@
       "IsMRef": true,
       "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_BloodfeastConsumedAll",
       "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_BloodfeastConsumedAll.yml\" sourcestartlinenumber=\"1\">A stage buf the blood feast consumed all</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnProtection.yml\" sourcestartlinenumber=\"1\">A unit buf the BurnProtection</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_BurnVulnerable.yml\" sourcestartlinenumber=\"1\">A unit buf the BurnVulnerable</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -2687,6 +2743,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureProtection.yml\" sourcestartlinenumber=\"1\">A unit buf the RuptureProtection</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_RuptureVulnerable.yml\" sourcestartlinenumber=\"1\">A unit buf the RuptureVulnerable</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_Scorchfield.yml",
       "output": {
         ".html": {
@@ -2740,6 +2824,34 @@
       "IsMRef": true,
       "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingDeluge",
       "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingDeluge.yml\" sourcestartlinenumber=\"1\">A unit buf the SinkingDeluge</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingProtection.yml\" sourcestartlinenumber=\"1\">A unit buf the SinkingProtection</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable",
+      "Summary": "<p sourcefile=\"api/LimbufOfHermes.BattleUnitBuf_Limbuf_SinkingVulnerable.yml\" sourcestartlinenumber=\"1\">A unit buf the SinkingVulnerable</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -4360,10 +4472,50 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "docs/loh-bleedprotection.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-bleedprotection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-bleedvulnerable.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-bleedvulnerable.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "docs/loh-bloodfeast.md",
       "output": {
         ".html": {
           "relative_path": "docs/loh-bloodfeast.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-burnprotection.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-burnprotection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-burnvulnerable.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-burnvulnerable.html"
         }
       },
       "version": ""
@@ -4540,6 +4692,26 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "docs/loh-ruptureprotection.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-ruptureprotection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-rupturevulnerable.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-rupturevulnerable.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "docs/loh-scorchfield.md",
       "output": {
         ".html": {
@@ -4564,6 +4736,26 @@
       "output": {
         ".html": {
           "relative_path": "docs/loh-sinking.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-sinkingprotection.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-sinkingprotection.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/loh-sinkingvulnerable.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/loh-sinkingvulnerable.html"
         }
       },
       "version": ""
