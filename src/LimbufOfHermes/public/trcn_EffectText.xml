@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BattleEffectTextRoot>
+    <effectTextList>
+
+        <BattleEffectText ID="LimbufOfHermes_Rupture">
+            <Name>破裂</Name>
+            <Desc>受到傷害時，額外受到{0}點物理傷害。
+效果觸發後，層數減少至2/3。（無條件捨去）</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Tremor">
+            <Name>震顫</Name>
+            <Desc>受到震顫爆發時，額外受到{0}點混亂傷害。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorBurst">
+            <Name>震顫爆發</Name>
+            <Desc>造成等同於目標震顫層數的額外混亂傷害。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorConversion">
+            <Name>震顫轉化</Name>
+            <Desc>將目標的震顫轉化為其他類型的震顫。轉化時保留原有震顫層數。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorEntangle">
+            <Name>震顫糾纏</Name>
+            <Desc>將要糾纏的震顫效果與目標的震顫類效果合併為震顫-疊加態。糾纏時保留震顫層數。
+對震顫-疊加態觸發震顫轉化時，要轉化的震顫效果以糾纏形式施加。
+
+幕結束時轉化為震顫。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorSuperposition">
+            <Name>震顫-疊加態</Name>
+            <Desc>透過震顫糾纏獲得。震顫轉化時，將對應的特殊震顫加入震顫-疊加態。
+
+正在生效的震顫效果
+</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorScorch">
+            <Name>震顫-灼熱</Name>
+            <Desc>受到震顫爆發時，額外受到{0}點混亂傷害。
+
+受到震顫爆發時，受到（震顫與燒傷層數之和÷2）點效果體力傷害，燒傷層數減少至4/5（無條件捨去）。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorHemorrhage">
+            <Name>震顫-大出血</Name>
+            <Desc>受到震顫爆發時，額外受到{0}點混亂傷害。
+
+受到震顫爆發時，受到（震顫與流血層數之和÷2）點效果體力傷害，流血層數減少至4/5（無條件捨去）。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorReverb">
+            <Name>震顫-迴響</Name>
+            <Desc>受到震顫爆發時，額外受到{0}點混亂傷害。
+
+受到震顫爆發時，受到等同於震顫層數的效果體力傷害。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorChain">
+            <Name>震顫-鎖鏈</Name>
+            <Desc>受到震顫爆發時，額外受到{0}點混亂傷害。
+
+拼點時，自身每有10層震顫，骰子威力降低1（最多降低3）。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Sinking">
+            <Name>沉潛</Name>
+            <Desc>最大層數：99
+
+層數越高，骰子的基礎點數越容易擲出低值。
+幕結束時，若層數達到最大值，下一幕進入恐慌狀態並移除此效果。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Panic">
+            <Name>恐慌</Name>
+            <Desc>受到與持有99層沉潛時相同的負面效果。
+
+本幕無法獲得沉潛。
+幕結束時移除。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SinkingDeluge">
+            <Name>沉潛傾注</Name>
+            <Desc>造成（沉潛 * 2）點混亂傷害並移除沉潛。
+此效果造成的超額混亂傷害轉化為物理傷害。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Poise">
+            <Name>呼吸</Name>
+            <Desc>擲攻擊骰子時，有（{0} * 5）%的機率造成暴擊。
+觸發暴擊時，造成的傷害增加20%。
+暴擊觸發後，此效果的層數減少至3/4。（無條件捨去）</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DlvDown">
+            <Name>防禦等級減少</Name>
+            <Desc>受到的傷害與混亂傷害增加{0}%（最多50%）。
+每5層使防禦骰子最大值降低1（最多降低5）。
+幕結束時移除。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvDown">
+          <Name>攻擊等級減少</Name>
+          <Desc>造成的傷害與混亂傷害減少{0}%（最多50%）。
+每5層使攻擊骰子最大值降低1（最多降低5）。
+幕結束時移除。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_DlvUp">
+          <Name>防禦等級增加</Name>
+          <Desc>受到的傷害與混亂傷害減少{0}%（最多50%）。
+每5層使防禦骰子最大值增加1（最多增加5）。
+幕結束時移除。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvUp">
+          <Name>攻擊等級增加</Name>
+          <Desc>造成的傷害與混亂傷害增加{0}%（最多50%）。
+每5層使攻擊骰子最大值增加1（最多增加5）。
+幕結束時移除。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SlashVulnerable">
+          <Name>斬擊易損</Name>
+          <Desc>本幕受到斬擊屬性攻擊造成的傷害增加{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_PenetrateVulnerable">
+          <Name>穿刺易損</Name>
+          <Desc>本幕受到穿刺屬性攻擊造成的傷害增加{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HitVulnerable">
+          <Name>打擊易損</Name>
+          <Desc>本幕受到打擊屬性攻擊造成的傷害增加{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Bloodfeast">
+          <Name>血饗</Name>
+          <Desc>最大值：999
+累積本舞台中產生的流血傷害。
+舞台結束時重置。
+
+此數值由所有角色共享。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumed">
+          <Name>累計消耗血饗</Name>
+          <Desc>最大值：999
+顯示已消耗的血饗數值。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumedAll">
+          <Name>共享累計消耗血饗</Name>
+          <Desc>顯示所有角色累計消耗的血饗數值。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Scorchfield">
+          <Name>灼熱地帶</Name>
+          <Desc>最大值：999
+累積本舞台中產生的燒傷傷害。
+舞台結束時重置。
+
+此數值由所有角色共享。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PrescriptTarget">
+          <Name>指令目標</Name>
+          <Desc>每幕僅對一個目標生效。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_CritDmgUp">
+          <Name>暴擊傷害量增加</Name>
+          <Desc>本幕暴擊傷害量+{0}%。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PhotoElectricity">
+          <Name>光電</Name>
+          <Desc>最大值：3
+受到傷害時，對攻擊者施加{0}層充能（每張書頁1次）。
+若攻擊者的充能層數不高於5，額外施加3層充能。
+幕結束時消失。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DmgDown">
+          <Name>傷害量減少</Name>
+          <Desc>本幕攻擊骰子的傷害量-{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Nails">
+          <Name>釘</Name>
+          <Desc>幕開始時獲得1層流血。
+擲攻擊骰子導致流血層數減少時，改為使釘層數減少1。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Fanatic">
+          <Name>狂信</Name>
+          <Desc>本幕對擁有釘的敵人使用攻擊骰子時，威力增加{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerUp">
+          <Name>拼點威力增加</Name>
+          <Desc>本幕拼點時骰子威力+{0}，傷害量-{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerDown">
+          <Name>拼點威力減少</Name>
+          <Desc>本幕拼點時骰子威力-{0}，傷害量+{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_AssistDefense">
+          <Name>援護防禦</Name>
+          <Desc>友方受到敵方單方面攻擊時，消耗1層，將敵人的攻擊目標改為自身並使用援護防禦書頁。
+若多名友方持有援護防禦，則層數最高者優先發動。
+幕結束時消失。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Ammo">
+          <Name>子彈</Name>
+          <Desc>最大值：{0}
+
+特定攻擊骰子可消耗子彈。
+消耗子彈時，若子彈不足，對應骰子不會命中。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Reload">
+          <Name>重新裝填</Name>
+          <Desc>將自身持有的子彈數值歸零，再獲得子彈直至可獲得的最大值。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_HPHealingDown">
+          <Name>體力恢復減少</Name>
+          <Desc>本幕體力恢復量-{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HPHealingUp">
+          <Name>體力恢復增加</Name>
+          <Desc>本幕體力恢復量+{0}。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="CardBuf_LimbufOfHermes_Duality">
+          <Name>雙極性</Name>
+          <Desc>雙極性
+可以將友方指定為攻擊目標。
+目標為友方時，攻擊不會命中，並以最大速度使用書頁。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnProtection">
+          <Name>燒傷守護</Name>
+          <Desc>本幕受到的燒傷傷害減少{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedProtection">
+          <Name>流血守護</Name>
+          <Desc>本幕受到的流血傷害減少{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureProtection">
+          <Name>破裂守護</Name>
+          <Desc>本幕受到的破裂傷害減少{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingProtection">
+          <Name>沉潛守護</Name>
+          <Desc>本幕抵銷相當於{0}層沉潛的效果。</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnVulnerable">
+          <Name>燒傷易損</Name>
+          <Desc>本幕受到的燒傷傷害增加{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedVulnerable">
+          <Name>流血易損</Name>
+          <Desc>本幕受到的流血傷害增加{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureVulnerable">
+          <Name>破裂易損</Name>
+          <Desc>本幕受到的破裂傷害增加{0}。</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingVulnerable">
+          <Name>沉潛易損</Name>
+          <Desc>本幕沉潛的效果增強{0}層。</Desc>
+        </BattleEffectText>
+
+    </effectTextList>
+</BattleEffectTextRoot>

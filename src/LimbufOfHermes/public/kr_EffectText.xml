@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BattleEffectTextRoot>
+    <effectTextList>
+
+        <BattleEffectText ID="LimbufOfHermes_Rupture">
+            <Name>파열</Name>
+            <Desc>피해를 받을 때 물리 피해를 {0}만큼 추가로 받는다.
+효과 발동 후 수치가 2/3으로 감소한다. (소수점 버림)</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Tremor">
+            <Name>진동</Name>
+            <Desc>진동 폭발을 받을 때 흐트러짐 피해를 {0}만큼 추가로 받는다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorBurst">
+            <Name>진동 폭발</Name>
+            <Desc>대상의 진동 수치만큼 흐트러짐 피해를 추가로 준다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorConversion">
+            <Name>진폭 변환</Name>
+            <Desc>대상의 진동을 다른 유형의 진동으로 변환한다. 변환 시 기존 진동 수치는 유지된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorEntangle">
+            <Name>진폭 얽힘</Name>
+            <Desc>얽을 진동 효과와 대상의 진동 계열 효과를 진동-중첩으로 합산한다. 얽힘 시 진동 수치는 유지된다.
+진동-중첩에 진폭 변환 발동 시 변환할 진동 효과가 얽힘으로 적용된다.
+
+막 종료 시 진동으로 변환된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorSuperposition">
+            <Name>진동-중첩</Name>
+            <Desc>진폭 얽힘을 통해 얻는다. 진폭 변환 시 해당 특수 진동이 진동-중첩에 추가된다.
+
+적용 중인 진동 효과
+</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorScorch">
+            <Name>진동-열기</Name>
+            <Desc>진동 폭발을 받을 때 흐트러짐 피해를 {0}만큼 추가로 받는다.
+
+진동 폭발을 받을 때 (진동과 화상의 합계÷2)만큼 효과 체력 피해를 받고 화상 수치가 4/5로 감소한다. (소수점 버림)</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorHemorrhage">
+            <Name>진동-대출혈</Name>
+            <Desc>진동 폭발을 받을 때 흐트러짐 피해를 {0}만큼 추가로 받는다.
+
+진동 폭발을 받을 때 (진동과 출혈의 합계÷2)만큼 효과 체력 피해를 받고 출혈 수치가 4/5로 감소한다. (소수점 버림)</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorReverb">
+            <Name>진동-반향</Name>
+            <Desc>진동 폭발을 받을 때 흐트러짐 피해를 {0}만큼 추가로 받는다.
+
+진동 폭발을 받을 때 진동 수치만큼 효과 체력 피해를 받는다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorChain">
+            <Name>진동-사슬</Name>
+            <Desc>진동 폭발을 받을 때 흐트러짐 피해를 {0}만큼 추가로 받는다.
+
+합 진행 시 자신의 진동 10당 주사위 위력이 1 감소한다. (최대 3)</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Sinking">
+            <Name>침잠</Name>
+            <Desc>최대 수치: 99
+
+수치가 높아질수록 주사위의 기본 눈이 낮게 나올 확률이 높아진다.
+막 종료 시 수치가 최대라면 다음 막에 패닉 상태가 되고 이 효과가 제거된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Panic">
+            <Name>패닉</Name>
+            <Desc>침잠을 99 보유한 것과 같은 상태 이상 효과를 받는다.
+
+이번 막 동안 침잠을 얻을 수 없다.
+막 종료 시 제거된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SinkingDeluge">
+            <Name>침잠 쇄도</Name>
+            <Desc>(침잠 * 2)만큼 흐트러짐 피해를 주고 침잠을 제거한다.
+이 효과로 초과한 흐트러짐 피해는 물리 피해로 준다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Poise">
+            <Name>호흡</Name>
+            <Desc>공격 주사위를 굴릴 때 ({0} * 5)% 확률로 치명타를 가한다.
+치명타 발동 시 주는 피해가 20% 증가한다.
+치명타 발동 후 이 효과의 수치가 3/4로 감소한다. (소수점 버림)</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DlvDown">
+            <Name>방어 레벨 감소</Name>
+            <Desc>받는 피해와 흐트러짐 피해가 {0}% 증가한다. (최대 50%)
+수치 5마다 수비 주사위의 최댓값이 1 감소한다. (최대 5)
+막 종료 시 제거된다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvDown">
+          <Name>공격 레벨 감소</Name>
+          <Desc>주는 피해와 흐트러짐 피해가 {0}% 감소한다. (최대 50%)
+수치 5마다 공격 주사위의 최댓값이 1 감소한다. (최대 5)
+막 종료 시 제거된다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_DlvUp">
+          <Name>방어 레벨 증가</Name>
+          <Desc>받는 피해와 흐트러짐 피해가 {0}% 감소한다. (최대 50%)
+수치 5마다 수비 주사위의 최댓값이 1 증가한다. (최대 5)
+막 종료 시 제거된다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvUp">
+          <Name>공격 레벨 증가</Name>
+          <Desc>주는 피해와 흐트러짐 피해가 {0}% 증가한다. (최대 50%)
+수치 5마다 공격 주사위의 최댓값이 1 증가한다. (최대 5)
+막 종료 시 제거된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SlashVulnerable">
+          <Name>참격 취약</Name>
+          <Desc>이번 막 동안 참격 속성 공격으로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_PenetrateVulnerable">
+          <Name>관통 취약</Name>
+          <Desc>이번 막 동안 관통 속성 공격으로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HitVulnerable">
+          <Name>타격 취약</Name>
+          <Desc>이번 막 동안 타격 속성 공격으로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Bloodfeast">
+          <Name>혈식</Name>
+          <Desc>최대 수치: 999
+이번 무대에서 발생한 출혈 피해를 축적한다.
+무대 종료 시 초기화된다.
+
+이 수치는 모든 캐릭터가 공유한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumed">
+          <Name>누적 소모 혈식</Name>
+          <Desc>최대 수치: 999
+소모한 혈식 수치를 표시한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumedAll">
+          <Name>공유 누적 소모 혈식</Name>
+          <Desc>모든 캐릭터가 누적하여 소모한 혈식 수치를 표시한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Scorchfield">
+          <Name>작열 지대</Name>
+          <Desc>최대 수치: 999
+이번 무대에서 발생한 화상 피해를 축적한다.
+무대 종료 시 초기화된다.
+
+이 수치는 모든 캐릭터가 공유한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PrescriptTarget">
+          <Name>지령 대상</Name>
+          <Desc>매 막 하나의 대상에게만 적용된다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_CritDmgUp">
+          <Name>치명타 피해량 증가</Name>
+          <Desc>이번 막 동안 치명타 피해량 +{0}%.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PhotoElectricity">
+          <Name>광전기</Name>
+          <Desc>최대 수치: 3
+피해를 받을 때 공격자에게 충전 {0} 부여 (책장당 1회).
+공격자의 충전 수치가 5 이하라면 충전 3을 추가로 부여한다.
+막 종료 시 소멸한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DmgDown">
+          <Name>피해량 감소</Name>
+          <Desc>이번 막 동안 공격 주사위의 피해량 -{0}.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Nails">
+          <Name>못</Name>
+          <Desc>막 시작 시 출혈 1을 얻는다.
+공격 주사위를 굴려 출혈이 감소할 때 대신 못 수치가 1 감소한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Fanatic">
+          <Name>광신</Name>
+          <Desc>이번 막 동안 못이 부여된 적을 상대로 공격 주사위 위력이 {0} 증가한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerUp">
+          <Name>합 위력 증가</Name>
+          <Desc>이번 막 동안 합 진행 시 주사위 위력 +{0}, 피해량 -{0}.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerDown">
+          <Name>합 위력 감소</Name>
+          <Desc>이번 막 동안 합 진행 시 주사위 위력 -{0}, 피해량 +{0}.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_AssistDefense">
+          <Name>엄호 방어</Name>
+          <Desc>아군이 적에게 일방 공격을 받을 때 수치를 1 소모하여 적의 공격 대상을 자신으로 변경하고 엄호 방어 책장을 사용한다.
+엄호 방어를 보유한 아군이 여럿이라면 수치가 가장 높은 아군이 우선 발동한다.
+막 종료 시 소멸한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Ammo">
+          <Name>탄환</Name>
+          <Desc>최대 수치: {0}
+
+특정 공격 주사위로 탄환을 소모할 수 있다.
+탄환 소모 시 탄환이 부족하면 해당 주사위는 적중하지 않는다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Reload">
+          <Name>재장전</Name>
+          <Desc>자신이 보유한 탄환 수치를 0으로 만든 후 획득 가능한 최대 수치까지 탄환을 얻는다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_HPHealingDown">
+          <Name>체력 회복 감소</Name>
+          <Desc>이번 막 동안 체력 회복량 -{0}.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HPHealingUp">
+          <Name>체력 회복 증가</Name>
+          <Desc>이번 막 동안 체력 회복량 +{0}.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="CardBuf_LimbufOfHermes_Duality">
+          <Name>양극성</Name>
+          <Desc>양극성
+아군을 공격 대상으로 지정할 수 있다.
+대상이 아군이면 공격이 적중하지 않으며 최대 속도로 책장을 사용한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnProtection">
+          <Name>화상 보호</Name>
+          <Desc>이번 막 동안 화상으로 받는 피해가 {0} 감소한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedProtection">
+          <Name>출혈 보호</Name>
+          <Desc>이번 막 동안 출혈로 받는 피해가 {0} 감소한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureProtection">
+          <Name>파열 보호</Name>
+          <Desc>이번 막 동안 파열로 받는 피해가 {0} 감소한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingProtection">
+          <Name>침잠 보호</Name>
+          <Desc>이번 막 동안 침잠의 효과를 {0} 수치만큼 상쇄한다.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnVulnerable">
+          <Name>화상 취약</Name>
+          <Desc>이번 막 동안 화상으로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedVulnerable">
+          <Name>출혈 취약</Name>
+          <Desc>이번 막 동안 출혈로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureVulnerable">
+          <Name>파열 취약</Name>
+          <Desc>이번 막 동안 파열로 받는 피해가 {0} 증가한다.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingVulnerable">
+          <Name>침잠 취약</Name>
+          <Desc>이번 막 동안 침잠의 효과가 {0} 수치만큼 강화된다.</Desc>
+        </BattleEffectText>
+
+    </effectTextList>
+</BattleEffectTextRoot>

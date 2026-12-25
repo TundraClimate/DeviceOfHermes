@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BattleEffectTextRoot>
+    <effectTextList>
+
+        <BattleEffectText ID="LimbufOfHermes_Rupture">
+            <Name>Rupture</Name>
+            <Desc>When taking damage, take {0} additional physical damage.
+After this effect activates, reduce its value to 2/3 (round down).</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Tremor">
+            <Name>Tremor</Name>
+            <Desc>When receiving Tremor Burst, take {0} additional Stagger damage.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorBurst">
+            <Name>Tremor Burst</Name>
+            <Desc>Deal additional Stagger damage equal to the target's Tremor value.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorConversion">
+            <Name>Tremor Conversion</Name>
+            <Desc>Convert the target's Tremor into another type. The existing Tremor value is retained on conversion.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorEntangle">
+            <Name>Tremor Entanglement</Name>
+            <Desc>Combine the Tremor effect being entangled with the target's Tremor effects as Tremor - Superposition. The Tremor value is retained on entanglement.
+When Tremor Conversion is applied to Tremor - Superposition, the Tremor effect being converted is applied through entanglement.
+
+At the end of the Scene, convert this effect to Tremor.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_TremorSuperposition">
+            <Name>Tremor - Superposition</Name>
+            <Desc>Obtained through Tremor Entanglement. When Tremor Conversion is applied, the corresponding special Tremor is added to Tremor - Superposition.
+
+Active Tremor effects
+</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorScorch">
+            <Name>Tremor - Scorch</Name>
+            <Desc>When receiving Tremor Burst, take {0} additional Stagger damage.
+
+When receiving Tremor Burst, take effect HP damage equal to (Tremor + Burn) / 2, then reduce Burn to 4/5 (round down).</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorHemorrhage">
+            <Name>Tremor - Hemorrhage</Name>
+            <Desc>When receiving Tremor Burst, take {0} additional Stagger damage.
+
+When receiving Tremor Burst, take effect HP damage equal to (Tremor + Bleed) / 2, then reduce Bleed to 4/5 (round down).</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorReverb">
+            <Name>Tremor - Reverb</Name>
+            <Desc>When receiving Tremor Burst, take {0} additional Stagger damage.
+
+When receiving Tremor Burst, take effect HP damage equal to the Tremor value.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_TremorChain">
+            <Name>Tremor - Chain</Name>
+            <Desc>When receiving Tremor Burst, take {0} additional Stagger damage.
+
+In a Clash, dice lose 1 Power for every 10 Tremor on self (max 3).</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Sinking">
+            <Name>Sinking</Name>
+            <Desc>Max: 99
+
+As the value increases, dice are more likely to roll lower base values.
+At the end of the Scene, if the value is at its maximum, become Panicked next Scene and remove this effect.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Panic">
+            <Name>Panic</Name>
+            <Desc>This effect inflicts the same debuff as having 99 Sinking.
+
+Cannot gain Sinking during this Scene.
+Removed at the end of the Scene.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SinkingDeluge">
+            <Name>Sinking Deluge</Name>
+            <Desc>Deal Stagger damage equal to (Sinking * 2) and remove Sinking.
+Excess Stagger damage from this effect is dealt as physical damage.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Poise">
+            <Name>Poise</Name>
+            <Desc>When rolling an Offensive die, deal a Critical Hit with a ({0} * 5)% chance.
+Critical Hits deal 20% more damage.
+After a Critical Hit, reduce this effect's value to 3/4 (round down).</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DlvDown">
+            <Name>Defensive Level Down</Name>
+            <Desc>Take {0}% more damage and Stagger damage (max 50%).
+For every 5 stacks, reduce the maximum value of Defensive dice by 1 (max 5).
+Removed at the end of the Scene.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvDown">
+          <Name>Offensive Level Down</Name>
+          <Desc>Deal {0}% less damage and Stagger damage (max 50%).
+For every 5 stacks, reduce the maximum value of Offensive dice by 1 (max 5).
+Removed at the end of the Scene.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_DlvUp">
+          <Name>Defensive Level Up</Name>
+          <Desc>Take {0}% less damage and Stagger damage (max 50%).
+For every 5 stacks, increase the maximum value of Defensive dice by 1 (max 5).
+Removed at the end of the Scene.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_AlvUp">
+          <Name>Offensive Level Up</Name>
+          <Desc>Deal {0}% more damage and Stagger damage (max 50%).
+For every 5 stacks, increase the maximum value of Offensive dice by 1 (max 5).
+Removed at the end of the Scene.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_SlashVulnerable">
+          <Name>Slash Fragile</Name>
+          <Desc>For this Scene, take {0} additional damage from Slash attacks.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_PenetrateVulnerable">
+          <Name>Pierce Fragile</Name>
+          <Desc>For this Scene, take {0} additional damage from Pierce attacks.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HitVulnerable">
+          <Name>Blunt Fragile</Name>
+          <Desc>For this Scene, take {0} additional damage from Blunt attacks.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Bloodfeast">
+          <Name>Bloodfeast</Name>
+          <Desc>Max: 999
+Accumulates Bleed damage dealt during this Act.
+Resets at the end of the Act.
+
+This value is shared by all characters.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumed">
+          <Name>Total Bloodfeast Consumed</Name>
+          <Desc>Max: 999
+Displays the amount of Bloodfeast consumed.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BloodfeastConsumedAll">
+          <Name>Shared Total Bloodfeast Consumed</Name>
+          <Desc>Displays the total Bloodfeast consumed by all characters.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Scorchfield">
+          <Name>Scorchfield</Name>
+          <Desc>Max: 999
+Accumulates Burn damage dealt during this Act.
+Resets at the end of the Act.
+
+This value is shared by all characters.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PrescriptTarget">
+          <Name>Prescript Target</Name>
+          <Desc>Applies to only one target per Scene.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_CritDmgUp">
+          <Name>Critical Damage Up</Name>
+          <Desc>For this Scene, Critical damage +{0}%.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_PhotoElectricity">
+          <Name>Photoelectricity</Name>
+          <Desc>Max: 3
+When taking damage, inflict {0} Charge on the attacker (once per page).
+If the attacker's Charge is 5 or less, inflict 3 additional Charge.
+Expires at the end of the Scene.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_DmgDown">
+          <Name>Damage Down</Name>
+          <Desc>For this Scene, Offensive dice deal {0} less damage.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Nails">
+          <Name>Nails</Name>
+          <Desc>At the start of the Scene, gain 1 Bleed.
+When Bleed would decrease from rolling an Offensive die, reduce Nails by 1 instead.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Fanatic">
+          <Name>Fanatic</Name>
+          <Desc>For this Scene, Offensive dice gain {0} Power against enemies with Nails.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerUp">
+          <Name>Clash Power Up</Name>
+          <Desc>For this Scene, dice gain +{0} Power in Clashes and deal {0} less damage.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_ClashPowerDown">
+          <Name>Clash Power Down</Name>
+          <Desc>For this Scene, dice lose {0} Power in Clashes and deal {0} more damage.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_AssistDefense">
+          <Name>Assist Defense</Name>
+          <Desc>When an ally is targeted by a one-sided attack, consume 1 stack, redirect the attack to self and use an Assist Defense page.
+If multiple allies have Assist Defense, the ally with the highest value activates it first.
+Expires at the end of the Scene.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Ammo">
+          <Name>Ammo</Name>
+          <Desc>Max: {0}
+
+Certain Offensive dice can consume Ammo.
+If there is insufficient Ammo when it is consumed, the corresponding die will not hit.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_Reload">
+          <Name>Reload</Name>
+          <Desc>Set own Ammo to 0, then gain Ammo up to the maximum amount obtainable.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_HPHealingDown">
+          <Name>HP Recovery Down</Name>
+          <Desc>For this Scene, HP recovery -{0}.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_HPHealingUp">
+          <Name>HP Recovery Up</Name>
+          <Desc>For this Scene, HP recovery +{0}.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="CardBuf_LimbufOfHermes_Duality">
+          <Name>Duality</Name>
+          <Desc>Duality
+Can target allies with attacks.
+If the target is an ally, attacks do not hit and the page is used at maximum Speed.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnProtection">
+          <Name>Burn Protection</Name>
+          <Desc>For this Scene, take {0} less damage from Burn.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedProtection">
+          <Name>Bleed Protection</Name>
+          <Desc>For this Scene, take {0} less damage from Bleed.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureProtection">
+          <Name>Rupture Protection</Name>
+          <Desc>For this Scene, take {0} less damage from Rupture.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingProtection">
+          <Name>Sinking Protection</Name>
+          <Desc>For this Scene, offset the effect of {0} Sinking.</Desc>
+        </BattleEffectText>
+
+        <BattleEffectText ID="LimbufOfHermes_BurnVulnerable">
+          <Name>Burn Fragile</Name>
+          <Desc>For this Scene, take {0} more damage from Burn.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_BleedVulnerable">
+          <Name>Bleed Fragile</Name>
+          <Desc>For this Scene, take {0} more damage from Bleed.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_RuptureVulnerable">
+          <Name>Rupture Fragile</Name>
+          <Desc>For this Scene, take {0} more damage from Rupture.</Desc>
+        </BattleEffectText>
+        <BattleEffectText ID="LimbufOfHermes_SinkingVulnerable">
+          <Name>Sinking Fragile</Name>
+          <Desc>For this Scene, strengthen the effect of Sinking by {0} stacks.</Desc>
+        </BattleEffectText>
+
+    </effectTextList>
+</BattleEffectTextRoot>

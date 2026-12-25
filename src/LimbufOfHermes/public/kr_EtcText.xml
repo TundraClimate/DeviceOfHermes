@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localize>
+    <text id="LimbufOfHermes_TremorBurst">진동 폭발</text>
+    <text id="LimbufOfHermes_TremorConversion">진폭 변환</text>
+    <text id="LimbufOfHermes_TremorEntangle">진폭 얽힘</text>
+    <text id="LimbufOfHermes_SinkingDeluge">침잠 쇄도</text>
+    <text id="LimbufOfHermes_Reload">재장전</text>
+</localize>

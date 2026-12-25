@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<localize>
+    <text id="LimbufOfHermes_TremorBurst">Tremor Burst</text>
+    <text id="LimbufOfHermes_TremorConversion">Tremor Conversion</text>
+    <text id="LimbufOfHermes_TremorEntangle">Tremor Entanglement</text>
+    <text id="LimbufOfHermes_SinkingDeluge">Sinking Deluge</text>
+    <text id="LimbufOfHermes_Reload">Reload</text>
+</localize>
