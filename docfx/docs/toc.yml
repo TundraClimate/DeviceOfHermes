@@ -64,6 +64,8 @@
       href: stageevents.md
     - name: StageLibrarianList
       href: stagelibrarian-list.md
+    - name: StartUpQueue
+      href: startupqueue.md
     - name: Unifield
       href: unifield.md
     - name: UnitHistoryExtension

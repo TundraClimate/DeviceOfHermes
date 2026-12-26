@@ -8359,6 +8359,31 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.StageLibrarianList.SetUnit
   nameWithType: StageLibrarianList.SetUnit
+- uid: DeviceOfHermes.StartUpQueue
+  name: StartUpQueue
+  href: api/DeviceOfHermes.StartUpQueue.html
+  commentId: T:DeviceOfHermes.StartUpQueue
+  fullName: DeviceOfHermes.StartUpQueue
+  nameWithType: StartUpQueue
+- uid: DeviceOfHermes.StartUpQueue.Enqueue(DeviceOfHermes.StartUpQueue.StartUpTask)
+  name: Enqueue(StartUpTask)
+  href: api/DeviceOfHermes.StartUpQueue.html#DeviceOfHermes_StartUpQueue_Enqueue_DeviceOfHermes_StartUpQueue_StartUpTask_
+  commentId: M:DeviceOfHermes.StartUpQueue.Enqueue(DeviceOfHermes.StartUpQueue.StartUpTask)
+  fullName: DeviceOfHermes.StartUpQueue.Enqueue(DeviceOfHermes.StartUpQueue.StartUpTask)
+  nameWithType: StartUpQueue.Enqueue(StartUpQueue.StartUpTask)
+- uid: DeviceOfHermes.StartUpQueue.Enqueue*
+  name: Enqueue
+  href: api/DeviceOfHermes.StartUpQueue.html#DeviceOfHermes_StartUpQueue_Enqueue_
+  commentId: Overload:DeviceOfHermes.StartUpQueue.Enqueue
+  isSpec: "True"
+  fullName: DeviceOfHermes.StartUpQueue.Enqueue
+  nameWithType: StartUpQueue.Enqueue
+- uid: DeviceOfHermes.StartUpQueue.StartUpTask
+  name: StartUpQueue.StartUpTask
+  href: api/DeviceOfHermes.StartUpQueue.StartUpTask.html
+  commentId: T:DeviceOfHermes.StartUpQueue.StartUpTask
+  fullName: DeviceOfHermes.StartUpQueue.StartUpTask
+  nameWithType: StartUpQueue.StartUpTask
 - uid: DeviceOfHermes.StyleExtension
   name: StyleExtension
   href: api/DeviceOfHermes.StyleExtension.html

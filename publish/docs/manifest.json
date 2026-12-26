@@ -2001,6 +2001,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.StartUpQueue.StartUpTask.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.StartUpQueue.StartUpTask.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.StartUpQueue.StartUpTask",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.StartUpQueue.StartUpTask.yml\" sourcestartlinenumber=\"1\">Task delegate with callback</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.StartUpQueue.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.StartUpQueue.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.StartUpQueue",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.StartUpQueue.yml\" sourcestartlinenumber=\"1\">A queue the iterates tasks when continue game</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.StyleExtension.yml",
       "output": {
         ".html": {
@@ -4946,6 +4974,16 @@
       "output": {
         ".html": {
           "relative_path": "docs/stagelibrarian-list.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/startupqueue.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/startupqueue.html"
         }
       },
       "version": ""
