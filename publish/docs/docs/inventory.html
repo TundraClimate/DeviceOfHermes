@@ -99,6 +99,15 @@ Inventory.AddDropBook(new LorId(&quot;MyModID&quot;, 1));
 
 // 自身のID1番のページを1枚獲得
 Inventory.AddCard(new LorId(&quot;MyModID&quot;, 1));
+
+// 自身のID1番のコアページの枚数を取得
+int num = Inventory.GetBookCount(new LorId(&quot;MyModID&quot;, 1));
+
+// 自身のID1番のドロ本の冊数を取得
+int num = Inventory.GetDropBookCount(new LorId(&quot;MyModID&quot;, 1));
+
+// 自身のID1番のページの枚数を取得
+int num = Inventory.GetCardCount(new LorId(&quot;MyModID&quot;, 1));
 </code></pre>
 <h2 id="specified-usage">Specified usage</h2>
 <h3 id="addbooklorid-int-int"><code>AddBook(LorId, int, int)</code></h3>
@@ -127,6 +136,30 @@ Inventory.AddCard(new LorId(&quot;MyModID&quot;, 1));
 <li><code>lid</code>: バトルページのIDです。</li>
 <li><code>num</code>: 獲得する枚数です。</li>
 <li><code>max</code>: 獲得できる最大値です。</li>
+</ul>
+<h3 id="getbookcountlorid"><code>GetBookCount(LorId)</code></h3>
+<pre><code class="lang-cs">Inventory.GetBookCount(lid);
+</code></pre>
+<p>コアページの枚数を取得します。<br>
+セーブデータのロード前は-1を返します。</p>
+<ul>
+<li><code>lid</code>: 対象のIDです。</li>
+</ul>
+<h3 id="getdropbookcountlorid"><code>GetDropBookCount(LorId)</code></h3>
+<pre><code class="lang-cs">Inventory.GetDropBookCount(lid);
+</code></pre>
+<p>本の冊数を取得します。<br>
+セーブデータのロード前は-1を返します。</p>
+<ul>
+<li><code>lid</code>: 対象のIDです。</li>
+</ul>
+<h3 id="getcardcountlorid"><code>GetCardCount(LorId)</code></h3>
+<pre><code class="lang-cs">Inventory.GetCardCount(lid);
+</code></pre>
+<p>ページの枚数を取得します。
+セーブデータのロード前は-1を返します。</p>
+<ul>
+<li><code>lid</code>: 対象のIDです。</li>
 </ul>
 
 </article>

@@ -32,6 +32,17 @@ public static class Inventory
         }
     }
 
+    /// <summary>Returns book count</summary>
+    public static int GetBookCount(LorId id)
+    {
+        if (!bInit)
+        {
+            return -1;
+        }
+
+        return BookInventoryModel.Instance.GetBookCount(id);
+    }
+
     /// <summary>Add dropbook</summary>
     public static void AddDropBook(LorId id, int num, int max = -1)
     {
@@ -49,6 +60,17 @@ public static class Inventory
         DropBookInventoryModel.Instance.AddBook(id, num);
     }
 
+    /// <summary>Returns drop book count</summary>
+    public static int GetDropBookCount(LorId id)
+    {
+        if (!bInit)
+        {
+            return -1;
+        }
+
+        return DropBookInventoryModel.Instance.GetBookCount(id);
+    }
+
     /// <summary>Add cards</summary>
     public static void AddCard(LorId id, int num, int max = -1)
     {
@@ -64,6 +86,17 @@ public static class Inventory
         num = max == -1 || cur + num <= max ? num : max - cur;
 
         InventoryModel.Instance.AddCard(id, num);
+    }
+
+    /// <summary>Returns drop book count</summary>
+    public static int GetCardCount(LorId id)
+    {
+        if (!bInit)
+        {
+            return -1;
+        }
+
+        return InventoryModel.Instance.GetCardCount(id);
     }
 
     static bool bInit;

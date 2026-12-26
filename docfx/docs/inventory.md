@@ -16,6 +16,15 @@ Inventory.AddDropBook(new LorId("MyModID", 1));
 
 // 自身のID1番のページを1枚獲得
 Inventory.AddCard(new LorId("MyModID", 1));
+
+// 自身のID1番のコアページの枚数を取得
+int num = Inventory.GetBookCount(new LorId("MyModID", 1));
+
+// 自身のID1番のドロ本の冊数を取得
+int num = Inventory.GetDropBookCount(new LorId("MyModID", 1));
+
+// 自身のID1番のページの枚数を取得
+int num = Inventory.GetCardCount(new LorId("MyModID", 1));
 ```
 
 ## Specified usage
@@ -55,3 +64,36 @@ Inventory.AddCard(lid, num, max);
 - `lid`: バトルページのIDです。
 - `num`: 獲得する枚数です。
 - `max`: 獲得できる最大値です。
+
+### `GetBookCount(LorId)`
+
+```cs
+Inventory.GetBookCount(lid);
+```
+
+コアページの枚数を取得します。  
+セーブデータのロード前は-1を返します。
+
+- `lid`: 対象のIDです。
+
+### `GetDropBookCount(LorId)`
+
+```cs
+Inventory.GetDropBookCount(lid);
+```
+
+本の冊数を取得します。  
+セーブデータのロード前は-1を返します。
+
+- `lid`: 対象のIDです。
+
+### `GetCardCount(LorId)`
+
+```cs
+Inventory.GetCardCount(lid);
+```
+
+ページの枚数を取得します。
+セーブデータのロード前は-1を返します。
+
+- `lid`: 対象のIDです。

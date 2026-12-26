@@ -5704,6 +5704,45 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.Inventory.AddDropBook
   nameWithType: Inventory.AddDropBook
+- uid: DeviceOfHermes.Inventory.GetBookCount(LorId)
+  name: GetBookCount(LorId)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetBookCount_LorId_
+  commentId: M:DeviceOfHermes.Inventory.GetBookCount(LorId)
+  fullName: DeviceOfHermes.Inventory.GetBookCount(LorId)
+  nameWithType: Inventory.GetBookCount(LorId)
+- uid: DeviceOfHermes.Inventory.GetBookCount*
+  name: GetBookCount
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetBookCount_
+  commentId: Overload:DeviceOfHermes.Inventory.GetBookCount
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.GetBookCount
+  nameWithType: Inventory.GetBookCount
+- uid: DeviceOfHermes.Inventory.GetCardCount(LorId)
+  name: GetCardCount(LorId)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetCardCount_LorId_
+  commentId: M:DeviceOfHermes.Inventory.GetCardCount(LorId)
+  fullName: DeviceOfHermes.Inventory.GetCardCount(LorId)
+  nameWithType: Inventory.GetCardCount(LorId)
+- uid: DeviceOfHermes.Inventory.GetCardCount*
+  name: GetCardCount
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetCardCount_
+  commentId: Overload:DeviceOfHermes.Inventory.GetCardCount
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.GetCardCount
+  nameWithType: Inventory.GetCardCount
+- uid: DeviceOfHermes.Inventory.GetDropBookCount(LorId)
+  name: GetDropBookCount(LorId)
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetDropBookCount_LorId_
+  commentId: M:DeviceOfHermes.Inventory.GetDropBookCount(LorId)
+  fullName: DeviceOfHermes.Inventory.GetDropBookCount(LorId)
+  nameWithType: Inventory.GetDropBookCount(LorId)
+- uid: DeviceOfHermes.Inventory.GetDropBookCount*
+  name: GetDropBookCount
+  href: api/DeviceOfHermes.Inventory.html#DeviceOfHermes_Inventory_GetDropBookCount_
+  commentId: Overload:DeviceOfHermes.Inventory.GetDropBookCount
+  isSpec: "True"
+  fullName: DeviceOfHermes.Inventory.GetDropBookCount
+  nameWithType: Inventory.GetDropBookCount
 - uid: DeviceOfHermes.KeywordBufAttribute
   name: KeywordBufAttribute
   href: api/DeviceOfHermes.KeywordBufAttribute.html
