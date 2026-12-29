@@ -20,12 +20,12 @@ internal static class AbnoCardLocalizer
 
             if (root is null)
             {
-                LogWarn($"Localize AbnoCard(pid: {pid}): {Path.GetFileName(file)} is not readable");
+                LogWarn($"Localize AbnoCard('{pid}'): {Path.GetFileName(file)} is not readable");
 
                 continue;
             }
 
-            Log($"Localize AbnoCard(pid: {pid}): {Path.GetFileName(file)}");
+            Log($"Localize AbnoCard('{pid}'): {Path.GetFileName(file)}");
 
             data.AddRange(root.sephirahList.FlatMap(s => s.list));
         }

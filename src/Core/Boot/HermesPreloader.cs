@@ -41,7 +41,7 @@ internal static class HermesPreloader
             }
             catch (Exception)
             {
-                Hermes.Say($"HermesPreloader(pid: {mod?.invInfo?.workshopInfo?.uniqueId}): 'FileVersion' access failed", MessageLevel.Warn);
+                Hermes.Say($"HermesPreloader('{mod?.invInfo?.workshopInfo?.uniqueId}'): 'FileVersion' access failed", MessageLevel.Warn);
 
                 continue;
             }

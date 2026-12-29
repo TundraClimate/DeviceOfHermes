@@ -39,7 +39,7 @@ internal static class HermesConfigLoader
             }
             catch (Exception)
             {
-                Hermes.Say($"HermesConfigLoader(pid: {pid}): 'Hermes.toml' Load failed", MessageLevel.Warn);
+                Hermes.Say($"HermesConfigLoader('{pid}'): 'Hermes.toml' Load failed", MessageLevel.Warn);
 
                 continue;
             }

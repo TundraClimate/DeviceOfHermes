@@ -17,12 +17,12 @@ internal static class BookTagLocalizer
 
             if (dict is null)
             {
-                LogWarn($"Localize BookTag(pid: {pid}): {Path.GetFileName(file)} is not readable");
+                LogWarn($"Localize BookTag('{pid}'): {Path.GetFileName(file)} is not readable");
 
                 continue;
             }
 
-            Log($"Localize BookTag(pid: {pid}): {Path.GetFileName(file)}");
+            Log($"Localize BookTag('{pid}'): {Path.GetFileName(file)}");
 
             TextModel.SetTextData(dict.Map(e => ($"DeviceOfHermes_BookTag_{e.Key}", e.Value)), true);
         }
