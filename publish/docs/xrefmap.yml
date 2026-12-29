@@ -3293,6 +3293,41 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.Boot.HermesInitializer.OnInitMod
   nameWithType: HermesInitializer.OnInitMod
+- uid: DeviceOfHermes.CardLimitModifier
+  name: CardLimitModifier
+  href: api/DeviceOfHermes.CardLimitModifier.html
+  commentId: T:DeviceOfHermes.CardLimitModifier
+  fullName: DeviceOfHermes.CardLimitModifier
+  nameWithType: CardLimitModifier
+- uid: DeviceOfHermes.CardLimitModifier.OnRefresh(UnitDataModel)
+  name: OnRefresh(UnitDataModel)
+  href: api/DeviceOfHermes.CardLimitModifier.html#DeviceOfHermes_CardLimitModifier_OnRefresh_UnitDataModel_
+  commentId: M:DeviceOfHermes.CardLimitModifier.OnRefresh(UnitDataModel)
+  fullName: DeviceOfHermes.CardLimitModifier.OnRefresh(UnitDataModel)
+  nameWithType: CardLimitModifier.OnRefresh(UnitDataModel)
+- uid: DeviceOfHermes.CardLimitModifier.OnRefresh*
+  name: OnRefresh
+  href: api/DeviceOfHermes.CardLimitModifier.html#DeviceOfHermes_CardLimitModifier_OnRefresh_
+  commentId: Overload:DeviceOfHermes.CardLimitModifier.OnRefresh
+  isSpec: "True"
+  fullName: DeviceOfHermes.CardLimitModifier.OnRefresh
+  nameWithType: CardLimitModifier.OnRefresh
+- uid: DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck(LorId,System.Int32,System.Predicate{UnitDataModel})
+  name: SetCardLimitInDeck(LorId, int, Predicate<UnitDataModel>?)
+  href: api/DeviceOfHermes.CardLimitModifier.html#DeviceOfHermes_CardLimitModifier_SetCardLimitInDeck_LorId_System_Int32_System_Predicate_UnitDataModel__
+  commentId: M:DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck(LorId,System.Int32,System.Predicate{UnitDataModel})
+  name.vb: SetCardLimitInDeck(LorId, Integer, Predicate(Of UnitDataModel))
+  fullName: DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck(LorId, int, System.Predicate<UnitDataModel>?)
+  fullName.vb: DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck(LorId, Integer, System.Predicate(Of UnitDataModel))
+  nameWithType: CardLimitModifier.SetCardLimitInDeck(LorId, int, Predicate<UnitDataModel>?)
+  nameWithType.vb: CardLimitModifier.SetCardLimitInDeck(LorId, Integer, Predicate(Of UnitDataModel))
+- uid: DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck*
+  name: SetCardLimitInDeck
+  href: api/DeviceOfHermes.CardLimitModifier.html#DeviceOfHermes_CardLimitModifier_SetCardLimitInDeck_
+  commentId: Overload:DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck
+  isSpec: "True"
+  fullName: DeviceOfHermes.CardLimitModifier.SetCardLimitInDeck
+  nameWithType: CardLimitModifier.SetCardLimitInDeck
 - uid: DeviceOfHermes.ChainBattleRetreatBuf
   name: ChainBattleRetreatBuf
   href: api/DeviceOfHermes.ChainBattleRetreatBuf.html

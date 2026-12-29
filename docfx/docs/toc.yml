@@ -26,6 +26,8 @@
       href: battleunit-extension.md
     - name: BookTag
       href: booktag.md
+    - name: CardLimitModifier
+      href: cardlimit-modifier.md
     - name: ChainBattle
       href: chainbattle.md
     - name: Composite

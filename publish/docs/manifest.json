@@ -489,6 +489,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/DeviceOfHermes.CardLimitModifier.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DeviceOfHermes.CardLimitModifier.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DeviceOfHermes.CardLimitModifier",
+      "Summary": "<p sourcefile=\"api/DeviceOfHermes.CardLimitModifier.yml\" sourcestartlinenumber=\"1\">A modifier module the card limit</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/DeviceOfHermes.ChainBattleRetreatBuf.yml",
       "output": {
         ".html": {
@@ -4204,6 +4218,16 @@
       "output": {
         ".html": {
           "relative_path": "docs/booktag.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/cardlimit-modifier.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/cardlimit-modifier.html"
         }
       },
       "version": ""
