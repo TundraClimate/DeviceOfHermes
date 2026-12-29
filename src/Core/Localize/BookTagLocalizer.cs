@@ -4,7 +4,7 @@ namespace DeviceOfHermes.Localize;
 
 internal static class BookTagLocalizer
 {
-    public static void Load(string localizeDirPath)
+    public static void Load(string pid, string localizeDirPath)
     {
         if (!Directory.Exists(localizeDirPath))
         {
@@ -17,8 +17,12 @@ internal static class BookTagLocalizer
 
             if (dict is null)
             {
+                LogWarn($"Localize BookTag(pid: {pid}): {Path.GetFileName(file)} is not readable");
+
                 continue;
             }
+
+            Log($"Localize BookTag(pid: {pid}): {Path.GetFileName(file)}");
 
             TextModel.SetTextData(dict.Map(e => ($"DeviceOfHermes_BookTag_{e.Key}", e.Value)), true);
         }

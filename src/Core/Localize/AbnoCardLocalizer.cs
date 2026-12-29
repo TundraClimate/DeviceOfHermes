@@ -5,7 +5,7 @@ namespace DeviceOfHermes.Localize;
 
 internal static class AbnoCardLocalizer
 {
-    public static void Load(string localizeDirPath)
+    public static void Load(string pid, string localizeDirPath)
     {
         if (!Directory.Exists(localizeDirPath))
         {
@@ -20,8 +20,12 @@ internal static class AbnoCardLocalizer
 
             if (root is null)
             {
+                LogWarn($"Localize AbnoCard(pid: {pid}): {Path.GetFileName(file)} is not readable");
+
                 continue;
             }
+
+            Log($"Localize AbnoCard(pid: {pid}): {Path.GetFileName(file)}");
 
             data.AddRange(root.sephirahList.FlatMap(s => s.list));
         }

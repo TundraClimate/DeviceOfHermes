@@ -1,4 +1,5 @@
 global using UnityObject = UnityEngine.Object;
+global using static DeviceOfHermes.Prelude;
 using UnityEngine;
 
 namespace System;

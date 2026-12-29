@@ -14,19 +14,21 @@ internal static class Localizer
     {
         foreach (var mod in HermesPreloader.ActiveMods)
         {
-            if (!HermesConfigLoader.GetConfig(mod.invInfo.workshopInfo.uniqueId, out var conf))
+            var pid = mod.invInfo.workshopInfo.uniqueId;
+
+            if (!HermesConfigLoader.GetConfig(pid, out var conf))
             {
                 continue;
             }
 
             if (conf.localize.AbnoCard.Trim() is string abnocard && !string.IsNullOrEmpty(abnocard))
             {
-                AbnoCardLocalizer.Load(Path.Combine(mod.dirInfo.FullName, string.Format(abnocard, lang)));
+                AbnoCardLocalizer.Load(pid, Path.Combine(mod.dirInfo.FullName, string.Format(abnocard, lang)));
             }
 
             if (conf.localize.BookTag.Trim() is string booktag && !string.IsNullOrEmpty(booktag))
             {
-                BookTagLocalizer.Load(Path.Combine(mod.dirInfo.FullName, string.Format(booktag, lang)));
+                BookTagLocalizer.Load(pid, Path.Combine(mod.dirInfo.FullName, string.Format(booktag, lang)));
             }
         }
 
