@@ -5,6 +5,15 @@ namespace DeviceOfHermes;
 /// <summary>An advanced FarAreaEffect</summary>
 public class AdvancedAreaEffect : FarAreaEffect
 {
+    /// <summary>Impl Init</summary>
+    public override void Init(BattleUnitModel self, params object[] args)
+    {
+        base.Init(self, args);
+
+        this.state = EffectState.None;
+        this.isRunning = false;
+    }
+
     /// <summary>Impl HasIndependentAction</summary>
     public override bool HasIndependentAction => true;
 
