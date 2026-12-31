@@ -92,6 +92,7 @@
 <h1 id="advancedareaeffect">AdvancedAreaEffect</h1>
 <p>IEnumeratorを使用してCoroutineのように構築できるようにした<code>FarAreaEffect</code>です。<br>
 <code>ActionSeq</code>メソッドを実装することによって構築することが可能です。</p>
+<p>実行中に行う操作の簡略化されたものについては、<a href="rencounter-routine.html">RencounterRoutine</a>を参照してください。</p>
 <pre><code class="lang-cs">public class FarAreaEffect_Test : AdvancedAreaEffect
 {
     public override void Init(BattleUnitModel self, params object[] args)
@@ -101,6 +102,38 @@
 
     public override IEnumerator ActionSeq(BattleUnitModel attacker, List&lt;BattleFarAreaPlayManager.VictimInfo&gt; victims)
     {
+        var self = attacker;
+        var opponent = victims[0].unitModel;
+
+        // ダイス目で勝利しているならダメージを与える
+        GiveDamage(attacker, victims[0]);
+
+        // self.viewに攻撃エフェクトを表示
+        PrintEffect(&quot;FX_PC_RolRang_Slash_UP&quot;, self.view, opponent.view, 1f);
+
+        // self.viewから攻撃SEを再生
+        PrintSound(&quot;Roland_Duralandal_Up&quot;, self.view);
+
+        // キャラクターモーションに紐づくSEを再生
+        PrintSound(ActionDetail.S1, self.view);
+
+        // self.viewの位置にCreatureEffectを表示します。
+        PrintCreatureEffect(&quot;1/MatchGirl_Footfall&quot;, self.view);
+
+        // self.viewのモーションを変更
+        ChangeMotion(ActionDetail.Slash, self.view);
+
+        // self.viewをpos方向に向ける
+        UpdateDirection(opponent.view.WorldPosition, self.view);
+
+        // self.viewをカメラで追う
+        FollowCam(self.view, true);
+
+        // 複数のBattleUnitViewをカメラで追う
+        FollowCam([self.view]);
+
+        // self.viewを非表示
+        EnableView(self.view, false);
     }
 }
 </code></pre>

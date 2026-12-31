@@ -86,6 +86,19 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedAreaEffect.ActionSeq
   nameWithType: AdvancedAreaEffect.ActionSeq
+- uid: DeviceOfHermes.AdvancedAreaEffect.ChangeMotion(ActionDetail,BattleUnitView)
+  name: ChangeMotion(ActionDetail, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_ChangeMotion_ActionDetail_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.ChangeMotion(ActionDetail,BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.ChangeMotion(ActionDetail, BattleUnitView)
+  nameWithType: AdvancedAreaEffect.ChangeMotion(ActionDetail, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedAreaEffect.ChangeMotion*
+  name: ChangeMotion
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_ChangeMotion_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.ChangeMotion
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.ChangeMotion
+  nameWithType: AdvancedAreaEffect.ChangeMotion
 - uid: DeviceOfHermes.AdvancedAreaEffect.DefenseVictims
   name: DefenseVictims
   href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_DefenseVictims
@@ -112,6 +125,60 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedAreaEffect.DeltaTime
   nameWithType: AdvancedAreaEffect.DeltaTime
+- uid: DeviceOfHermes.AdvancedAreaEffect.EnableView(BattleUnitView,System.Boolean)
+  name: EnableView(BattleUnitView, bool)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_EnableView_BattleUnitView_System_Boolean_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.EnableView(BattleUnitView,System.Boolean)
+  name.vb: EnableView(BattleUnitView, Boolean)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.EnableView(BattleUnitView, bool)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.EnableView(BattleUnitView, Boolean)
+  nameWithType: AdvancedAreaEffect.EnableView(BattleUnitView, bool)
+  nameWithType.vb: AdvancedAreaEffect.EnableView(BattleUnitView, Boolean)
+- uid: DeviceOfHermes.AdvancedAreaEffect.EnableView*
+  name: EnableView
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_EnableView_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.EnableView
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.EnableView
+  nameWithType: AdvancedAreaEffect.EnableView
+- uid: DeviceOfHermes.AdvancedAreaEffect.FollowCam(BattleUnitView,System.Boolean)
+  name: FollowCam(BattleUnitView, bool)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_FollowCam_BattleUnitView_System_Boolean_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.FollowCam(BattleUnitView,System.Boolean)
+  name.vb: FollowCam(BattleUnitView, Boolean)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.FollowCam(BattleUnitView, bool)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.FollowCam(BattleUnitView, Boolean)
+  nameWithType: AdvancedAreaEffect.FollowCam(BattleUnitView, bool)
+  nameWithType.vb: AdvancedAreaEffect.FollowCam(BattleUnitView, Boolean)
+- uid: DeviceOfHermes.AdvancedAreaEffect.FollowCam(System.Collections.Generic.IEnumerable{BattleUnitView})
+  name: FollowCam(IEnumerable<BattleUnitView>)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_FollowCam_System_Collections_Generic_IEnumerable_BattleUnitView__
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.FollowCam(System.Collections.Generic.IEnumerable{BattleUnitView})
+  name.vb: FollowCam(IEnumerable(Of BattleUnitView))
+  fullName: DeviceOfHermes.AdvancedAreaEffect.FollowCam(System.Collections.Generic.IEnumerable<BattleUnitView>)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.FollowCam(System.Collections.Generic.IEnumerable(Of BattleUnitView))
+  nameWithType: AdvancedAreaEffect.FollowCam(IEnumerable<BattleUnitView>)
+  nameWithType.vb: AdvancedAreaEffect.FollowCam(IEnumerable(Of BattleUnitView))
+- uid: DeviceOfHermes.AdvancedAreaEffect.FollowCam*
+  name: FollowCam
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_FollowCam_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.FollowCam
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.FollowCam
+  nameWithType: AdvancedAreaEffect.FollowCam
+- uid: DeviceOfHermes.AdvancedAreaEffect.GiveDamage(BattleUnitModel,BattleFarAreaPlayManager.VictimInfo)
+  name: GiveDamage(BattleUnitModel, VictimInfo)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_GiveDamage_BattleUnitModel_BattleFarAreaPlayManager_VictimInfo_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.GiveDamage(BattleUnitModel,BattleFarAreaPlayManager.VictimInfo)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.GiveDamage(BattleUnitModel, BattleFarAreaPlayManager.VictimInfo)
+  nameWithType: AdvancedAreaEffect.GiveDamage(BattleUnitModel, BattleFarAreaPlayManager.VictimInfo)
+- uid: DeviceOfHermes.AdvancedAreaEffect.GiveDamage*
+  name: GiveDamage
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_GiveDamage_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.GiveDamage
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.GiveDamage
+  nameWithType: AdvancedAreaEffect.GiveDamage
 - uid: DeviceOfHermes.AdvancedAreaEffect.HasIndependentAction
   name: HasIndependentAction
   href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_HasIndependentAction
@@ -141,6 +208,82 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedAreaEffect.Init
   nameWithType: AdvancedAreaEffect.Init
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect(System.String,BattleUnitView,BattleUnitView,System.Single,System.Single)
+  name: PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintCreatureEffect_System_String_BattleUnitView_BattleUnitView_System_Single_System_Single_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect(System.String,BattleUnitView,BattleUnitView,System.Single,System.Single)
+  name.vb: PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+  nameWithType: AdvancedAreaEffect.PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  nameWithType.vb: AdvancedAreaEffect.PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect*
+  name: PrintCreatureEffect
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintCreatureEffect_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintCreatureEffect
+  nameWithType: AdvancedAreaEffect.PrintCreatureEffect
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintEffect(System.String,BattleUnitView,BattleUnitView,System.Single)
+  name: PrintEffect(string, BattleUnitView, BattleUnitView, float)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintEffect_System_String_BattleUnitView_BattleUnitView_System_Single_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.PrintEffect(System.String,BattleUnitView,BattleUnitView,System.Single)
+  name.vb: PrintEffect(String, BattleUnitView, BattleUnitView, Single)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintEffect(string, BattleUnitView, BattleUnitView, float)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.PrintEffect(String, BattleUnitView, BattleUnitView, Single)
+  nameWithType: AdvancedAreaEffect.PrintEffect(string, BattleUnitView, BattleUnitView, float)
+  nameWithType.vb: AdvancedAreaEffect.PrintEffect(String, BattleUnitView, BattleUnitView, Single)
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintEffect*
+  name: PrintEffect
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintEffect_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.PrintEffect
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintEffect
+  nameWithType: AdvancedAreaEffect.PrintEffect
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintSound(ActionDetail,BattleUnitView,System.Boolean)
+  name: PrintSound(ActionDetail, BattleUnitView, bool)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintSound_ActionDetail_BattleUnitView_System_Boolean_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.PrintSound(ActionDetail,BattleUnitView,System.Boolean)
+  name.vb: PrintSound(ActionDetail, BattleUnitView, Boolean)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintSound(ActionDetail, BattleUnitView, bool)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.PrintSound(ActionDetail, BattleUnitView, Boolean)
+  nameWithType: AdvancedAreaEffect.PrintSound(ActionDetail, BattleUnitView, bool)
+  nameWithType.vb: AdvancedAreaEffect.PrintSound(ActionDetail, BattleUnitView, Boolean)
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintSound(System.String,BattleUnitView)
+  name: PrintSound(string, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintSound_System_String_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.PrintSound(System.String,BattleUnitView)
+  name.vb: PrintSound(String, BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintSound(string, BattleUnitView)
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.PrintSound(String, BattleUnitView)
+  nameWithType: AdvancedAreaEffect.PrintSound(string, BattleUnitView)
+  nameWithType.vb: AdvancedAreaEffect.PrintSound(String, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintSound(UnityEngine.AudioClip,BattleUnitView)
+  name: PrintSound(AudioClip, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintSound_UnityEngine_AudioClip_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.PrintSound(UnityEngine.AudioClip,BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintSound(UnityEngine.AudioClip, BattleUnitView)
+  nameWithType: AdvancedAreaEffect.PrintSound(AudioClip, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedAreaEffect.PrintSound*
+  name: PrintSound
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_PrintSound_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.PrintSound
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.PrintSound
+  nameWithType: AdvancedAreaEffect.PrintSound
+- uid: DeviceOfHermes.AdvancedAreaEffect.UpdateDirection(UnityEngine.Vector3,BattleUnitView)
+  name: UpdateDirection(Vector3, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_UpdateDirection_UnityEngine_Vector3_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.UpdateDirection(UnityEngine.Vector3,BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedAreaEffect.UpdateDirection(UnityEngine.Vector3, BattleUnitView)
+  nameWithType: AdvancedAreaEffect.UpdateDirection(Vector3, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedAreaEffect.UpdateDirection*
+  name: UpdateDirection
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_UpdateDirection_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.UpdateDirection
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.UpdateDirection
+  nameWithType: AdvancedAreaEffect.UpdateDirection
 - uid: DeviceOfHermes.AdvancedBase
   name: DeviceOfHermes.AdvancedBase
   href: api/DeviceOfHermes.AdvancedBase.html
@@ -2582,6 +2725,22 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion
   nameWithType: AdvancedBehaviourAction.ChangeMotion
+- uid: DeviceOfHermes.AdvancedBehaviourAction.EnableView(BattleUnitView,System.Boolean)
+  name: EnableView(BattleUnitView, bool)
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_EnableView_BattleUnitView_System_Boolean_
+  commentId: M:DeviceOfHermes.AdvancedBehaviourAction.EnableView(BattleUnitView,System.Boolean)
+  name.vb: EnableView(BattleUnitView, Boolean)
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.EnableView(BattleUnitView, bool)
+  fullName.vb: DeviceOfHermes.AdvancedBehaviourAction.EnableView(BattleUnitView, Boolean)
+  nameWithType: AdvancedBehaviourAction.EnableView(BattleUnitView, bool)
+  nameWithType.vb: AdvancedBehaviourAction.EnableView(BattleUnitView, Boolean)
+- uid: DeviceOfHermes.AdvancedBehaviourAction.EnableView*
+  name: EnableView
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_EnableView_
+  commentId: Overload:DeviceOfHermes.AdvancedBehaviourAction.EnableView
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.EnableView
+  nameWithType: AdvancedBehaviourAction.EnableView
 - uid: DeviceOfHermes.AdvancedBehaviourAction.FollowCam(BattleUnitView,System.Boolean)
   name: FollowCam(BattleUnitView, bool)
   href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_FollowCam_BattleUnitView_System_Boolean_

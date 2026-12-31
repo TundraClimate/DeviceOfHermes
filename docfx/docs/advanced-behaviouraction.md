@@ -53,6 +53,9 @@ public class BehaviourAction_Test : AdvancedBehaviourAction
 
         // self.viewをカメラで追う
         FollowCam(self.view, true);
+
+        // self.viewを非表示
+        EnableView(self.view, false);
     }
 }
 ```
