@@ -125,6 +125,22 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedAreaEffect.HasIndependentAction
   nameWithType: AdvancedAreaEffect.HasIndependentAction
+- uid: DeviceOfHermes.AdvancedAreaEffect.Init(BattleUnitModel,System.Object[])
+  name: Init(BattleUnitModel, params object[])
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_Init_BattleUnitModel_System_Object___
+  commentId: M:DeviceOfHermes.AdvancedAreaEffect.Init(BattleUnitModel,System.Object[])
+  name.vb: Init(BattleUnitModel, ParamArray Object())
+  fullName: DeviceOfHermes.AdvancedAreaEffect.Init(BattleUnitModel, params object[])
+  fullName.vb: DeviceOfHermes.AdvancedAreaEffect.Init(BattleUnitModel, ParamArray Object())
+  nameWithType: AdvancedAreaEffect.Init(BattleUnitModel, params object[])
+  nameWithType.vb: AdvancedAreaEffect.Init(BattleUnitModel, ParamArray Object())
+- uid: DeviceOfHermes.AdvancedAreaEffect.Init*
+  name: Init
+  href: api/DeviceOfHermes.AdvancedAreaEffect.html#DeviceOfHermes_AdvancedAreaEffect_Init_
+  commentId: Overload:DeviceOfHermes.AdvancedAreaEffect.Init
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedAreaEffect.Init
+  nameWithType: AdvancedAreaEffect.Init
 - uid: DeviceOfHermes.AdvancedBase
   name: DeviceOfHermes.AdvancedBase
   href: api/DeviceOfHermes.AdvancedBase.html
@@ -2553,6 +2569,35 @@ references:
   commentId: T:DeviceOfHermes.AdvancedBehaviourAction
   fullName: DeviceOfHermes.AdvancedBehaviourAction
   nameWithType: AdvancedBehaviourAction
+- uid: DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion(ActionDetail,BattleUnitView)
+  name: ChangeMotion(ActionDetail, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_ChangeMotion_ActionDetail_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion(ActionDetail,BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion(ActionDetail, BattleUnitView)
+  nameWithType: AdvancedBehaviourAction.ChangeMotion(ActionDetail, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion*
+  name: ChangeMotion
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_ChangeMotion_
+  commentId: Overload:DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.ChangeMotion
+  nameWithType: AdvancedBehaviourAction.ChangeMotion
+- uid: DeviceOfHermes.AdvancedBehaviourAction.FollowCam(BattleUnitView,System.Boolean)
+  name: FollowCam(BattleUnitView, bool)
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_FollowCam_BattleUnitView_System_Boolean_
+  commentId: M:DeviceOfHermes.AdvancedBehaviourAction.FollowCam(BattleUnitView,System.Boolean)
+  name.vb: FollowCam(BattleUnitView, Boolean)
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.FollowCam(BattleUnitView, bool)
+  fullName.vb: DeviceOfHermes.AdvancedBehaviourAction.FollowCam(BattleUnitView, Boolean)
+  nameWithType: AdvancedBehaviourAction.FollowCam(BattleUnitView, bool)
+  nameWithType.vb: AdvancedBehaviourAction.FollowCam(BattleUnitView, Boolean)
+- uid: DeviceOfHermes.AdvancedBehaviourAction.FollowCam*
+  name: FollowCam
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_FollowCam_
+  commentId: Overload:DeviceOfHermes.AdvancedBehaviourAction.FollowCam
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.FollowCam
+  nameWithType: AdvancedBehaviourAction.FollowCam
 - uid: DeviceOfHermes.AdvancedBehaviourAction.GetMoving(RencounterManager.ActionAfterBehaviour,RencounterManager.ActionAfterBehaviour)
   name: GetMoving(ActionAfterBehaviour, ActionAfterBehaviour)
   href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_GetMoving_RencounterManager_ActionAfterBehaviour_RencounterManager_ActionAfterBehaviour_
@@ -2642,6 +2687,22 @@ references:
   commentId: F:DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.lazyDrop
   fullName: DeviceOfHermes.AdvancedBehaviourAction.ParallelAction.lazyDrop
   nameWithType: AdvancedBehaviourAction.ParallelAction.lazyDrop
+- uid: DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect(System.String,BattleUnitView,BattleUnitView,System.Single,System.Single)
+  name: PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_PrintCreatureEffect_System_String_BattleUnitView_BattleUnitView_System_Single_System_Single_
+  commentId: M:DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect(System.String,BattleUnitView,BattleUnitView,System.Single,System.Single)
+  name.vb: PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  fullName.vb: DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+  nameWithType: AdvancedBehaviourAction.PrintCreatureEffect(string, BattleUnitView, BattleUnitView?, float, float)
+  nameWithType.vb: AdvancedBehaviourAction.PrintCreatureEffect(String, BattleUnitView, BattleUnitView, Single, Single)
+- uid: DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect*
+  name: PrintCreatureEffect
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_PrintCreatureEffect_
+  commentId: Overload:DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.PrintCreatureEffect
+  nameWithType: AdvancedBehaviourAction.PrintCreatureEffect
 - uid: DeviceOfHermes.AdvancedBehaviourAction.PrintDamage
   name: PrintDamage()
   href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_PrintDamage
@@ -2715,6 +2776,19 @@ references:
   isSpec: "True"
   fullName: DeviceOfHermes.AdvancedBehaviourAction.PrintSound
   nameWithType: AdvancedBehaviourAction.PrintSound
+- uid: DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection(UnityEngine.Vector3,BattleUnitView)
+  name: UpdateDirection(Vector3, BattleUnitView)
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_UpdateDirection_UnityEngine_Vector3_BattleUnitView_
+  commentId: M:DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection(UnityEngine.Vector3,BattleUnitView)
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection(UnityEngine.Vector3, BattleUnitView)
+  nameWithType: AdvancedBehaviourAction.UpdateDirection(Vector3, BattleUnitView)
+- uid: DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection*
+  name: UpdateDirection
+  href: api/DeviceOfHermes.AdvancedBehaviourAction.html#DeviceOfHermes_AdvancedBehaviourAction_UpdateDirection_
+  commentId: Overload:DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection
+  isSpec: "True"
+  fullName: DeviceOfHermes.AdvancedBehaviourAction.UpdateDirection
+  nameWithType: AdvancedBehaviourAction.UpdateDirection
 - uid: DeviceOfHermes.AdvancedDiceStatBonus
   name: AdvancedDiceStatBonus
   href: api/DeviceOfHermes.AdvancedDiceStatBonus.html

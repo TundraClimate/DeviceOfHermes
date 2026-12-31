@@ -40,7 +40,19 @@ public class BehaviourAction_Test : AdvancedBehaviourAction
         PrintSound("Roland_Duralandal_Up", self.view);
 
         // キャラクターモーションに紐づくSEを再生
-        PrintSound(self.view, ActionDetail.S1);
+        PrintSound(ActionDetail.S1, self.view);
+
+        // self.viewの位置にCreatureEffectを表示します。
+        PrintCreatureEffect("1/MatchGirl_Footfall", self.view);
+
+        // self.viewのモーションを変更
+        ChangeMotion(ActionDetail.Slash, self.view);
+
+        // self.viewをpos方向に向ける
+        UpdateDirection(opponent.view.WorldPosition, self.view);
+
+        // self.viewをカメラで追う
+        FollowCam(self.view, true);
     }
 }
 ```

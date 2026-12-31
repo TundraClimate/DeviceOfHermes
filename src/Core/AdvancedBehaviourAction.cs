@@ -3,6 +3,7 @@ using Battle.DiceAttackEffect;
 using UnityEngine;
 using HarmonyLib;
 using System.Reflection;
+using Battle.CreatureEffect;
 
 namespace DeviceOfHermes;
 
@@ -116,6 +117,36 @@ public class AdvancedBehaviourAction : BehaviourActionBase
 
             be?.Init(audio, BattleSoundManager.Instance.VolumeFX);
         }
+    }
+
+    /// <summary>Prints creature effect</summary>
+    protected CreatureEffect PrintCreatureEffect(string resource, BattleUnitView self, BattleUnitView? target = null, float scale = 1f, float time = -1f)
+    {
+        return DiceEffectManager.Instance.CreateCreatureEffect(resource, scale, self, target, time).Also(c => c.AttachEffectLayer());
+    }
+
+    /// <summary>Changes motion</summary>
+    protected void ChangeMotion(ActionDetail motion, BattleUnitView self)
+    {
+        self?.charAppearance?.ChangeMotion(motion);
+    }
+
+    /// <summary>Update direction</summary>
+    protected void UpdateDirection(Vector3 pos, BattleUnitView self)
+    {
+        self?.model?.UpdateDirection(pos);
+    }
+
+    /// <summary>Sets cam follow</summary>
+    protected void FollowCam(BattleUnitView follow, bool enable = true)
+    {
+        BattleCamManager.Instance.FollowOneUnit(follow.model, enable);
+    }
+
+    /// <summary>Sets view enables</summary>
+    protected void EnableView(BattleUnitView self, bool enable = true)
+    {
+        self?.EnableView(enable);
     }
 
     /// <summary>Prints recovery</summary>
